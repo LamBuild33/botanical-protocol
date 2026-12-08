@@ -3,7 +3,7 @@
 An item is "parked" when it is taken out of the calculator, lists and cautions but kept as a research note.
 Each parked item has:
 - a **patch file** that holds exactly what was removed from `src/protocol.html`
-- a **git tag** marking the last commit where the item was fully in
+- a **commit** marking the last commit where the item was fully in
 
 ## Put an item back
 1. `git checkout new-additions` (or the branch you are working on)
@@ -13,12 +13,12 @@ Each parked item has:
 4. Open the page, check the item's row, limits table, serving list, shopping list, steps, cautions
 5. Remove or edit its "researched, not added" note card, and fix the Sources count if you add sources
 
-If the patch will not apply, read the old version directly: `git show <tag>:src/protocol.html`
+If the patch will not apply, read the old version directly: `git show <commit>:src/protocol.html`
 
 ## Parked now
 | Item | Why parked | Patch | Last commit where it was in |
 |---|---|---|---|
-| Colloidal silver | No human study shows a benefit; silver builds up (argyria) | silver-removal.patch | tag `parked-silver-last-in` |
-| Activated charcoal | Not shown to stop "die-off"; binds medicines and nutrients; no benefit shown for detox | charcoal-removal.patch | tag `parked-charcoal-last-in` |
+| Colloidal silver | No human study shows a benefit; silver builds up (argyria) | silver-removal.patch | commit `3d3ad1f` |
+| Activated charcoal | Not shown to stop "die-off"; binds medicines and nutrients; no benefit shown for detox | charcoal-removal.patch | commit `1642f22` |
 
 Sources keep their numbers when an item is parked (numbers are by position), so citations never shift.
