@@ -20,5 +20,6 @@ If the patch will not apply, read the old version directly: `git show <commit>:s
 |---|---|---|---|
 | Colloidal silver | No human study shows a benefit; silver builds up (argyria) | silver-removal.patch | commit `3d3ad1f` |
 | Activated charcoal | Not shown to stop "die-off"; binds medicines and nutrients; no benefit shown for detox | charcoal-removal.patch | commit `1642f22` |
+| Cranberry juice | Evidence is for urinary tract and H. pylori, not the gut/parasite goal; kidney stone and warfarin cautions | cranberry-removal.patch | commit `2edaaf8` |
 
 Sources keep their numbers when an item is parked (numbers are by position), so citations never shift.
