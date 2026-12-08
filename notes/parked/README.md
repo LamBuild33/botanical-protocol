@@ -13,6 +13,8 @@ Each parked item has:
 4. Open the page, check the item's row, limits table, serving list, shopping list, steps, cautions
 5. Remove or edit its "researched, not added" note card, and fix the Sources count if you add sources
 
+Heads-up: the patches hold only the hand-written source lines (not the auto-built page text, which `build.sh` regenerates). A patch applies cleanly only if later edits did not touch the same lines. When they did, `--3way` leaves a few conflict markers (`<<<<<<<`) in `src/protocol.html`; keep both sides where they differ, then build. Tested on the current draft: the cranberry patch applies cleanly; the silver and charcoal patches leave a handful of conflicts (they overlap later edits to the intro line, short-term list and sources count).
+
 If the patch will not apply, read the old version directly: `git show <commit>:src/protocol.html`
 
 ## Parked now

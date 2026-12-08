@@ -1,5 +1,5 @@
 diff --git a/src/protocol.html b/src/protocol.html
-index f6b6c55..d39b695 100644
+index f6b6c55..9095ef2 100644
 --- a/src/protocol.html
 +++ b/src/protocol.html
 @@ -187,7 +187,7 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
@@ -19,14 +19,6 @@ index f6b6c55..d39b695 100644
            <li>Papaya (for the seeds) <span class="tag">Up to 8 weeks</span></li>
            <li>Whole pomegranate, for the peel (organic) <span class="tag">Up to 8 weeks</span></li>
          </ul>
-@@ -303,7 +302,6 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
-     <ul class="dayplan">
-       <li><span class="when">Morning</span><span>The drink, then berberine, oregano oil, propolis, papaya seeds, and pomegranate peel</span></li>
-       <li><span class="when">Lunch</span><span>Probiotics and pumpkin seeds, at least 4 hours after the drink</span></li>
--      <li><span class="when">Mid-afternoon</span><span>Cranberry juice</span></li>
-     </ul>
-     <h3 class="stephead">Your amounts</h3>
-     <div class="serving" id="serving"><!--pre:serving--><div class="sgroup"><div class="lbl">Your serving · in the cup</div><ul><li><span class="amt">1 tsp</span><span>turmeric powder</span></li><li><span class="amt">½ tsp</span><span>black pepper</span></li><li><span class="amt">⅛ tsp</span><span>cayenne pepper</span></li><li><span class="amt">½ tsp</span><span>ginger powder</span></li><li><span class="amt">¼ tsp</span><span>clove powder</span></li><li><span class="amt">½ tsp</span><span>Ceylon cinnamon (ground)</span></li><li><span class="amt">⅛ tsp</span><span>sage powder <span class="tag">Short-term</span></span></li><li><span class="amt">¾ tsp</span><span>ground thyme</span></li><li><span class="amt">½ tsp</span><span>ground fennel seed <span class="tag">Short-term</span></span></li><li><span class="amt">1 tbsp</span><span>sunflower lecithin (granules or powder)</span></li><li><span class="amt">1 tbsp</span><span>olive oil (or coconut oil)</span></li><li><span class="amt">1 tsp</span><span>black seed oil</span></li><li><span class="amt">1 serving</span><span>olive leaf extract (about 500 mg of extract; a capsule opened, or one serving of liquid per the label), stirred into the oils <span class="tag">Up to 8 weeks</span></span></li><li><span class="amt">2 drops</span><span>food-grade peppermint oil, stirred into the oils <span class="tag">Up to 4 weeks</span></span></li><li><span class="amt">1 cup</span><span>warm water, about 100°F (38°C)</span></li><li><span class="amt">1 clove</span><span>fresh garlic</span></li></ul></div><div class="sgroup"><div class="lbl">Right after the drink</div><ul><li><span class="amt">1,000 mg</span><span>berberine (two 500 mg capsules) <span class="tag">Up to 3 months</span></span></li><li><span class="amt">2 softgels</span><span>oregano oil (or as the label says)</span></li><li><span class="amt">1 serving</span><span>propolis liquid extract (2 mL) <span class="tag">Up to 12 weeks</span></span></li><li><span class="amt">10 g</span><span>ground dried papaya seeds (about 4 tsp), or roughly 20–30 g fresh, blended into a smoothie <span class="tag">Up to 8 weeks</span></span></li><li><span class="amt">1½ g</span><span>dried, ground pomegranate peel (about ½ tsp), or about 7 g fresh, blended into the same smoothie <span class="tag">Up to 8 weeks</span></span></li></ul></div><div class="sgroup"><div class="lbl">With lunch · at least 4 hours after the drink</div><ul><li><span class="amt">500 mg</span><span>S. boulardii, capsule swallowed whole <span class="tag">Up to 3 months</span></span></li><li><span class="amt">1 capsule</span><span>Lactobacillus plantarum (or as the label says) <span class="tag">Up to 12 weeks</span></span></li><li><span class="amt">Up to 20 g</span><span>pumpkin seeds (about 2½ tbsp)</span></li></ul></div><div class="sgroup"><div class="lbl">Mid-afternoon</div><ul><li><span class="amt">1 cup</span><span>pure cranberry juice (8 oz)</span></li></ul></div><p class="note">Turmeric and clove match the weight entered under Amounts.</p><!--/pre:serving--></div>
 @@ -322,7 +320,6 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
        <li><strong>Papaya seeds, for up to 8 weeks.</strong> Blend 10 g of ground dried seeds (about 4 tsp, an estimate; weigh if you can) or roughly 20 to 30 g of fresh, moist seeds into a smoothie in the morning, away from the probiotics. Stop after 8 weeks at most. <span class="cite">Source 135</span></li>
        <li><strong>Pomegranate peel, for up to 8 weeks.</strong> Add about 1.5 g of dried, ground peel (about ½ tsp, an estimate; weigh if you can) or about 7 g of fresh peel (a piece about 2 inches square, an estimate) to the same smoothie. Use the outer peel of a washed organic pomegranate and nothing else. To dry it, lay the peel out until it snaps instead of bending (a few days, or a few hours in a 150°F oven), then grind it. Stop after 8 weeks at most. <span class="cite">Sources 152, 154, 155</span></li>
@@ -58,7 +50,17 @@ index f6b6c55..d39b695 100644
        <p class="legend"><span class="chip ok">Human</span> tested in people &nbsp; <span class="chip near">Animal</span> tested in animals &nbsp; <span class="chip none">Lab</span> tested on germs or cells in a dish</p>
      </div>
      <div class="rgrid">
-@@ -1392,8 +1388,7 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
+@@ -489,7 +485,8 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
+         </ul>
+       </div>
+       <div class="rcard">
+-        <h3>Cranberry</h3>
++        <h3>Cranberry juice (researched, removed)</h3>
++        <p class="note">Taken out of the protocol, where it was one 8 oz cup of pure juice in the afternoon. Its best evidence is for the urinary tract and H. pylori, not for gut parasites, and it needs a caution for kidney stones and the blood thinner warfarin. Kept here so it can be put back. <span class="cite">Sources 98, 105, 106</span></p>
+         <ul class="rlist">
+           <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Cochrane review of 50 trials (8,857 people): cranberry products cut urinary tract infections by about 30%. They helped women with repeat infections, children, and people after bladder procedures, but not pregnant women or nursing home residents. <a class="src" href="https://www.cochrane.org/CD001321/" target="_blank" rel="noopener">Source 99</a></span></li>
+           <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">522 adults with <i>H. pylori</i>: high-strength cranberry juice twice a day cleared it in 20% after 8 weeks, against 7% on placebo. Capsules did not work. <a class="src" href="https://doi.org/10.1111/jgh.15212" target="_blank" rel="noopener">Source 100</a></span></li>
+@@ -1392,8 +1374,7 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
      { id: "pomegranate", name: "Pomegranate peel, dried and ground", compound: "Peel", unit: "g", def: 1.5, step: 0.5, tag: "Up to 8 weeks", when: "after" },
      { id: "sboulardii", name: "S. boulardii (probiotic yeast)", compound: "Live yeast", unit: "mg", def: 500, step: 250, tag: "Up to 3 months", when: "lunch" },
      { id: "plantarum", name: "Lactobacillus plantarum", compound: "Live bacteria", unit: "capsules", def: 1, step: 1, tag: "Up to 12 weeks", when: "lunch" },
@@ -68,7 +70,7 @@ index f6b6c55..d39b695 100644
    ];
  
    const $ = (s) => document.querySelector(s);
-@@ -1610,11 +1605,6 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
+@@ -1610,11 +1591,6 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
            limit: `Food. The European Medicines Agency's daily amount for pumpkin seed is up to 20 g.`,
            note: `Large amounts can cause bloating or loose stools.`, src: "140" };
        }
@@ -80,7 +82,7 @@ index f6b6c55..d39b695 100644
        case "papaya": {
          const over = amt > 10;
          return { status: "none", label: over ? "More than the trial amount" : "No official limit",
-@@ -1688,8 +1678,6 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
+@@ -1688,8 +1664,6 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
        row("S. boulardii <span class='tag'>Up to 3 months</span>", def("sboulardii") + " mg", "10 billion CFU. Its benefits were shown in shorter courses; a 1-year study found it safe and well tolerated. No toxicity limit set; Health Canada allows labels up to 30 billion CFU (about 1,500 mg) for diarrhea from antibiotics", "114, 119, 149"),
        row("Lactobacillus plantarum <span class='tag'>Up to 12 weeks</span>", "Follow the label", "for up to 12 weeks, the length of its cold trial; studies used 1\u201310 billion CFU a day. Results depend on the strain, so look for a named one, such as 299v", "122, 124"),
        row("Pumpkin seeds", "Up to 20 g", "about 2\u00bd tbsp shelled seeds; the European Medicines Agency's daily amount for pumpkin seed", "140"),
@@ -89,16 +91,3 @@ index f6b6c55..d39b695 100644
      ];
      return `<h4>Ingredients with a limit</h4><p class="note">Based on the weight above. Maximums assume the strongest spice, so they stay safe whatever the strength of your jar, and are rounded down to real spoon sizes. The suggested amount never goes above the maximum.</p><table class="ltable lt3"><thead><tr><th>Ingredient</th><th>Suggested daily amount</th><th>Daily maximum</th></tr></thead><tbody>${grp("In the cup", 3)}${max.join("")}</tbody></table><h4>Ingredients without an official limit</h4><p class="note">No official limit exists for these, so these are reasonable amounts, not limits. Times like \u201cUp to 3 months\u201d show how long studies lasted. They're not safety limits.</p>${table("Suggested daily amount", sug)}`;
    }
-@@ -1730,12 +1718,10 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
-       li(frac(def("plantarum")) + " capsule", "Lactobacillus plantarum (or as the label says)", "Up to 12 weeks"),
-       li("Up to " + def("pumpkin") + " g", "pumpkin seeds (about 2\u00bd tbsp)"),
-     ];
--    const aft = [li("1 cup", "pure cranberry juice (8 oz)")];
- 
-     return `<div class="sgroup"><div class="lbl">Your serving \u00b7 in the cup</div><ul>${cup.join("")}</ul></div>` +
-       `<div class="sgroup"><div class="lbl">Right after the drink</div><ul>${after.join("")}</ul></div>` +
-       `<div class="sgroup"><div class="lbl">With lunch \u00b7 at least 4 hours after the drink</div><ul>${lunch.join("")}</ul></div>` +
--      `<div class="sgroup"><div class="lbl">Mid-afternoon</div><ul>${aft.join("")}</ul></div>` +
-       `<p class="note">Turmeric and clove match the weight entered under Amounts.</p>`;
-   }
- 
