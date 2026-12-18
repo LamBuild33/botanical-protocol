@@ -500,3 +500,182 @@ dose was 400 mg/day of Promunel dry extract, while the product is recorded as
 2 mL delivering 1,220 mg of liquid extract in total. How many mg of Promunel
 that 1,220 mg contains is not recorded, so whether the serving reaches the
 trial dose is unknown. The label or the maker would say.
+
+---
+
+## Cayenne — audit complete 2026-12-18
+
+*Capsicum annuum*, dried ground fruit. Page item id `cayenne`, "In the cup",
+1/8–1/4 tsp, sources 10/30. **The page's only cayenne research card is Blood
+sugar / Animal (Source 93). There is currently no germ card of any kind.**
+
+| Target | Human | Animal | Lab | Tier |
+|---|---|---|---|---|
+| Parasites | 0 | 1 (swallowed, weakly reported) | 3 | 2 (Animal) |
+| Bacteria | 0 | 1 topical, 1 injected non-antibacterial, **1 in vivo negative** | many | 2 at best |
+| Fungi | 0 | 0 | several | 3 (Lab) |
+| Viruses | 0 | 1 (pretreatment, isolated compound) | several incl. in silico | 2 (Animal) |
+| Biofilms | 0 | 0 | several | 3 (Lab) |
+
+**No human study exists for cayenne against any of the five targets.**
+
+### The compound-versus-spice problem is worse here than anywhere so far
+
+The page's own card is headed "Cayenne (capsaicin)", which already merges the
+spice with its isolated compound. Almost all the germ evidence below is for one
+of three things that are *not* ground cayenne:
+
+- **capsaicin**, the isolated pungent compound
+- **a different Capsicum species** — *C. frutescens* (bird's eye) and
+  *C. chinense* (habanero) both appear in the literature and neither is cayenne
+- **isolated peptides** purified from *C. annuum* seeds (CaTI, CaThi)
+
+Per the handoff's rule 5, that is the finding for most targets here.
+
+### Parasites
+
+Animal, swallowed:
+
+- Mice, *Babesia microti*. *C. annuum* methanolic extract, 100 mg/kg **by
+  mouth** for 5 days once parasitaemia reached about 1%. 25 BALB/c mice, 5 per
+  group. **Monotherapy is reported only as a significant drop in fluorescence
+  signal on days 14–20, with no percentage given.** The combination arm
+  (50 mg/kg extract by mouth plus 12.5 mg/kg diminazene aceturate injected
+  under the skin) gave 49.17% and 74.48% inhibition on days 10 and 12 — against
+  54.46% and 73.42% for diminazene alone at 25 mg/kg. **So the combination was
+  no better than the drug by itself.** In-dish IC50 values were 1.26 ± 0.50 to
+  44.11 ± 8.03 mg/mL, which is very high, meaning weak activity.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC8924380
+
+Wrong species, so it does not transfer:
+
+- Mice, malaria (*Plasmodium berghei*). *Capsicum frutescens* var. minima crude
+  fruit extract at 100, 200 and 400 mg/kg, against chloroquine. This is a
+  different species from cayenne. Not counted.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7468615/
+
+Lab:
+
+- *Schistosoma mansoni* adult worms, *C. annuum* methanolic extract, in vitro
+  only. HPLC found nordihydrocapsaicin, capsaicin and dihydrocapsaicin.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC13495652/
+- *Trypanosoma cruzi*, **capsaicin alone**: strong effect, IC50 6.26 µM on
+  epimastigotes and 0.26 µM on trypomastigotes, 20-fold more active on
+  trypomastigotes than on mammalian cells. Isolated compound.
+  https://academic.oup.com/femsle/article/367/23/fnaa194/6000212
+- *Toxoplasma gondii*, *C. chinense* peel and seed extracts plus capsaicin.
+  Different species. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9495104/
+
+### Bacteria — including the clearest lab-to-body failure in this audit
+
+**Negative in the body.** Capsaicin is strongly active against *H. pylori* in a
+dish — one study killed all isolates at 50 µg/mL, another put the MIC at
+0.0625 mg/mL, another saw inhibition at 10 µg/mL — but a review of *C. annuum*
+constituents records that **other authors reported capsaicin has no in vivo
+efficacy in treating *H. pylori***. Strong in the dish, nothing in the body.
+https://www.researchgate.net/publication/6793111_New_Constituents_of_Sweet_Capsicum_annuum_L_Fruits_and_Evaluation_of_Their_Biological_Activity
+https://microbiologyjournal.org/in-vitro-anti-helicobacter-pylori-activity-of-capsaicin/
+
+Animal, injected, and **not an antibacterial result**:
+
+- Mice, MRSA pneumonia. Capsaicin **injected under the skin** at 100, 50 or
+  25 mg/kg every 12 h from 2 h after infection, 15 mice per group. Only
+  100 mg/kg significantly improved survival (P = 0.005, 0.032, 0.025 at 24, 48
+  and 72 h); 50 mg/kg helped at 24 h only; 25 mg/kg did nothing. **No lung
+  bacterial counts were reported.** The MIC against the strain was 256 mg/L,
+  and the toxin-suppressing concentrations of 2–16 µg/mL had no effect on
+  growth at all. The authors state capsaicin cut alpha-toxin output "without
+  affecting the bacterial viability". So this is reduced inflammation and lung
+  injury, not germ-killing — and by injection, not swallowed.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC3299732/
+
+Animal, topical:
+
+- Rats, excision wounds infected with *Staphylococcus aureus*, treated with a
+  *C. annuum* fruit extract gel. On the skin, not swallowed.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8505066/
+
+Lab:
+
+- Jalapeño (*C. annuum* var. *annuum*) extract fractions against three
+  foodborne pathogens; two fractions active, the active compounds suspected to
+  be capsianosides, with no commercial standard available to confirm.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5448347/
+- *C. annuum* leaf and fruit extracts inhibited *E. coli* (resistant to the
+  leaf water extract), *Klebsiella pneumoniae*, *Pseudomonas aeruginosa*,
+  *S. aureus* and *Bacillus subtilis*.
+  http://herbalgram.org/resources/herbmedpro/herb-list/capsicum-annuum-c-frutescens/?sub=Pharmacodynamics
+- Anti-virulence rather than killing: capsaicin against erythromycin-resistant
+  Group A streptococci, and previously against *Vibrio cholerae*, *S. aureus*
+  and *Porphyromonas gingivalis*.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4643145/
+
+### Fungi — lab only, and mostly not the spice
+
+- Capsaicin against 30 oral and 8 endodontic *Candida* isolates; it interferes
+  with ergosterol production and membrane integrity.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9860720/
+- Capsaicin cut mature *C. albicans* biofilm by 70–89%; *C. glabrata* and
+  *C. tropicalis* were more susceptible than *C. albicans*.
+  https://www.mdpi.com/2072-6643/15/19/4097
+- Isolated seed peptides, not the spice: CaTI inhibited *Saccharomyces
+  cerevisiae*, *Kluyveromyces marxiannus* and *C. albicans* but not
+  *C. parapsilosis*; CaThi permeabilises membranes of *E. coli* and *Candida*.
+- Different species: *C. chinense* peel and seed extracts, antifungal and
+  biofilm-eradicating against *Candida*.
+- No animal and no human antifungal study found.
+
+### Viruses
+
+Animal, but as pretreatment and with the isolated compound:
+
+- Capsaicin dose-dependently inhibited replication of VSV, EMCV and H1N1 flu in
+  cells. **In VSV-infected mice, pretreatment with capsaicin improved survival
+  and suppressed inflammation, with reduced VSV replication.** The mechanism is
+  immune, not germ-killing: capsaicin degrades STAT3, lifting the brake on the
+  type I interferon response. Acta Pharmacol Sin 2023;44(11):2253–2264. Dose and
+  route not captured. https://pubmed.ncbi.nlm.nih.gov/37311796/
+
+**A possible harm signal, worth flagging:**
+
+- Activating TRPV1 with capsaicin **dramatically increased** Coxsackievirus B3
+  escape from host cells inside extracellular vesicles — a non-lytic route that
+  prolongs replication and helps the virus evade neutralising antibodies. The
+  matching animal work used a TRPV1 **blocker** (SB-366791), the opposite of
+  capsaicin, and that blocker reduced viral titres and pancreatic damage in
+  mice. So the capsaicin arm is cell-based, not an animal result — but the
+  direction is unfavourable for at least one virus.
+  https://www.mdpi.com/1422-0067/27/2/661
+
+Lab and computer modelling:
+
+- Chilli extracts and capsaicin against herpes simplex virus, Lassa virus entry,
+  and SARS-CoV-2. A good deal of the SARS-CoV-2 work is **in silico** —
+  computer docking predictions against the 3C-like protease, not live virus.
+- No human antiviral study found.
+
+### Biofilms — lab only
+
+- Capsaicin cut mature *C. albicans* biofilm by 70–89% and inhibits biofilm
+  formation in *Candida* spp. and *S. aureus*.
+- *C. chinense* extracts inhibited formation and eradicated established
+  *Candida* biofilm. Different species.
+- No animal and no human biofilm study found.
+
+### Notes carried out of this audit
+
+- Dose check (our arithmetic, not the sources'): the *Babesia* mouse dose of
+  100 mg/kg converts by the standard body-surface-area factor (÷12.3) to about
+  8 mg/kg, roughly 570 mg of methanolic extract for a 70 kg adult. That is not
+  far off a spoon of spice by weight — but it is an extract, and the one
+  monotherapy result behind it carries no percentage.
+- Cayenne is the weakest germ case audited so far. Its one clean test of
+  dish-to-body translation, *H. pylori*, failed. Its best in-body results are
+  anti-inflammatory or immune-mediated rather than germ-killing, and most are
+  for capsaicin, a different Capsicum species, or purified seed peptides rather
+  than ground cayenne.
+- The page claims nothing for cayenne against any target, which is currently
+  the correct call. Nothing found here would justify adding a germ card, and
+  the Coxsackievirus signal is worth remembering if a virus card is ever
+  considered.
+- No change made to the page this pass.
