@@ -184,3 +184,236 @@ Lab:
   good as metronidazole" over 20 days. Confirmed figures are 90.9% vs 98.1%,
   so metronidazole edged it out, though the authors do call them comparable.
   Slightly generous, not wrong. No change made this pass.
+
+---
+
+## Propolis — audit complete 2026-12-18
+
+Bee propolis. Page item id `propolis`, "Right after the drink", 1 serving
+(product used: 2 mL with 1,220 mg liquid extract), Up to 12 weeks tag, sources
+132/145/146/147/148, germ research cards at Sources 129/130/131/146.
+
+Audited out of the handoff order, at the user's request on 2026-12-18.
+
+| Target | Human | Animal | Lab | Tier |
+|---|---|---|---|---|
+| Parasites | 2 (swallowed, old, open-label) | ~12, many negative | several | 1 (Human) |
+| Bacteria | 1 negative swallowed, several topical | — | many | 1 (Human) |
+| Fungi | 4+ (all topical) | — | several | 1 (Human) |
+| Viruses | 2 swallowed + 1 new | 1 (swallowed) | several | 1 (Human) |
+| Biofilms | 5+ (all topical) | — | several | 1 (Human) |
+
+**Strongest item audited so far — human evidence against all five targets.**
+But two caveats cut across everything below, and they matter more here than the
+tier table does.
+
+### Caveat 1 — propolis type is the species-match problem
+
+Propolis has no fixed composition. It is whatever plant resin the local bees
+collected. The recognised types are poplar (*Populus*, Europe and temperate
+zones), aspen, birch, Mediterranean, Brazilian green (*Baccharis
+dracunculifolia*), Brazilian red (*Dalbergia*), Clusia, and Pacific, each with
+different marker compounds.
+
+A 2026 review of poplar propolis states that its clinical data "are limited
+only to poplar propolis", and that for aspen and aspen-poplar propolis similar
+efficiency "may be possible ... but there is no direct clinical data to support
+this assertion". It excludes mixed types from review entirely. So evidence does
+**not** transfer between types, any more than *Artemisia annua* transfers to
+*A. absinthium*. https://www.mdpi.com/1422-0067/27/21/9718
+
+The studies below span Cuban, Egyptian, Brazilian green, Brazilian red,
+Mexican, Iranian and Thai propolis. **The type in the user's product is not
+recorded anywhere in the page source or the handoff.** Until it is known, none
+of the evidence below can be matched to it.
+
+### Caveat 2 — the route does not match the page
+
+The page has propolis **swallowed**. Most of the human germ evidence is
+**topical**: mouth gels, mouthwashes, dental varnish, buccal sprays. The same
+2026 review concludes that using poplar propolis for internal bacterial disease
+"should not be a standard therapy at this moment" and "requires further
+clinical research", citing poor water solubility, limited bioavailability and
+absorption, and unclear pharmacokinetics (how much actually gets into the body).
+
+Swallowed human germ evidence exists only for **viruses** (COVID and colds,
+already on the page) and **parasites** (the two Cuban giardiasis trials below).
+
+### Caveat 3 — many positives are combination products
+
+Several of the strongest results are propolis plus something else: olibanum,
+Glucantime, spiramycin, praziquantel, pomegranate, essential oils, wheat germ
+oil. Marked individually below.
+
+### Parasites
+
+Human, swallowed — **new, the page currently claims nothing for parasites**:
+
+- Cuba, giardiasis, 1988. "Propolisina" vs an imidazole drug. 138 patients: 48
+  children, 90 adults, allocated at random, 5 days. Children on 10% strength:
+  52% cure. Adults on 20% and 30%: 40% and 60%. The comparison drug cured about
+  40%. Diagnosis by duodenal aspiration in children and duodenoscopy smear in
+  adults. A later pharmacotherapy review describes these as **open trials** —
+  no blinding. Spanish-language, Acta Gastroenterol Latinoam 1988;18(3):195-201.
+  https://pubmed.ncbi.nlm.nih.gov/3077894/
+- Cuba, giardiasis in children, Nuñez et al. 469 children screened, 256 positive
+  for *G. lamblia*. 30% ethanolic propolis extract: 68% cure over 10 days,
+  79.3% over 20 days, against aminosidine sulphate and metronidazole. One
+  review reports 79.8% and calls it similar to metronidazole. **Context:** other
+  trials put metronidazole at about 90% and mebendazole at 86% in children, so
+  "similar to metronidazole" is generous.
+  https://www.researchgate.net/publication/290814525_Efficacy_of_various_drugs_for_treatment_of_Giardia_lamblia_infection_in_children
+
+Animal. A 2025 review tabulates these; several are negative.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12539513/
+
+- *Toxoplasma gondii*, mice, Egyptian extract 150 mg/kg/day for 7 days: modest
+  alone, 40–60% parasite reduction, survival up 2 days. With spiramycin in
+  nanoparticles: 96–99% reduction in liver, spleen and brain, survival up 14
+  days. The combination did the work.
+- *T. gondii*, mice, Egyptian extract 0.1 mL/day for 10 days: reduced liver and
+  brain parasite load, better tissue appearance. A wheat germ oil combination
+  did more.
+- **Negative.** *Leishmania amazonensis*, mice, subcutaneous, 2.5% Brazilian
+  red propolis gel: not effective on lesions alone. With Glucantime: fewer
+  weeping lesions.
+- Partial. *L. amazonensis*, mice, ear, 3.6% Brazilian green gel for 12 weeks:
+  lesion size reduced but **parasite load unchanged**.
+- Partial. *L. infantum*, mice, intravenous, Brazilian green water extract 500
+  mg/kg/day for 14 days: liver parasite load down 44%, spleen unchanged.
+- Not attributable. *L. major*, mice, a multi-herb ointment containing Iranian
+  propolis: comparable to Glucantime but propolis was not tested alone.
+- **Negative for worms.** *Schistosoma mansoni*, mice, Egyptian extract 300
+  mg/kg/day by mouth for 4 weeks from 8 weeks post-infection: worm burden not
+  reduced. It did cut liver granulomas and inflammation, and boosted
+  praziquantel.
+- Positive. *S. mansoni*, Brazilian red crude extract, single 400 mg/kg dose:
+  worms down 61% (early infection) and 54% (chronic), egg counts down 59–67%.
+  Authors call the reductions moderate.
+- **Negative.** *Trypanosoma cruzi*, mice, Brazilian green ethanolic extract
+  25–300 mg/kg/day for 10 days: no effect on parasites in the blood; death
+  delayed about 4 days; no toxicity. Authors suggest add-on use only.
+- **Not curative.** *T. evansi*, rats, Brazilian ethanolic extract up to 400
+  mg/kg from 24 h post-infection: no cure at any dose; 300–400 mg/kg extended
+  survival to about 12–14 days against 7.
+- Positive. *Giardia lamblia*, mice, Biopropolis tablet suspension 1.04 mg/0.2
+  mL/day from day 6: trophozoites down from 48% at day 8 to 91% at day 15. With
+  olibanum: 100% clearance. Propolis alone reduced but did not eradicate.
+- *Giardia*, mice, propolis vs metronidazole in acute infection: therapeutic
+  efficacy 51% vs 55%; the two combined beat either alone. Abdel-Fattah & Nada
+  2007.
+  https://www.researchgate.net/publication/5918009_Effect_of_propolis_versus_metronidazole_and_their_combined_use_in_treatment_of_acute_experimental_giardiasis
+
+### Bacteria
+
+Human, swallowed — **negative, already on the page**:
+
+- 18 people with *H. pylori* took propolis drops for 7 days. Infection not
+  cleared. Page Source 131. https://pubmed.ncbi.nlm.nih.gov/17760728/
+
+Human, topical (mouth):
+
+- Propolis toothpaste in periodontitis, randomized double-blind, brushing twice
+  daily for 4 weeks: total bacterial and *Porphyromonas gingivalis* counts fell,
+  and saliva acidity dropped (P=0.041).
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12241118/
+- **Much weaker than the comparator.** Propolis mouthwash cut total bacterial
+  count about 25-fold; chlorhexidine cut it about 1107-fold in the same review.
+  https://www.mdpi.com/2076-3417/12/19/10123
+- Propolis mouthwash and ventilator-associated pneumonia, 110 ICU patients,
+  triple-blind randomized, Iran.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11137970/
+- Oral mucositis trials, rinse-and-swallow: Dastan 2020 (Iran, 30 patients, 0.8
+  mg/mL) and Jen 2025 (Taiwan, 75 patients, Thai propolis). One reported **no
+  reduction in total oral bacterial load** but did inhibit *P. gingivalis* and
+  MRSA. https://pmc.ncbi.nlm.nih.gov/articles/PMC13029452/
+
+Lab:
+
+- Polish propolis vs 12 MSSA and MRSA clinical isolates, minimum bactericidal
+  concentration 0.78–3.13 mg/mL. Italian propolis MIC 0.31–2.5 mg/mL, inhibiting
+  the lipase enzyme of 18 *Staphylococcus* species. Generally stronger against
+  Gram-positive than Gram-negative bacteria.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC8151468/
+- Synergy with levofloxacin against *Streptococcus pneumoniae* and *Haemophilus
+  influenzae*. Combination finding.
+
+### Fungi — human, but every trial is topical
+
+- Brazil, denture stomatitis (mouth thrush under dentures), multicentre
+  randomized non-inferiority trial, 40 patients. 2% standardised propolis
+  (EPP-AF) mucoadhesive gel vs 20 mg/g miconazole gel for 14 days. Both reduced
+  Newton's score (P<0.0001), clinical cure rate 70%.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5371226/
+- Mexico, denture stomatitis, double-blind randomized trial, 58 patients. 1.5%
+  Mexican propolis gel vs 2% miconazole gel: 80% vs 89.2% clinical resolution,
+  difference not statistically significant.
+  https://www.scielo.org.mx/scielo.php?pid=S1870-199X2021000300204&script=sci_arttext&tlng=en
+- **Clearly weaker than the drug, and a combination product.** 0.5% propolis
+  plus 0.9% pomegranate buccal spray vs 2% miconazole gel, 60 patients,
+  open-label: cure rates 40% vs 75%. *Candida* counts in mouth rinse fell
+  significantly **only** in the miconazole group.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC9883633/
+- Meta-analysis of 19 randomized trials of herbal medicines for denture
+  stomatitis: of the two pooled, no difference in relief of clinical signs
+  (odds ratio 0.96, 95% CI 0.43–2.15) or microbiological improvement.
+  https://onlinelibrary.wiley.com/doi/10.1002/ptr.7073
+- Vulvovaginal candidiasis, propolis gel (1% and 2% EPP-AF) vs clotrimazole
+  cream, registered trial NCT03024502. Results not located.
+  https://clinicaltrials.gov/study/NCT03024502
+- No animal antifungal study located; several lab studies exist.
+
+### Viruses
+
+Already on the page, swallowed:
+
+- COVID-19, 124 hospital inpatients, 400 or 800 mg green propolis by mouth for
+  7 days, shorter stay (7 and 6 days vs 12). Patients knew their treatment.
+  Page Source 129.
+- Colds, 295 healthy adults, 400 mg/day standardised extract (Promunel) for 12
+  weeks, 34% fewer symptom days. Reported by the ingredient maker. Page Source
+  146.
+- Mice, influenza, propolis by mouth: less weight loss, longer survival, less
+  virus in lungs, roughly matching oseltamivir. Page Source 130.
+
+New:
+
+- Hand, foot and mouth disease in children, prospective multicentre randomized
+  trial, 183 children, 47.5% given propolis: faster symptom relief and shorter
+  illness. Route not confirmed as swallowed.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12191193/
+
+### Biofilms — human, but every trial is topical
+
+- Orthodontic patients, triple-blind randomized trial, 9-month follow-up, 90
+  patients in 3 groups. 10% standardised propolis mouthwash **combined with
+  essential oils**: *S. mutans* fell from 4.35±0.45 to 0.89±0.06 log10 CFU/mL
+  (P<0.001), against fluoride 4.42±0.49 to 2.74±0.18. Best of the three, but
+  not propolis alone. https://pubmed.ncbi.nlm.nih.gov/40378578/
+- Gingivitis, Latin-square crossover, double-masked randomized trial, 45
+  subjects, Malaysia: propolis mouthwash significantly improved gingival health
+  and reduced plaque vs chlorhexidine.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10998313/
+- Gingivitis, randomized controlled trial, 60 patients: 20% propolis mouthwash
+  vs chlorhexidine, plaque index and four plaque organisms measured.
+  https://www.researchgate.net/publication/361762230_Evaluation_of_clinical_and_antimicrobial_efficacy_of_propolis_mouthwash_in_treatment_of_gingivitis_A_randomized_controlled_clinical_trial
+- Typified propolis, randomized double-blind placebo-controlled trial, salivary
+  mutans streptococci and lactobacilli.
+- Dental varnish, randomized double-blind, 75 children aged 36–71 months. 2.5%
+  Brazilian red propolis vs 1% chlorhexidine vs 5% fluoride, applied at day 1,
+  90 and 180. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093049/
+- **Mixed.** A 2021 review of propolis for biofilm control lists one randomized
+  trial showing plaque improvement with **no statistically significant**
+  difference from control. https://files.cdha.ca/profession/journal/2754.pdf
+- Lab: red propolis hydro-alcoholic extract inhibited *S. mutans* biofilm,
+  reduced extracellular polysaccharides and limited enamel demineralisation.
+
+### Notes carried out of this audit
+
+- **Open question for the user: what type is their propolis?** Not recorded in
+  the page source or the handoff. Without it, none of the above can be matched
+  to the product. The label may say the country or the source plant.
+- The page claims nothing for parasites, fungi or biofilms. Human evidence now
+  exists for all three, so cards could be added — but fungi and biofilms would
+  need the topical route stated plainly, or they would mislead.
+- No change made to the page this pass.
