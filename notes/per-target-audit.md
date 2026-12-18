@@ -488,3 +488,15 @@ Open questions this raises for the user:
 - If they want the Source 146 evidence to apply to what is in the bottle, the
   product would have to be Promunel or another standardised poplar-type extract
   at about 400 mg/day of dry extract.
+
+**Correction from the user, 2026-12-18: the propolis product on this protocol
+uses Promunel extract as an ingredient.** So the "almost certainly not
+Promunel" conclusion above is wrong, and Source 146's evidence does attach to
+the product in kind: the type question is settled as brown poplar-type, and the
+published bioavailability data apply to the extract it contains.
+
+One thing still open, and it is about amount rather than identity: the trial
+dose was 400 mg/day of Promunel dry extract, while the product is recorded as
+2 mL delivering 1,220 mg of liquid extract in total. How many mg of Promunel
+that 1,220 mg contains is not recorded, so whether the serving reaches the
+trial dose is unknown. The label or the maker would say.
