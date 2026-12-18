@@ -417,3 +417,74 @@ New:
   exists for all three, so cards could be added — but fungi and biofilms would
   need the topical route stated plainly, or they would mislead.
 - No change made to the page this pass.
+
+### Propolis addendum — Promunel (Source 146) traced, 2026-12-18
+
+Chased because the handoff flagged Source 146 as maker-reported with the full
+study not found, and because Caveat 1 above asked what type the propolis is.
+Both questions now have answers, and they partly **overturn** Caveats 1 and 2
+for this one product.
+
+**What Promunel is.** Promunel (ingredient code ESIT12) is a standardised dry
+extract of **brown poplar-type propolis**, made by Fytexia (Vendres, France) by
+a patented Multi Dynamic Extraction process. An independent 2018
+characterisation paper describes ESIT12 as a micronised European brown poplar
+propolis powder standardised to a minimum of 12% total polyphenols. PLT Health,
+whose sell sheet the page cites, is the distributor, not the maker.
+https://www.fytexia.com/en/health-areas/immunity-antioxidant-homeostasis/immune-respiratory-health-promunel/
+https://www.researchgate.net/publication/323900340_Chemical_Composition_and_Antioxidant_Activity_of_Propolis_Prepared_in_Different_Forms_and_in_Different_Solvents_Useful_for_Finished_Products
+
+**Why that matters.** Poplar-type is exactly the one type the 2026 *Populus*
+review said the clinical data are limited to. So Promunel sits inside the type
+with clinical backing, rather than being an unmatched type. Caveat 1 does not
+bite for Source 146.
+
+**The efficacy trial is registered, and better designed than assumed.**
+NCT05598749, "Evaluation of the Immunomodulation Effect of ESIT12, a
+Poplar-type Propolis Dry Extract and Its Efficacy in Subjects At Risk of
+Contracting Upper Respiratory Tract Infections", sponsor Fytexia. Started
+2022-12-05, completed 2024-07-03, status COMPLETED. Enrollment 309 actual (the
+295 figure on the page is presumably the analysed set). **Quadruple-masked** —
+participant, care provider, investigator and outcomes assessor. Ages 25–69,
+healthy volunteers. 12 weeks of supplementation plus 4 weeks of follow-up,
+symptoms scored with the WURSS-24 questionnaire.
+https://clinicaltrials.gov/study/NCT05598749
+
+**But still unpublished.** No peer-reviewed paper located. Secondary write-ups
+cite it as "Data on file", so the handoff's note stands: the efficacy result is
+company data, not published literature. Three different figures circulate from
+the same trial: 29% fewer upper-respiratory events, 31% reduced risk, and 34%
+fewer days with symptoms. **The page quotes 34%, the most favourable of the
+three.**
+
+**A companion bioavailability trial IS published, and it rebuts Caveat 2 for
+this product.** Food & Function 2026;17(17):7687–7700, open access, PMID
+42598803; registered as NCT06062511. Double-blinded, placebo-controlled,
+cross-over, randomised. Total net bioavailability of the extract's phenolic
+compounds at 48 h was **57.16 ± 5.71% at the 400 mg dose and 43.82 ± 6.77% at
+1600 mg**, following a linear dose-response. Phenolic acids specifically came
+out at 148.97 ± 28.45% (400 mg) and 104.53 ± 20.44% (1600 mg); bioavailability
+differs sharply between compound families. Subject count not confirmed.
+Authors include Fytexia staff alongside academic co-authors, so
+manufacturer-involved. https://pubmed.ncbi.nlm.nih.gov/42598803/
+
+Notably the **independent** 2026 *Populus* review cites these same figures and
+rates this bioavailability "as high", which is third-party corroboration of a
+manufacturer-run study. The 400 mg dose in the bioavailability trial matches
+the 400 mg/day in the efficacy trial and on the page.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13763243
+
+**The catch that matters most for the page.** Promunel is a *dry, micronised
+powder* standardised to at least 12% polyphenols, dosed at 400 mg/day. The
+product recorded in the handoff for this protocol is a **liquid extract, 2 mL
+with 1,220 mg**. That is almost certainly not Promunel. So Source 146's
+evidence attaches to a preparation the user is probably not taking, and the
+standardisation that makes the Promunel result meaningful is the very thing a
+generic liquid extract lacks.
+
+Open questions this raises for the user:
+- What does their propolis label say for type, country of origin, or source
+  plant, and does it state a polyphenol percentage?
+- If they want the Source 146 evidence to apply to what is in the bottle, the
+  product would have to be Promunel or another standardised poplar-type extract
+  at about 400 mg/day of dry extract.
