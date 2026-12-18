@@ -679,3 +679,183 @@ Lab and computer modelling:
   the Coxsackievirus signal is worth remembering if a virus card is ever
   considered.
 - No change made to the page this pass.
+
+---
+
+## Black pepper — audit complete 2026-12-18
+
+*Piper nigrum*, dried ground fruit. Page item id `pepper`, "In the cup",
+1/2 tsp, sources 6/23. **The page's only black pepper research card is Joint
+pain / Animal (Source 92). There is no germ card.** Its stated page role is as
+a turmeric absorption booster.
+
+| Target | Human | Animal | Lab | Tier |
+|---|---|---|---|---|
+| Parasites | 0 | 2 (1 swallowed positive, 1 injected) | several | 2 (Animal) |
+| Bacteria | 0 | 1, **negative as monotherapy** | many, incl. 1 negative | 2 at best |
+| Fungi | 0 | 0 mammal (1 roundworm model) | several | 3 (Lab) |
+| Viruses | 0 | 0 | several, heavily **in silico** | 3 (Lab) |
+| Biofilms | 0 | 0 | several | 3 (Lab) |
+
+**No human study exists for black pepper against any of the five targets.**
+
+### The through-line: black pepper is a booster, not a germ-killer
+
+Nearly every in-body finding below points the same way. Piperine works as an
+**efflux pump inhibitor** (it blocks the pumps bacteria use to push antibiotics
+back out), as a **bioavailability enhancer**, and as an **immune modulator** —
+and it disrupts biofilm **without killing the bacteria**. Two systematic
+reviews land on the word "adjuvant" rather than antibacterial. That is
+precisely how the page already uses it, for turmeric absorption, so the germ
+evidence converges with the existing framing rather than adding to it.
+
+### Parasites
+
+Animal, swallowed — the strongest germ result for this item:
+
+- Mice, malaria (*Plasmodium berghei* ANKA). **Piperine by mouth** at 10, 20
+  and 40 mg/kg for 4 days, against artesunate 5 mg/kg, 5 mice per group.
+  Curative arm: 20 mg/kg cut parasitaemia 52.61% and 40 mg/kg cut it 79.21%,
+  both significant (p<0.05); 40 mg/kg was not significantly different from
+  artesunate. Preventive arm: 30.0%, 56.7% and 58.8%, all significant, but
+  40 mg/kg was below artesunate. Survival was prolonged only at 40 mg/kg in
+  the curative arm, and no dose prolonged survival in the preventive arm.
+  **The abstract claims a significant survival effect in both arms, which
+  contradicts the paper's own Results.** Authors say the mechanism is unclear.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8964209/
+
+Animal, injected:
+
+- Mice, visceral leishmaniasis (*Leishmania donovani*). *P. nigrum* hexane
+  (PNH) and ethanolic (PNE) seed fractions and piperine, all **injected into
+  the abdomen**, daily for two weeks, 5 mice per group, against amphotericin B
+  5 mg/kg intravenously.
+  - PNH 200 mg/kg: liver 89.9%, spleen 86.66% (P<0.001)
+  - PNE 200 mg/kg: liver 87.76%, spleen 85.55% (P<0.001)
+  - PNH 100 mg/kg: liver 56.44%, spleen 49.93% (P<0.05)
+  - PNE 100 mg/kg: liver 39.65%, spleen 35.93% (P<0.05)
+  - Piperine 200 mg/kg: liver 55.86%, spleen 49.93% (P<0.05)
+  - Amphotericin B: liver 95.97%, spleen 91.84% (P<0.001)
+
+  **Note the direction: the whole-seed fractions clearly beat the isolated
+  compound at the same dose.** Handoff rule 5 usually warns that a compound is
+  not the herb; here it cuts the other way, and the herb fraction is the better
+  performer. Still injected, not swallowed, and 200 mg/kg is a large dose.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4672717/
+
+Lab:
+
+- *Leishmania amazonensis*: piperine effective, and synergistic with its
+  phenylamide analogue, suggesting different targets. Piperine **reduced** nitric
+  oxide production in activated macrophages.
+- *L. donovani*: piperine IC50 around 15 µM in one study, 2.09 ± 0.25 µg/mL in
+  another; a 25% piperine / 75% Glucantime combination gave IC50 7.25 ± 4.84
+  µg/mL against amastigotes.
+- *Trichomonas vaginalis* and *Trypanosoma* spp. listed in a 2025 review.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC12567137/
+
+Wrong species, not counted: *Piper guineense* leaf extract against malaria in
+mice. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4944089/
+
+### Bacteria — the in-body result is a negative for monotherapy
+
+- **Mice, tuberculosis.** Piperine raised cytokine production and lymphocyte
+  proliferation and **significantly improved the therapeutic effect of
+  rifampicin — but piperine alone did not reduce *M. tuberculosis* colony
+  counts.** An adjuvant effect, not an antibacterial one.
+  https://www.researchgate.net/publication/262196360_Protective_efficacy_of_piperine_against_Mycobacterium_tuberculosis
+- Piperine's antitubercular activity in a dish was reported as **MIC above
+  3000 µg/mL**, which is essentially inactive, while it does inhibit the
+  Rv1258c efflux pump at concentrations as low as 2 mg/L. The activity is in
+  the pump-blocking, not the killing.
+- **Negative in a dish too:** one study found that neither piperine alone nor
+  *P. nigrum* extract had an appreciable antibacterial effect against the
+  organism tested.
+- Two systematic reviews conclude piperine is promising **combined with
+  antimicrobials** and "as an adjunct", highlighting it as "a potential
+  adjuvant in the treatment of bacterial infections".
+  https://pubmed.ncbi.nlm.nih.gov/30096263/
+  https://pubmed.ncbi.nlm.nih.gov/37882762
+- Lab spectrum per the 2025 review: *Bacillus sphaericus*, *Bacteroides
+  fragilis*, *E. coli*, *M. tuberculosis*, *S. aureus*, *S. mutans*,
+  *P. aeruginosa*, *Vibrio cholerae*. *P. nigrum* methanol, hexane and acetone
+  extracts inhibited *M. tuberculosis* at MIC 50 µg/mL.
+
+### Fungi — lab, plus one roundworm model
+
+- Piperine impeded *Candida albicans* biofilm and hyphal morphogenesis. The
+  "in vivo" arm used *Caenorhabditis elegans*, a roundworm: piperine was
+  non-toxic to the worms and reduced colonisation and prolonged survival.
+  **A roundworm is not a mammal**, so this should not carry an "Animal" chip
+  without saying so — a reader would take that to mean mouse or rat.
+  https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.00756/full
+- *P. nigrum* ethanolic extract suppressed *C. albicans* virulence factors and
+  affected growth and morphogenesis even in resistant strains. In vitro.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9409899/
+- Piperine isolated from *P. nigrum* fruit: anti-*Candida*, acting on the cell
+  membrane, reactive oxygen species and mitochondrial activity.
+- *Aspergillus*: piperine at **1000–3000 µg/mL** inhibited aflatoxin
+  production. Very high concentrations, so weak.
+- Not counted: one Eritrean black pepper paper reports maximum antifungal
+  activity against *Fusarium oxysporum* at 14 mm and "least effect" against
+  *Aspergillus niger* at 38 mm — a larger zone described as a weaker effect.
+  The figures contradict themselves, so the source is unreliable.
+- No mammal and no human antifungal study found.
+
+### Viruses — lab and computer modelling only
+
+- **Much of the headline antiviral story is *in silico*** — computer docking,
+  not live virus. Dengue methyltransferase and Ebola VP35 (Nag & Chowdhury
+  2020), Zika RdRp, and SARS-CoV-2 targets are all molecular-docking
+  predictions.
+- In vitro: hepatitis B virus (Hep G 2.2.15 cells) and human rhinovirus type 2;
+  SARS-CoV-2 3CL protease, 70% inhibition at 100 µM with EC50 131.67 ± 2.91 µM.
+- Chikungunya: in vitro plus simulation; **the authors state that in vivo
+  efficacy is still needed.**
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12368721/
+- One 2025 review entry credits piperine's antiviral contribution to
+  "increase in curcumin potency" — booster again, not direct action.
+- **Wrong species and wrong compound, not counted:** the one SARS-CoV-2 mouse
+  study in this space used **piperlongumine from *Piper longum***, a different
+  species and a different molecule from piperine.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9881195/
+- No animal and no human antiviral study for *P. nigrum* or piperine found.
+
+### Biofilms — lab only, and explicitly not by killing
+
+- *Pseudomonas aeruginosa*: piperine inhibited biofilm formation and
+  **disintegrated pre-existing biofilm "without showing any antimicrobial
+  property" to the organism** — it accumulates reactive oxygen species, lowers
+  cell surface hydrophobicity and motility, and cuts expression of the quorum
+  sensing gene *lasI*. The cleanest statement anywhere in this audit that
+  biofilm disruption and germ-killing are different things.
+  https://link.springer.com/article/10.1007/s12010-022-04280-1
+- MRSA: biofilm formation reduced at sub-inhibitory 8 and 16 µg/mL, one figure
+  given as 45%.
+- Mixed *S. aureus* plus *P. aeruginosa* biofilm: significantly inhibited at
+  sub-MIC piperine, by biochemical, microbiological and microscopic measures.
+  https://doi.org/10.1080/08927014.2026.2630947
+- *Streptococcus mutans*: biofilm studied with embelin and piperine; complete
+  growth inhibition at the highest piperine concentration tested, 0.004%.
+- No animal and no human biofilm study found.
+
+### Notes carried out of this audit
+
+- Dose check (our arithmetic, not the sources'): the malaria mouse dose of
+  40 mg/kg piperine converts by the standard body-surface-area factor (÷12.3)
+  to about 3.3 mg/kg, roughly **230 mg of piperine for a 70 kg adult**. The
+  page's own figure for 1/2 tsp of pepper is **23–81 mg of piperine**, so the
+  effective animal dose is about 3 to 10 times what the protocol delivers. The
+  leishmaniasis dose of 200 mg/kg injected is further out of reach again.
+- The compound-vs-herb warning runs backwards here. In the leishmaniasis model
+  the whole-seed fractions beat purified piperine, so evidence generated with
+  piperine may **understate** the seed, not overstate it. That cuts against
+  treating piperine results as a ceiling for pepper.
+- The page claims nothing for black pepper against any target, which is the
+  correct call. The honest summary is that black pepper's germ-relevant action
+  is to make other things work better — which is already why it is on the page.
+- A standing caution the page partly carries: piperine raises blood levels of
+  some medicines (already in the `pepper` note text), and that same mechanism
+  is what the efflux-pump and adjuvant findings describe. Worth keeping the
+  two framed as one fact rather than two.
+- No change made to the page this pass.
