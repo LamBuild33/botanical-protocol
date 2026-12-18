@@ -1,10 +1,28 @@
-# Saved research (not on the page)
+# Saved research
 
-Researched on 2026-11-09 and kept here in case they're added later. Neither item is on the page.
+Researched on 2026-11-09, when neither item was on the page. **Both fennel seed and
+pomegranate peel have since been added to the page.** Status corrected 2026-12-18.
+So this is no longer a holding pen: it is background research kept alongside two
+live items.
+
+For fennel, the deep per-target audit in `notes/per-target-audit.md` supersedes the
+fennel notes below.
 
 ## Fennel seed
 
-**Why it's not on the page:** for bacteria, parasites, viruses, fungi, and biofilms, every result found was lab-only. No study where fennel was swallowed was found for those targets. Its main compound (estragole) also limits it to short-term use.
+**On the page** as item id `fennel`, "In the cup", ½ tsp, Short-term tag, research
+cards at Sources 170-172.
+
+**Superseded, 2026-12-18.** The 2026-11-09 note said every germ result was lab-only
+and that no swallowed study existed. Both claims are now out of date. A mouse Giardia
+study gave 300 mg/kg of seed extract **by mouth** and is on the page as Source 170,
+and a 2026 broiler coccidiosis study also used the swallowed route (oil in feed). The
+full per-target audit, with doses, routes and species, is in
+`notes/per-target-audit.md`.
+
+What still holds from the original note: bacteria, fungi, viruses and biofilms remain
+lab-only, there is still no human study against any of the five targets, and estragole
+still limits fennel to short-term use.
 
 **Safety and limits**
 - Estragole harmed mice at high doses (liver tumors) and can damage DNA. EMA guidance value (2021): 0.05 mg estragole per person per day for adults; use 14 days at most; not recommended in pregnancy or breastfeeding above that value. https://www.ema.europa.eu/en/documents/other/second-draft-revision-1-public-statement-use-herbal-medicinal-products-containing-estragole_en.pdf
@@ -21,7 +39,14 @@ Researched on 2026-11-09 and kept here in case they're added later. Neither item
 
 ## Pomegranate peel (home-dried, ground)
 
-**Why it's not on the page:** only two swallowed animal studies, no trustworthy human germ study, and no clear tapeworm result.
+**On the page** as item id `pomegranate`, "Right after the drink", 1.5 g dried, Up to
+8 weeks tag.
+
+**Status corrected 2026-12-18.** The note below said it was not on the page. It is.
+The reasoning it records - only two swallowed animal studies, no trustworthy human
+germ study, no clear tapeworm result - is the 2026-11-09 assessment and has not been
+re-checked since. Pomegranate peel has not yet had the deep per-target audit; it falls
+in the "then the rest" group of the audit order.
 
 **Safety**
 - Use only the fruit skin, never stems, bark, or root (pelletierine alkaloids). Hong Kong lists the peel as a poisonous part; traditional Chinese medicine uses 3 to 9 g per dose. https://www3.ha.org.hk/toxicplant/en/punica_granatum.html
