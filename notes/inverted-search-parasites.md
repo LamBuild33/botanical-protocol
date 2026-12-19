@@ -254,3 +254,196 @@ as extracts rather than foods.**
   "rhizomes" error in that table.
 - Check **asafoetida**'s study level.
 - Then move to the next target.
+
+---
+
+## Loose ends closed — 2026-12-18
+
+### 1. One of the three RCTs identified — and it is a plant mixture
+
+**Agarwal, Tripathi, Sahai et al. (1997), *Journal of Ethnopharmacology*
+56(3):233–236, "Management of giardiasis by a herbal drug 'Pippali Rasayana': a
+clinical study"** — indexed as a **Controlled Clinical Trial**:
+
+- **Pippali Rasayana (PR)**, an Ayurvedic preparation of **Pippali (*Piper longum*
+  L.) and Palash (*Butea monosperma*)** — **two plants**, which matches the
+  review's note that "two out of the three studies used extracts of a mixture of
+  plants"
+- **1 g by mouth three times daily for 15 days**
+- **50 patients with giardiasis: 25 treated, 25 placebo controls**
+- **Complete disappearance of *G. lamblia* trophozoites and cysts from the stools
+  of 23 of 25 patients — 92%**
+https://www.sciencedirect.com/science/article/abs/pii/S0378874197000378
+
+**92% clearance against a placebo control is a better result than anything
+currently on the page.** Three caveats, and the first is important:
+
+- **It does not appear to kill the parasite.** The same group's earlier mouse
+  study is titled "Management of giardiasis by an **immuno-modulatory** herbal
+  drug Pippali rasayana," and reports that **"the rasayana had no killing effect
+  on the parasite in vitro."** The mechanism offered is host immune stimulation,
+  not direct giardicidal action. Whatever it is doing, it is not what every other
+  item on the page is claimed to do.
+- **The plain spice behaves differently from the formulation.** *P. longum*
+  **fruit powder at 250 µg/mL and its ethanol extract at 125 µg/mL showed 100%
+  giardicidal activity in vitro** — so the fruit alone *is* directly giardicidal
+  in the dish, while the formulation is not. The two cannot be substituted for
+  each other in either direction.
+- **The mouse dose figures conflict between sources.** One source reports
+  dose-dependent clearance of **62%, 79% and 98% at 225, 450 and 900 mg/kg**;
+  another reports that **"the effect was marginally reduced at higher doses of 450
+  and 900 mg/kg or the lower dose of 112.5 mg/kg,"** making 250 mg/kg optimal.
+  **These are not compatible. Neither figure should be used until the primary is
+  read.**
+
+**Independent corroboration of the overall picture.** A review of giardiasis
+management states plainly: **"Berberine-containing herbs, garlic, and the
+Ayurvedic formulation Pippali rasayana currently have the most clinical evidence
+supporting their use."** https://altmedrev.com/wp-content/uploads/2019/02/v8-2-129.pdf
+
+**Two of those three are already on the page.** That is about as direct an answer
+to "did we find the best items?" as this field can give for giardiasis.
+
+**Still not identified:** the other two RCTs. Wiley and Ovid both return client
+errors for ptr.7895, and its supplementary tables (S1–S7) are .docx attachments
+behind the same wall. PubMed article pages return a reCAPTCHA interstitial to
+WebFetch and **no attempt was made to get around it.**
+
+### 2. The cinnamon row — primary found, and the review's table has TWO errors
+
+The in vivo *Giardia* row attributed to *Cinnamomum zeylanicum* traces to
+**"Ginger and Cinnamon: Can This Household Remedy Treat Giardiasis?
+Parasitological and Histopathological Studies"** (*Iranian Journal of
+Parasitology*, Assiut University, Egypt):
+
+- **Dichloromethane extracts** of ginger **and** cinnamon, **10 and 20 mg/kg/day,
+  given separately**
+- **30 experimentally infected male albino rats**, 3–4 weeks old, 150–200 g, in 6
+  groups of 5
+- Extracts started on day 6 post-infection, for **7 successive days**
+- **Both reduced faecal cyst and trophozoite counts**; histopathology, SEM and TEM
+  showed improved intestinal mucosal damage and direct structural injury to the
+  parasite
+- **No rats died**
+https://ijpa.tums.ac.ir/index.php/ijpa/article/view/369
+
+**The review's table is wrong twice:** it records the extraction as **"distilled
+water"** when the paper used **dichloromethane**, and the plant part as
+**"rhizomes"** when cinnamon is **bark** — the rhizome belongs to the ginger arm
+of the same paper. **Flagging that row paid off; do not trust that table without
+checking primaries.**
+
+**And it is the same paper for both plants.** So part of the apparent independence
+between the review's ginger and cinnamon entries is an artefact of one study being
+tabulated twice.
+
+**This materially weakens the case for a cinnamon parasite chip:** a
+**dichloromethane solvent extract at 10–20 mg/kg in rats** is several steps from
+½ tsp of ground Ceylon cinnamon in a cup (rule 5). It is real animal evidence, but
+not evidence about the page's preparation.
+
+### 3. Asafoetida — resolved, and the animal record is substantial
+
+**Abdelmaksoud, El-Ashkar, Elgohary et al. (2020), "Potential therapeutic and
+prophylactic effects of Asafoetida in murine cryptosporidiosis"** (PMC7410901):
+
+- **Methanol extract of asafoetida (5%) against nitazoxanide**, the current drug of
+  choice, in **immunosuppressed white albino mice** infected with *C. parvum*
+- **Both therapeutic and prophylactic arms** — one group received a 7-day
+  prophylactic course before infection
+- **Effectively reduced *Cryptosporidium* parasites and improved the
+  histopathological changes of the small intestine**; a secondary tabulation
+  records a **marked reduction in oocyst shedding** and **reduced IL-17 and COX-2
+  in the intestinal epithelium**
+
+Plus, across other studies: **anticestode effects in laboratory animals with
+induced infection**, a *Giardia*-in-mice comparison against metronidazole
+(hydroalcoholic extract, 25 mice), and work on *S. mansoni* load and egg counts in
+infected mice.
+
+**Negatives recorded:** the same methanol extract **had no antinematode properties
+in vitro**. And against *Fasciola hepatica* and *Dicrocoelium dendriticum* flukes,
+the hydroalcoholic extract at **400, 600, 2,000 and 4,000 µg/mL after 12 hours had
+no impact — all worms alive**, with maximum lethality only at 800 µg/mL at 24
+hours.
+
+**Asafoetida (hing) is an ordinary cooking spice with a better animal record than
+wormwood.** Extracts, not the raw resin, and no human trial.
+
+### 4. Two more edible candidates surfaced
+
+- **Nutmeg (*Myristica fragrans*)** — methanol extract at **500 mg/kg** against
+  *C. parvum* in **100 Swiss albino mice**, both immunosuppressed and
+  immunocompetent, against nitazoxanide and in combination; reported successful.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11536736/
+  **Note nutmeg's own safety ceiling** (myristicin) would need checking before it
+  could ever be considered.
+- **Lemongrass (*Cymbopogon citratus*)** — 50 male albino mice, **500 mg/kg
+  extract against metronidazole 15 mg/kg**, with the extract significantly
+  reducing excretion rates.
+
+---
+
+## Wormwood — the user asked whether to include it
+
+**Recommendation: no, on the evidence.** And the strongest argument is not safety.
+
+`research-handoff.md` already carries a completed wormwood audit. Re-read this
+pass, and set against what the inverted search has now established:
+
+| Target | Animal | Human | Tier |
+|---|---|---|---|
+| Parasites | 8, mixed | **0** | 2 at best |
+| Bacteria | 0 confirmed | 0 | lab only |
+| Fungi | 0 confirmed | 0 | lab only |
+| Viruses | 0 | 0 | lab only |
+| Biofilms | **nothing found** | 0 | none |
+
+**The two studies closest to a real-world test both failed:**
+
+- **Goats, gut worms: 600 mg/kg gave about 1.6% egg reduction at day 15, against
+  91% for albendazole.**
+- **Lambs, *Haemonchus*: treated and untreated egg counts did not differ** — even
+  though the same material killed the eggs in a dish.
+
+**That second result is the one that matters most.** It is a clean demonstration
+of the gap between in vitro activity and in-body effect, in the exact direction
+that should make anyone cautious: **wormwood kills the parasite in a dish and does
+nothing measurable in a living animal's gut.**
+
+The positives are confined to mice, and two of the strongest do not transfer:
+the leishmaniasis result was **essential oil in nanoparticles injected into the
+lesion**, and the *Cryptosporidium* result was **wormwood plus turmeric in
+nanoparticles, not wormwood alone.** The malaria result (200 mg/kg × 4 days, 94%
+reduction) is real but is for a blood parasite, not a gut one — and notably **the
+authors could not detect artemisinin in the plant**, so it is not the mechanism
+people assume.
+
+**Three further reasons, in descending order of weight:**
+
+1. **Asteraceae is well studied and wormwood still has nothing.** The *Giardia*
+   review found Asteraceae to be the **second most-studied family (13.5%)**. This
+   is not an overlooked plant in an overlooked family — it has been looked at, and
+   the human evidence is **zero**.
+2. **Better-evidenced ordinary foods are available.** **Asafoetida** and
+   **purslane** both have stronger animal records, and both are foods rather than
+   a regulated neurotoxin source.
+3. **Thujone, and a discrepancy the page hasn't resolved.** Adding wormwood would
+   put a **second thujone source** into a protocol that already contains sage, so
+   the page's thujone calculator would have to cover both. **And the handoff still
+   records an unresolved conflict: 3 mg/day for wormwood against the page's
+   Source 5 figure of 6.0 mg/day from the EMA sage statement.** That open question
+   should be settled before any second thujone source is even considered — the
+   per-target audit flagged it as directly blocking this decision.
+
+**One thing worth recording whatever is decided:** the handoff notes that earlier
+sessions skipped wormwood for safety, **but that reason is not written anywhere in
+the page source.** The page has six "researched, not added" sections explaining
+why other items were left out. **Wormwood has been researched and left out, and the
+page does not say so.** Whatever the decision, that asymmetry is worth closing —
+a short "researched, not added" note would match how the page already handles
+activated charcoal, ajwain, colloidal silver, cranberry juice, eucalyptus oil and
+the onion–coconut extract.
+
+*(This is a note about what the evidence supports for page content. It is not
+advice about what to take.)*
