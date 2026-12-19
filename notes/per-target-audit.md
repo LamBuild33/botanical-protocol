@@ -1650,3 +1650,178 @@ is worth the user seeing.
   Biofilm / Lab entry, which is the best-supported target. A Bacteria entry
   should carry the narrow-spectrum finding rather than a positive claim.
 - No change made to the page this pass.
+
+---
+
+## Thyme — audit complete 2026-12-18
+
+*Thymus vulgaris* L., dried leaf. Page item id `thyme`, "In the cup", 3/4 tsp,
+sources 26/107/109, research cards at Sources 110–113 and 41, plus a separate
+Cough / Human card at Source 108.
+
+Four of the five targets are already on the card; **fungi is the only gap**.
+This audit confirms four chips, fills the gap as Lab, and finds grounds to
+upgrade biofilms from Lab to Animal. It also turns up a protocol-design
+question that matters more than any single chip.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 0 | 2, swallowed | several | Animal | correct |
+| Bacteria | 2, **combinations only** | 1, swallowed | many | Animal | correct as Animal |
+| Fungi | 0 | 0 mammal (larvae only) | many | **missing** | Lab |
+| Viruses | 0 | 0 | several | Lab | correct |
+| Biofilms | 0 | **1 (mouse implant)** | many, strong | Lab | **Animal** |
+
+### The protocol-design question: thyme and oregano are the same two compounds
+
+Thyme's active constituents are **thymol and carvacrol**. Oregano oil, which is
+also on this page, has **the same two compounds** as its actives. Across this
+audit they appear interchangeably — "thymol and carvacrol" is the standard
+phrase in the literature for both herbs.
+
+That raises a question for the finalising pass that no single card will show:
+**thyme at 3/4 tsp and oregano oil may not be two independent agents so much as
+two routes to the same pair of molecules.** Whether that is duplication or
+useful reinforcement is the user's call, but the page currently presents them as
+separate items without noting the overlap.
+
+### Chemotype is this item's species problem
+
+*Thymus vulgaris* is not one chemical thing. Across the studies in this audit
+the same named species gave:
+
+- thymol-dominant oil at **75.46% thymol** (Egyptian sample)
+- carvacrol-dominant oil at **carvacrol 45 mg/g against thymol 24.7 mg/g**
+- and one dentistry study whose *T. vulgaris* oil was **carvone 61.36% with
+  linalool 8.32%** — barely any thymol at all
+
+Recognised *T. vulgaris* chemotypes include thymol, carvacrol, linalool,
+geraniol, thujanol and α-terpineol types. **The page's heading, "Thyme
+(thymol)", assumes the thymol chemotype.** Ground leaf is not essential oil in
+any case, but which compounds a given jar carries is genuinely variable.
+
+Species trap worth recording: *Zataria multiflora*, sold as "Shirazi thyme",
+appears in denture stomatitis trials and is **a different genus entirely**.
+*Thymus capitatus* and *T. serpyllum* also appear in the antiviral and
+anti-inflammatory literature and are not *T. vulgaris*.
+
+### Bacteria — the page's Animal chip is right; human evidence is combinations only
+
+Page Source 112 confirmed: thymol by mouth protected mice from lethal
+*Salmonella*, and the page's own caveat that the doses far exceed the thymol in
+3/4 tsp is accurate and should stay.
+
+Human trials exist but **none isolates thyme**:
+
+- **Three-herb combination.** A randomised, double-blind controlled trial at
+  Shiraz Dental School, **45 participants** with generalised chronic gingivitis,
+  tested a mouthwash derived from Pedicough syrup — **_Thymus vulgaris_ plus
+  _Hedera helix_ (ivy) plus _Althaea officinalis_ (marshmallow)** — against
+  chlorhexidine as an adjunct to scaling and root planing. It gave beneficial
+  effects on plaque, gingival and bleeding indices "comparable to those of CHX".
+  Thyme is one of three herbs, and it rode on top of mechanical cleaning.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC13242047/
+- **Registered but unpublished.** NCT07905456 is a randomised, double-blind,
+  three-arm trial of **_Thymus vulgaris_ mouthwash at 0.156%** against 0.12%
+  chlorhexidine and placebo for biofilm-induced gingivitis, measuring plaque
+  index, bleeding on probing, gingival index and salivary IL-1β and MMP-8 at two
+  weeks and one month. It appears to be a University of Sulaimani master's
+  project; no results located. This is the single-agent trial that would settle
+  the question. https://clinicaltrials.gov/study/NCT07905456
+
+Lab: *T. vulgaris* oil against 30 clinical isolates each of *Streptococcus
+pyogenes*, *S. mutans*, *Candida albicans*, *Porphyromonas gingivalis* and
+*Aggregatibacter actinomycetemcomitans*; inhibition zones of 18–36 mm against
+carbapenem-resistant *Acinetobacter baumannii*.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5871273
+
+### Fungi — the gap, and it fills as Lab only
+
+A 2026 dentistry review states the position plainly: **"In vivo experimental
+evidence is limited to a larval model for the toxicity assessment of an
+essential oil containing thymol, and no ex vivo studies were found... these
+applications are still at the preclinical stage."**
+https://www.mdpi.com/2304-6767/14/9/604
+
+- Lab: *T. vulgaris* essential oil was fungicidal against both *C. albicans*
+  strains tested at **MIC 4.5 µg/mL**; thyme oil and thymol inhibited biofilms
+  of **drug-resistant** *C. albicans* and *C. tropicalis* at half the MIC and
+  acted on pre-formed biofilms; thyme oil controlled *Aspergillus flavus* and
+  cut aflatoxin B1 production.
+- The only in-vivo work is *Galleria mellonella* wax-moth larvae, ten per group,
+  where thymol at 300 µg/mL cleared single and dual *C. albicans* plus
+  *S. mutans* infection with no significant toxicity. An invertebrate model —
+  it should not carry an "Animal" chip without saying so.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8640172/
+
+### Viruses — the Lab chip is correct
+
+- Thymol and carvacrol against herpes simplex virus 1: **IC50 of 7 µM, with
+  HSV-1 90% inactivated within one hour**. The authors propose them as
+  candidates for **topical** application to reduce transmission.
+  https://www.researchgate.net/publication/230666047_Inhibition_of_Herpes_Simplex_Virus_Type_1_by_Thymol-Related_Monoterpenoids
+- Aqueous *T. vulgaris* extracts inhibited HSV-1, HSV-2 **and an
+  acyclovir-resistant HSV-1 strain** in RC-37 cells by plaque reduction
+  (Nolkemper et al.).
+- Page Source 113 confirmed: thymol against influenza viruses and SARS-CoV-2 in
+  cell culture.
+- Wrong species, not counted: *Thymus capitatus* flavonoids against Kaposi's
+  sarcoma herpesvirus.
+- No animal and no human antiviral study found.
+
+### Biofilms — there is a mouse study, so the Lab chip understates it
+
+- **Animal.** "Thymol Inhibits Biofilm Formation, Eliminates Pre-Existing
+  Biofilms, and Enhances Clearance of MRSA in a **Mouse Peritoneal Implant
+  Infection Model**". The in-vivo result is specifically a combination one:
+  **co-treatment with thymol and vancomycin eliminated MRSA biofilms more
+  effectively than vancomycin alone.** Same potentiator pattern as clove.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7023310/
+- Lab, and this is thyme's strongest target after parasites:
+  - *T. vulgaris* EO against **106 MDR clinical strains** (*E. coli*,
+    *K. pneumoniae*, *Corynebacterium striatum*, *S. aureus*): up to **99.51%
+    biofilm reduction**, dose-dependent.
+  - Thymol at 75.46% from an Egyptian *T. vulgaris*: **complete eradication** of
+    *Cutibacterium acnes* biofilm at 0.053 g/mL.
+  - Thymol eradicated MRSA and **ciprofloxacin-resistant** *P. aeruginosa*
+    biofilms formed on tympanostomy tubes, and stripped the extracellular
+    polysaccharide matrix. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9505391/
+  - Page Source 41 confirmed: thymol disrupts *Staphylococcus* biofilms.
+
+### The synergy profile — thyme is the protocol's other potentiator
+
+Alongside clove, thyme is the item that most consistently makes other things
+work better:
+
+- **32-fold MIC reduction**: *T. vulgaris* EO and thymol synergised with
+  **fluconazole and amphotericin B** against resistant *Candida*.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC12108346/
+- Synergy with **imipenem** against carbapenem-resistant *A. baumannii*, with
+  docking putting carvacrol at −8.1 kcal/mol against D-alanine:D-alanine ligase.
+  **Direct contrast with peppermint, which showed no synergy with
+  ciprofloxacin against the same organism.**
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12137262/
+- Synergy with **vancomycin** in the mouse model above.
+- Synergy with **piperine** — black pepper's compound, also on this page —
+  against *Candida* biofilm, reducing attachment and hyphal extension.
+- And from the clove audit: **carvacrol synergised with eugenol** on
+  pre-established biofilms, while the lecithin audit found lecithin **enhanced**
+  both carvacrol and eugenol.
+
+Four items on this page — thyme, oregano, clove and lecithin — keep turning up
+in each other's synergy results. That is the most coherent mechanistic story in
+the protocol.
+
+### Notes carried out of this audit
+
+- The page's Cough / Human card (Source 108, EMA assessment report) is a
+  genuine human result but is not a germ outcome, and the page correctly files
+  it under Cough rather than any of the five targets. Its note that there was
+  no placebo group is the right caveat.
+- The page's Bacteria caveat — doses far above the thymol in 3/4 tsp — is
+  accurate and should be kept.
+- If a card is added for fungi, Lab is the honest chip, and the larval model
+  should not be called an animal study.
+- Biofilms can move to Animal, provided the card says the mouse result was
+  thymol **with vancomycin**, not thymol alone.
+- No change made to the page this pass.
