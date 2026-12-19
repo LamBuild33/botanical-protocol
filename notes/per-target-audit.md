@@ -2793,3 +2793,175 @@ liver signals the page documents separately and nowhere together.**
   adulterated spices, including with lead chromate as a colourant. At 3 g a day
   for months, sourcing is a live question the page does not address.
 - No change made to the page this pass.
+
+---
+
+## Ginger — audit complete 2026-12-18
+
+*Zingiber officinale* Roscoe, **½ tsp dried powder = 0.90 g**. Page item id
+`ginger`, checked as whole ginger, verdict "No official limit"; comparison table
+uses 1.8 g per tsp. Sources 13, 61, 66–70, 79–81, plus StatPearls and the UK
+Committee on Toxicity in the source list.
+
+**Two findings, pointing in opposite directions:** the page understates ginger's
+bacteria evidence, and overstates its bleeding risk. A third concerns the form
+the page uses.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 0 | mice (schistosomes), animals (*Giardia*) | yes | Animal | correct, **Source 61 under-credited** |
+| Bacteria | **1 positive pilot** | gerbils | yes | Animal | **human exists, very weak** |
+| Fungi | 0 | 0 | yes | Lab | correct |
+| Viruses | 0 | 0 | yes | Lab | correct, **and well flagged** |
+| Biofilms | 0 | 0 | yes | Lab | correct |
+
+### Credit where it's due first
+
+**The virus line is the single most self-critical sentence on the whole page:**
+"Fresh ginger (not dried) blocked RSV… **Dried ginger, used in this protocol, did
+not work as well.**" That is the page telling the reader its own form is the
+weaker one. Rule 5 applied to preparation, not just species — and almost nothing
+else on the page does this.
+
+**The StatPearls citation is likewise honest** — 4 g/day "attributed to the FDA,
+**not confirmed by a regulator**." That caveat is the right instinct and is
+exactly what handoff rule 6 asks for.
+
+### Bacteria — there is a human study, and the page has none
+
+**Ginger in *H. pylori*-positive functional dyspepsia** (*Adv Pharm Bull*,
+PMC6664109) used **dried ginger rhizome powder** — the page's own form — in
+patients with *H. pylori*-positive functional dyspepsia, with eradication
+assessed by stool antigen test. Reported: **a 53.3% *H. pylori* eradication rate
+(P = 0.019)**, plus significant improvement in dyspeptic symptoms including
+gastric fullness and nausea.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6664109/
+
+**Read this with real caution.** It is a **before-after pilot with 15 patients
+and no control group**. The paper itself noted that ginger's effect on *H.
+pylori* eradication "has not yet been assessed in any clinical trial" — this was
+the first attempt. A 53% clearance rate from a spice powder alone would be
+extraordinary if it held up; an uncontrolled before-after design in 15 people is
+precisely the design that generates numbers like that, and stool antigen testing
+can return false negatives. **It is a reason to look again, not a reason to
+believe.**
+
+A second, more recent human study used a **different variety**: *Zingiber
+officinale* var. *Rubrum* (red ginger) capsules at 500 mg or 1 g **added to
+standard eradication therapy**, 30 patients with chronic *H. pylori* ulcers, 2
+weeks, at Sebelas Maret University Hospital (July 2024–June 2025). **Rule 4
+applies** — var. *Rubrum* is not the ordinary ginger powder on this page — and
+its endpoints were TNF-α, IL-6, IL-1β, MDA and quality of life, **not clearly
+eradication**. https://tis.wu.ac.th/index.php/tis/article/view/12656
+
+So: a Human chip for bacteria would be defensible on the first study but would
+overstate it badly without the caveats. **The honest position is that ginger has
+the page's only human germ result that is both positive and about the gut** —
+and it rests on 15 uncontrolled patients.
+
+Source 68 (gerbils) checks out and supports the Animal chip independently.
+
+### The bleeding claim is stated more confidently than the evidence supports
+
+The page says this three times: the safety list ("turmeric, ginger, and garlic
+each thin the blood a little, and **the effects add up**"), the ginger note
+("Ginger may reduce platelet clumping and can add to the effect of blood
+thinners"), and the StatPearls entry.
+
+**The systematic review on exactly this question reaches a different verdict.**
+Marx et al., *PLoS ONE* 2015;10(10):e0141119 — the first systematic appraisal of
+a concern the authors describe as "widely-cited… both within the published
+literature and to clinicians":
+
+- **Of eight clinical trials, four found ginger reduced platelet aggregation and
+  four found no effect.**
+- Conclusion: **"The evidence that ginger affects platelet aggregation and
+  coagulation is equivocal and further study is needed."**
+- Lumb et al.: no significant effect on bleeding time, platelet count or
+  thromboelastography.
+- Leung et al., **314 patients on warfarin**: ginger, along with every other
+  complementary therapy assessed, **was not associated with bleeding risk or
+  abnormal INR**.
+https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0141119
+
+**And at four times this page's dose:** seven days of **3.6 g/day of dried ginger
+powder did not affect INR or platelet aggregation in warfarin users**. A
+systematic review of pharmacokinetic interactions found **ginger, garlic, ginseng
+and cranberry had no significant effect on warfarin** pharmacokinetics or
+pharmacodynamics.
+
+**What keeps it from being dismissed** — and this should be stated too:
+
+- A placebo-controlled RCT in 20 coronary artery disease patients found **a
+  single 10 g dose significantly inhibited platelet aggregation** (details not
+  reported in the original).
+- **Case reports** of raised INR: a woman stable on phenprocoumon whose INR rose
+  above 10 after starting dried ginger and ginger tea, and another on warfarin.
+- A **prospective longitudinal study of 171 patients on warfarin** found a higher
+  risk of self-reported bleeding.
+- Warfarin labelling does list a potential ginger interaction, **mechanism
+  unknown**.
+
+**Net reading:** the real signal is narrow — confined to people already taking
+anticoagulants, and carried mainly by case reports and one longitudinal study,
+against controlled trials at higher doses that found nothing. **The page's "each
+thin the blood a little, and the effects add up" is an additive claim across
+three items for which no direct evidence was found.** The underlying advice —
+mention it before surgery or dental work — is sensible and cheap either way, so
+nothing here argues for removing the warning. It argues that **ginger is the
+weakest of the three legs it stands on**, and 0.90 g is well under the doses
+that found nothing.
+
+### Drying: helps for inflammation, hurts against germs
+
+The page flags this for RSV. The chemistry generalises, and **not in the
+protocol's favour for germ purposes.**
+
+On drying, 6-gingerol dehydrates to 6-shogaol. Figures found:
+
+| | 6-Gingerol | 6-Shogaol |
+|---|---|---|
+| Fresh rhizome (dry-weight basis) | ~6,200–6,300 mg/kg | ~29 mg/kg (trace) |
+| After high-temperature drying | ~2,300 mg/kg | ~1,600 mg/kg |
+
+Dried powder carries roughly **3–5 times more shogaols but 60–80% fewer
+gingerols** than fresh (*J Chromatogr B*, 2016), and up to **sevenfold more
+6-shogaol** between cold drying and drying at 80 °C.
+
+**For inflammation, that trade is favourable** — 6-shogaol is more potent than
+6-gingerol as an antioxidant and anti-inflammatory, attributed to an
+electrophilic Michael acceptor moiety absent in the gingerols
+(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8914105/).
+
+**For germs, the one direct comparison found runs the other way:** a review of
+gingerol and shogaol activities reports that **the dehydration product was *less*
+active than gingerol, "suggesting that the degradation process may result in
+reduced antimicrobial activity against *H. pylori*."** Combined with the page's
+own RSV line, that is **two of the five targets where the dried form is
+specifically the weaker one.**
+
+**One honest counterweight:** a study of drying methods found **hot-air-dried
+ginger the most potent antimicrobially** (lowest MICs), ahead of solar-tunnel and
+open-sun drying, with better activity against Gram-positive than Gram-negative
+bacteria (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6099745/). So drying is
+not uniformly bad for antimicrobial activity, and **the drying method of
+whatever powder is bought is an unrecorded variable.**
+
+### Notes carried out of this audit
+
+- **Source 61 is under-credited.** The paper behind it ("Turmeric and ginger
+  extracts reduced *Giardia* in lab tests and in infected animals") appears only
+  on the **turmeric** card. It supports an equivalent ginger parasite line and
+  ginger's card does not carry it. Worth deciding whether both cards should cite
+  it. *(Reporting only — no change made.)*
+- **Ginger is the mirror image of turmeric on this page.** Both have strong human
+  evidence that is not about germs (nausea across 109 randomised trials; period
+  pain), weak germ evidence, and a shared *Giardia* animal paper. Turmeric's one
+  human germ result is a failure; ginger's is a 15-patient uncontrolled success.
+- **The dose is conservative.** 0.90 g sits below the 1 g/day the UK Committee on
+  Toxicity calls well tolerated, and well below the 1.95 g/day at which about 25%
+  reported heartburn in one study — relevant because the page already warns that
+  cayenne and ginger can add to peppermint oil's heartburn risk.
+- **No evidence found** for ginger against fungi, viruses or biofilms in any
+  animal or human study — all three remain lab-only, correctly.
+- No change made to the page this pass.
