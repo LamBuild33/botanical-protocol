@@ -991,3 +991,172 @@ lecithin with this combination.
   to emulsify, and the one on-point study suggests that job may also make the
   clove, oregano and thyme components work better rather than worse.
 - No change made to the page this pass.
+
+---
+
+## Ceylon cinnamon — audit complete 2026-12-18
+
+*Cinnamomum verum* J. Presl, synonym *C. zeylanicum* Blume, bark. Page item id
+`cinnamon`, "In the cup", 1/2 tsp, sources 176/177/178, research cards at
+Sources 179–183.
+
+The existing card is the best-developed in the protocol: five parasite entries
+plus an explicit "No human study" card. This audit confirms the parasite
+picture, adds one new animal study, and finds **human evidence for two targets
+the page currently claims nothing for**.
+
+| Target | Human | Animal | Lab | Tier |
+|---|---|---|---|---|
+| Parasites | 0 | 5 (4 on page + 1 new) | several | 2 (Animal) |
+| Bacteria | **2 (1 negative alone, 1 positive as add-on)** | 1 gut-flora | many | **1 (Human)** |
+| Fungi | **3 (all topical)** | 0 mammal | many | **1 (Human)** |
+| Viruses | 0 | **0 for this species** | several | 3 (Lab) |
+| Biofilms | 0 | 0 mammal | many, strong | 3 (Lab) |
+
+### Bacteria — two human trials, opposite results, and the difference matters
+
+- **Negative alone.** Nir, Potasman, Stermer, Tabak and Neeman, *Helicobacter*
+  2000;5(2):94–97. Randomised, placebo-controlled pilot. Alcoholic cinnamon
+  extract **40 mg twice daily (80 mg/day) for 4 weeks**, colonisation measured
+  by urea breath test before and after. Mean counts went 22.1 → 23.9 in the
+  cinnamon group and 24.4 → 25.9 in controls: eight patients fell, seven rose.
+  A systematic review records the result as a **"slight and non-significant
+  improvement in urea breath counts"**. The authors' own conclusion:
+  **"cinnamon extract, at a concentration of 80 mg/day as a single agent, is
+  ineffective in eradicating *H. pylori*."** Well tolerated, side effects
+  minimal. Participant numbers are reported inconsistently across sources — 15
+  in some, "32 underwent gastroscopy, 23 completed" in the systematic review.
+  https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1523-5378.2000.00014.x
+  https://www.mdpi.com/1420-3049/26/8/2272
+- **Positive as an add-on.** Imani et al., *J Herbmed Pharmacol*
+  2020;9(1):55–60. Randomised clinical trial, 98 patients. Both arms received
+  standard triple therapy (clarithromycin, amoxicillin, pantoprazole); the
+  cinnamon arm also received a cinnamon extract capsule. **Eradication 73.47%
+  versus 53.06% (P = 0.036)**, and fewer treatment side effects. Conclusion:
+  cinnamon as assisted therapy. **Caveat: the control arm's 53.06% is low for
+  triple therapy**, which usually runs 80–90%, so the gap may partly reflect an
+  underperforming comparator. https://herbmedpharmacol.com/PDF/jhp-9-55.pdf
+
+**Same shape as black pepper: ineffective alone in people, useful alongside the
+drug.** Neither trial confirms which *Cinnamomum* species was used, which
+matters here more than anywhere (see the species section below).
+
+Animal, gut flora rather than infection:
+
+- Mice with colitis fed cinnamon essential oil had improved gut microbiome
+  diversity and richness, with **decreased *Helicobacter* and *Bacteroides***
+  and more short-chain-fatty-acid producers. A flora-composition result, not an
+  infection-clearance result.
+
+Lab: cinnamon extract inhibited *H. pylori* growth at concentrations typical of
+common antibiotics; cinnamaldehyde completely inhibited both sensitive and
+resistant strains; *C. zeylanicum* showed the most inhibitory effect on
+*H. pylori* among species compared, with essential oil IC50 of 0.3 µL/mL.
+
+### Fungi — three human studies, all topical, all essential oil
+
+- **Randomised trial.** Araújo et al., *Spec Care Dentist* 2021. Randomised,
+  controlled, blinded, 36 people with oral thrush: *C. zeylanicum* Blume
+  essential oil mouthwash and spray at 0.5 mg/mL (n=18) versus nystatin
+  100,000 IU/mL (n=18). Both reduced signs and symptoms (cinnamon p<0.0339,
+  nystatin p<0.0139). **Mycologically, cinnamon cut *Candida* by 61% on oral
+  mucosa and 33% on dentures.** A 2026 systematic review puts nystatin's
+  reductions at **89% and 83%** on the same surfaces, so **cinnamon worked but
+  was clearly weaker than the standard drug**, and the between-group clinical
+  difference was not significant (p = 0.4124).
+  https://pubmed.ncbi.nlm.nih.gov/33475184/
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC13764656
+- **Phase I safety trial.** 15 healthy denture users applied *C. zeylanicum*
+  leaf essential oil solution at MIC, three times daily for 15 days. **No
+  adverse clinical signs.** Useful human safety data, though for a mouth rinse
+  rather than something swallowed.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4276295/
+- **Earlier pilot.** Quale, Landman, Zaman, Burney and Sathe, *Am J Chin Med*
+  1996;24:103–9: in vitro activity of *C. zeylanicum* against azole-resistant
+  and sensitive *Candida*, plus a pilot study of cinnamon for oral candidiasis.
+  Result not read; listed for completeness.
+
+Lab: *C. zeylanicum* bark and leaf oils were fungicidal at very low
+concentrations against *C. albicans* and the drug-resistant *C. auris*.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7502450/
+
+### Parasites — confirming the page, plus one new study
+
+The five entries already on the page (Sources 179–183) check out, and Source
+182 is genuinely *C. verum*. One addition:
+
+- **New.** Mice naturally infected with *Aspiculuris tetraptera* (a pinworm),
+  *Cinnamomum verum* bark extract, in vitro and in vivo, compared with
+  albendazole. Helminthologia 2025.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12498209/
+
+The page's own caveat on this card — "The animal studies used concentrated
+extracts, not ground cinnamon" — is correct, and this audit finds it applies to
+almost every finding for every target below as well.
+
+### Viruses — and the most-cited in vivo result is the wrong species
+
+- **Excluded, wrong species.** Hayashi et al., *Antiviral Research*
+  2007;74(1):1–8, is the study everyone cites: trans-cinnamaldehyde inhibited
+  influenza A/PR/8 **in vitro and in vivo**, in mice infected with the
+  lung-adapted PR-8 virus. But the paper derives it from **Cinnamomi cortex,
+  *Cinnamomum cassia* Blume** — cassia, not Ceylon. Under handoff rule 4 this
+  does not transfer, and it is the only in vivo antiviral cinnamon result
+  there is. https://www.sciencedirect.com/science/article/abs/pii/S0166354207000228
+- Lab for the right species: *C. verum* extract was active in cells infected
+  with influenza A (H1N1); *C. verum* bark extract was reported highly
+  effective against HIV-1 and HIV-2 replication in cells; *C. verum* bark
+  essential oil and (E)-cinnamaldehyde showed enzyme-based activity against
+  ACE2 and viral targets at 20 µg/mL — an enzyme assay, not live virus in
+  animals. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10975636/
+- No human antiviral study found.
+
+### Biofilms — lab only, but the strongest lab case in the protocol so far
+
+*Cinnamomum* has a dedicated biofilm review. Front Cell Infect Microbiol 2022.
+https://frontiersin.org/articles/10.3389/fcimb.2022.930624/full
+
+- *Cinnamomum* oil **destroyed 99% of pre-established *Candida* biofilm**.
+- Bark essential oil suppressed *E. coli* metabolic activity and biofilm
+  formation by **99% and 100%**; reductions of *E. coli* ATCC 25922 biofilm
+  ranged 24.45–98.09%.
+- *C. albicans* biofilm formation cut by almost 70%.
+- *C. verum* **bark** oil had the best activity against four strains of
+  *E. coli* O157:H7, MIC 0.0075% v/v, with virulence also tested in the
+  *C. elegans* roundworm. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7911385/
+- *C. verum* **leaf** oil reduced adhesion, retarded biofilm development and
+  destroyed established *Candida* biofilms; MBIC50 under 0.2 mg/mL for
+  established biofilms, 1.0 mg/mL preventing progression, with minimal toxicity
+  to human cells. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487610/
+- *C. zeylanicum* oil against *Staphylococcus* from dog ear infections: on
+  mature biofilm, biomass barely changed but viable cells fell by **three
+  orders of magnitude**. A useful distinction — the slime stayed, the bacteria
+  in it died. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8773145/
+- Trans-cinnamaldehyde cut foodborne biofilms: *Listeria monocytogenes* above
+  0.5 mg/mL, *Pseudomonas putida* above 0.13 mg/mL.
+- Excluded, wrong species: *Cinnamomum camphora* (camphor tree) biofilm work.
+- No mammal and no human biofilm study found.
+
+### Notes carried out of this audit
+
+- **Species is the central issue for this item and the page is right to name
+  Ceylon.** Three things turn on it: the only in vivo antiviral result is
+  cassia; neither human *H. pylori* trial states the species; and *C. verum*
+  essential oil is reported in the literature to be **adulterated with
+  *C. cassia***. That last point connects directly to the page's existing
+  coumarin note, which already reasons about what happens "if it turned out to
+  be cassia". The same uncertainty that drives the coumarin caution also
+  undercuts which evidence applies.
+- **Preparation is the second issue.** The page item is 1/2 tsp of ground bark,
+  swallowed. Nearly everything above uses concentrated extract or essential
+  oil, and the fungal and biofilm work is largely **leaf** oil, which is
+  eugenol-rich, where bark oil is cinnamaldehyde-rich. They are not
+  interchangeable. The page already says this on the parasite card; it is true
+  across the board.
+- **Route** for the human fungal evidence is mouthwash and spray — in the
+  mouth, not swallowed.
+- If cards are added in the finalising pass, the defensible ones are a Bacteria
+  / Human pair that states both results honestly (ineffective alone, helped
+  alongside antibiotics) and a Fungi / Human entry that says topical and
+  weaker than nystatin. A Biofilm / Lab entry would also be well supported.
+- No change made to the page this pass.
