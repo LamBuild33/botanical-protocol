@@ -3774,3 +3774,157 @@ Two refinements:
 - **No duration cap is the right call** — EMA's figure is a daily food-level amount
   with a large tolerability dataset behind it.
 - No change made to the page this pass.
+
+---
+
+## Black seed oil — audit complete 2026-12-18
+
+*Nigella sativa* L., oil. **1 tsp (4.9 mL)**, stirred into the olive/coconut oil
+with the peppermint oil and olive leaf extract. Page item id `blackseed`, titled
+**"Black seed oil (thymoquinone)"**, compared as whole oil, no duration cap.
+Sources 55–59 (germs), 84–87 (other outcomes), plus Zaoui 2002 and Fallah
+Huseini 2013.
+
+**Two findings, both about what is actually in the spoon.** The dose is
+well-sourced to a human trial of the oil; the bacteria chip is from a human trial
+of **ground seeds**; and "1 tsp of black seed oil" does not define a thymoquinone
+dose at all.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 0 | mice (oral) | yes | Animal | correct |
+| Bacteria | 1, **ground seeds** | 0 | yes | Human | **correct but form-mismatched** |
+| Viruses | 1, **no placebo** | 0 | yes | Human | correct, **page flags it** |
+| Fungi | 0 | 0 | yes | Lab | correct |
+| Biofilms | 0 | 0 | yes | Lab | correct |
+
+### The bacteria chip tested seeds, not oil
+
+Source 57 is **Salem et al., *Saudi J Gastroenterol* 2010;16(3):207–14** — a
+randomised controlled trial in non-ulcer dyspepsia, four arms over four weeks:
+
+| Arm | n | Eradication |
+|---|---|---|
+| Triple therapy (clarithromycin + amoxicillin + omeprazole) | 23 | **82.6%** |
+| 1 g *N. sativa* + 40 mg omeprazole | 21 | **47.6%** |
+| **2 g *N. sativa* + omeprazole** | 21 | **66.7%** |
+| 3 g *N. sativa* + omeprazole | 23 | **47.8%** |
+
+Only the 2 g arm was statistically indistinguishable from triple therapy; **1 g
+and 3 g were both significantly worse.**
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3003218/
+
+**Two problems the page's wording doesn't surface.**
+
+**1. The trial used ground seeds.** The paper is explicit: "*N. sativa*, **supplied
+as ground seeds**, in three doses (1 g/d, 2 g/d and 3 g/d, for 4 weeks)." **The
+page's item is pressed oil.** This is a rule 5 mismatch with real substance behind
+it: **thymoquinone sits in the small volatile fraction of the seed (0.9% of the
+seed in one analysis, of which thymoquinone was 37.6%), while most of what is sold
+as "black seed oil" is the fixed, pressed oil** — about 30% of the seed and
+largely fatty acids. **2 g of ground seed and 1 tsp of pressed oil are not
+interchangeable in thymoquinone terms**, and no conversion between them was found.
+
+**2. The dose-response is non-monotonic, and that is a red flag.** 1 g gave 47.6%
+and 3 g gave 47.8% — **nearly identical** — while the middle 2 g dose gave 66.7%.
+With about 21 patients per arm, **a middle dose beating both its neighbours looks
+more like noise than like a dose-response**, and the single result the page's card
+rests on is that middle arm. The paper's conclusion — that *N. sativa* seeds
+possess "clinically useful anti-*H. pylori* activity, comparable to triple
+therapy" — rests on one of four arms.
+
+**The page's card is defensible but vague:** "black seed plus an acid reducer
+cleared *H. pylori* in some patients, compared with standard triple therapy." It
+is accurate that an acid reducer was involved (all three *N. sativa* arms got
+40 mg omeprazole, which has anti-*H. pylori* activity of its own) and "in some
+patients" is not wrong. **But it conceals that the tested form was seed, not oil,
+and that two of the three doses failed.** *(Reporting only — no change made.)*
+
+**This is the fourth item on the page tested against *H. pylori* in people.** With
+turmeric (failed), garlic (failed alone), berberine (works as an adjunct), and now
+black seed (one arm of four, as ground seed) — *H. pylori* is the most-tested
+target across this protocol and the results are mostly unimpressive.
+
+### "1 tsp of black seed oil" does not define a thymoquinone dose
+
+**The page names the item after thymoquinone.** But thymoquinone content in retail
+black seed products varies enormously, and **there is no regulatory standard for
+it.**
+
+| Survey | Products | Thymoquinone range | Spread |
+|---|---|---|---|
+| Malaysian market survey | 10 oils (bottles and capsules) | **0.07% – 1.88% w/w** | **27-fold** |
+| Khaikin et al., *Nutrients* 2022 | 6 oils + 5 capsules | **~0.003% – 0.81%** | **over 250-fold** |
+| Another commercial screening | — | **3 – 809 mg per 100 g** | ~270-fold |
+
+Bottled oils ran 0.14–1.88% and capsules 0.07–1.86% in the Malaysian survey. The
+variation is attributed to **seed origin, harvest timing, storage and extraction
+method**. Khaikin et al. concluded that **"black seed products should be regulated
+regarding TQ content to enable consumers to buy black seed food supplements of
+known content."** https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9460610/
+
+**Our arithmetic, not the sources':** 1 tsp is about 4.9 mL, roughly 4.5 g of oil.
+At the Malaysian range that is **about 3 mg to 85 mg of thymoquinone**; at
+Khaikin's lower bound it falls under a milligram. **So the same instruction can
+deliver a fraction of a milligram or the better part of a hundred, depending
+entirely on which bottle is bought.**
+
+**The page's comparison table says "Compared as whole oil," which is the right
+call** — it avoids claiming a thymoquinone figure the page cannot know. **The
+tension is with the item's own title**, which names thymoquinone as the active
+compound. This is the same class of problem as oregano's chemotype variation, **but
+with a wider spread and no regulatory standard at all.** *(Reporting only.)*
+
+### The dose itself is well-sourced
+
+**1 tsp traces to a human trial of the oil**: Fallah Huseini et al., *Phytotherapy
+Research* 2013 — **2.5 mL of black seed oil twice daily for 8 weeks in 70 healthy
+adults**, i.e. **5 mL/day against the page's 4.9 mL/day.** A close match, from a
+trial of the right form, in healthy people, at a duration longer than most items'
+caps. **That is better dose provenance than pomegranate peel or pumpkin seeds.**
+
+Note the division of labour, though: **the dose comes from a metabolic trial of
+the oil, while the germ evidence comes from trials of seeds and of unspecified
+preparations.** The page is consistent in using the oil throughout, which is the
+honest choice; it just means the dose and the germ chips come from different
+places.
+
+### The other cards, checked
+
+- **Parasites (Source 55), Animal:** *Schistosoma mansoni* in mice with **orally
+  administered** *N. sativa* oil — the right form and the right route for this
+  page. Correct as chipped; no human study found.
+- **Viruses (Source 56), Human:** the hepatitis C study in Egypt, and **the page
+  says "No placebo group" right on the card.** That is the correct caveat and it is
+  already there.
+- **Fungi (Source 58) and Biofilms (Source 59):** both lab, both correctly chipped.
+  No animal or human study found for either.
+
+### One favourable interaction — the first found in this audit
+
+Every protocol-level interaction found so far has run against the user:
+pepper raising curcumin and berberine exposure, oregano oil threatening the yeast,
+antifungals and antibacterials versus the probiotics. **This one runs the other
+way.** The page's own **Source 87** reports **thymoquinone protecting rats against
+chemically induced long-term liver injury** — and the audit has now flagged two
+hepatic signals in this protocol (turmeric with piperine, and berberine under
+EFSA's January 2026 draft). **Black seed oil is at least not adding to that load,
+and animal evidence suggests it may partly offset it.** *(An animal finding, not a
+claim about people, and not a reason to rely on it.)*
+
+### Notes carried out of this audit
+
+- **The blood-sugar grouping is accurate and well placed.** The page groups
+  berberine, black seed oil, propolis and olive leaf extract as additive
+  blood-sugar lowerers with a doctor warning (Sources 7, 86, 144, 147, 185) —
+  **four items, correctly identified, with the additive risk stated.** This is the
+  page's best multi-item safety note.
+- **No duration cap**, and the 8-week Fallah Huseini trial supports at least that
+  long at this dose in healthy adults. Defensible.
+- **Tooling note for the handoff:** `pubmed.ncbi.nlm.nih.gov` article pages now
+  return a Google reCAPTCHA interstitial to WebFetch. **No attempt was made to get
+  around it.** PMC (`pmc.ncbi.nlm.nih.gov/articles/...`) served the same paper's
+  full text, and web search surfaced the abstract figures. Use PMC first for
+  anything behind a PubMed link. This is in addition to the handoff's existing note
+  that `eutils` is blocked by the URL allowlist.
+- No change made to the page this pass.
