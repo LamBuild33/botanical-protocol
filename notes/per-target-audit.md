@@ -3624,3 +3624,153 @@ colds, from a different strain, in combination.
   specific things this protocol delivers — the yeast against berberine, the
   bacterium against carvacrol and thymol.
 - No change made to the page this pass.
+
+---
+
+## Pumpkin seeds — audit complete 2026-12-18
+
+*Cucurbita* sp. — **the page does not name a species**, which turns out to matter
+a great deal. **Up to 20 g (about 2½ tbsp)**, eaten plain, in a smoothie or as a
+snack, with lunch. **No duration cap** — reasonable for a food. Page item id
+`pumpkin`; sources 139–142.
+
+**The page's sourcing is good and its dose is defensible on safety grounds.** The
+finding is that **its Human parasite chip comes from a regimen several times
+stronger than the page's, prepared differently, and accompanied by a purgative
+the page does not include.**
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 1 | 3 (**one negative**) | yes | Human, Animal ×3 | **correct, but dose-distant** |
+| Bacteria | 0 | 0 | — | *none* | nothing found |
+| Fungi | 0 | 0 | — | *none* | nothing found |
+| Viruses | 0 | 0 | — | *none* | nothing found |
+| Biofilms | 0 | 0 | — | *none* | nothing found |
+
+Pumpkin seed is a **parasite-only item**; nothing was found for the other four
+targets at any level, consistent with the page carrying no cards for them.
+
+### The dose gap, and the missing purgative
+
+Source 139 (Li et al., *Acta Tropica* 2012;124(2):152–7) is the Human chip. The
+page's card is accurate about what it found — "9 of 12 people with tapeworm who
+took pumpkin seeds alone passed the whole worm, after about 14 hours on average.
+A small group" — and it correctly notes that **areca nut is not recommended
+here**, excluding the combination arm.
+
+**What the page does not carry is how the seeds were given.** The trial's protocol,
+described in a companion paper from the same group:
+
+> **120 g of peeled raw pumpkin seeds**, then 200 mL of areca nut extract from
+> 80 g of dry areca slices, then **magnesium sulfate solution as a purgative at
+> 0.5 g/kg body weight**, taken in order at 40-minute to 1-hour intervals **in
+> the morning on an empty stomach**.
+
+The trial abstract gives the range as **50–100 g of pumpkin seeds**; a secondary
+account puts it at **60–120 g depending on body weight, soaked, peeled and ground
+into a paste**.
+
+**Against the page's up to 20 g, eaten whole as a snack, with lunch, and no
+purgative.** Four differences, each pulling the same way:
+
+| | Li 2012 | This page |
+|---|---|---|
+| Amount | **50–120 g** | **up to 20 g** |
+| Form | soaked, peeled, **ground to a paste** | whole seeds, snack or smoothie |
+| Timing | **empty stomach**, morning | **with lunch** |
+| Follow-up | **magnesium sulfate purgative** | none |
+
+**The purgative is not incidental.** The proposed mechanism is that cucurbitin
+paralyses the worm so it releases its grip on the gut wall — **expulsion then
+depends on something moving it out.** A protocol that omits the purgative omits
+part of what produced the result. *(Mechanism as described in the literature; the
+inference about the page is ours.)*
+
+**Dose is 2.5 to 6 times lower, before accounting for form, timing and the
+purgative.** The Human chip is accurate about the study and distant from the
+page's regimen.
+
+### Species is unnamed, and the likely one is the weakest
+
+**Cucurbitin — 3-amino-3-carboxypyrrolidine — is the anthelmintic constituent**,
+and its content varies widely *between* species and *within* them. Per EMA's own
+assessment report and a review of the same data, calculated on whole seeds:
+
+| Species | Cucurbitin |
+|---|---|
+| ***C. maxima*** | **0.53–1.94%** |
+| ***C. moschata*** | **0.4–0.84%** |
+| ***C. pepo*** | **0.18–0.66%** |
+
+**A tenfold spread from the bottom of *C. pepo* to the top of *C. maxima*.**
+
+**The page's shopping list says only "organic pumpkin seeds."** Commercial shelled
+pepitas are overwhelmingly ***C. pepo*** (the hull-less *styriaca* type) — **the
+lowest-cucurbitin species of the three.** Meanwhile the anthelmintic reputation in
+humans and livestock attaches to ***C. moschata* or *C. maxima***, a point made
+explicitly by the paper behind the page's own Source 142.
+
+**Combining the two gaps (our arithmetic, not the sources'):** 20 g of *C. pepo*
+at 0.18–0.66% delivers roughly **36–132 mg of cucurbitin**. The trial's 120 g, at
+the ranges above, delivers roughly **480 mg to 2.3 g**. **So the delivered active
+compound may differ by something like four- to sixtyfold.**
+
+Two further wrinkles:
+
+- **Cucurbitin "occurs only in the free state in *Cucurbita* seeds and is best
+  extracted from the defatted and decorticated seed with water at 50 °C."** Whole
+  seeds chewed as a snack are not that — which is likely why the trial soaked,
+  peeled and ground them into a paste.
+- **One source gives far higher figures** (1.66–6.63% for *C. pepo*, 5.29–19.37%
+  for *C. maxima*) — an order of magnitude above EMA's. It is a low-quality
+  source and **EMA's figures are preferred**, but the discrepancy is worth knowing
+  about if these numbers are ever used on the page.
+
+### The EMA figure is sound — and the report contains a wider range
+
+The limits box says: "Food. The European Medicines Agency's daily amount for
+pumpkin seed is up to 20 g." **That is a real regulatory figure and the right kind
+of source** (rule 6). The page's source entry adds the reassuring detail: **no
+side effects in 96% of 2,245 patients.**
+
+Two refinements:
+
+- **EMA lists anthelmintic use as an indication**, not only the urinary one — its
+  assessment report gives "**Indications: anthelmintic (taenifugae) and benign
+  prostatic hyperplasia.**" So the page is not borrowing a figure from an
+  unrelated use, which is better than it might have been.
+- **But the report carries several dose figures**, not one: "Daily dose up to
+  20 g"; "10–30 g of pumpkin seed, as ground seed"; "an average daily dose: 10 g";
+  "10–20 g of the seeds"; and one traditional dosage of "**1–2 heaped tablespoons
+  (15–30 g) taken with fluid, morning and night**" — which is **30–60 g a day.**
+  **The page chose the conservative end**, which is a defensible choice and worth
+  recording as a choice rather than as the only figure available.
+
+### The animal cards, checked
+
+- **Source 141 (piglets, 97.5% fewer nodular worms)** and **Source 142 (mice, 38–80%
+  fewer roundworms, dose-dependent)** both check out as described. **Source 142 is
+  *C. pepo* extracts** — hot water, cold water and ethanol — at **g/kg dosages**,
+  so **rule 5 applies**: extracts at grams per kilogram are not 20 g of whole
+  seeds. The same paper notes the human and livestock reputation belongs to
+  *C. moschata* or *C. maxima*, **not the species it tested.**
+- **Source 140 is a negative, and the page uses it correctly.** "A related pumpkin
+  species had no effect on a chicken tapeworm" — the page is citing EMA's own
+  assessment to make a **species-non-transfer** point against its own item. That
+  is rule 3 and rule 4 applied together, voluntarily.
+
+### Notes carried out of this audit
+
+- **This is the page's cheapest and safest item, and its chip is its most
+  over-reaching** — not because the study is weak (it is the page's cleanest
+  whole-worm-expulsion result) but because the gap between the study's regimen and
+  the page's is the largest on the page: dose, form, timing, species and a missing
+  purgative, all compounding.
+- **Naming a species would be the single highest-value change** to this item, if
+  the page ever moves to a stronger form: *C. maxima* carries up to tenfold the
+  cucurbitin of *C. pepo*, and the page currently specifies neither.
+- **The bloating warning is correctly sourced** to EMA and is the right caution for
+  a seed eaten in quantity.
+- **No duration cap is the right call** — EMA's figure is a daily food-level amount
+  with a large tolerability dataset behind it.
+- No change made to the page this pass.
