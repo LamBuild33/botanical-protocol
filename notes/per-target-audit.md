@@ -1160,3 +1160,174 @@ https://frontiersin.org/articles/10.3389/fcimb.2022.930624/full
   alongside antibiotics) and a Fungi / Human entry that says topical and
   weaker than nystatin. A Biofilm / Lab entry would also be well supported.
 - No change made to the page this pass.
+
+---
+
+## Clove — audit complete 2026-12-18
+
+*Syzygium aromaticum*, dried flower bud. Page item id `clove`, "In the cup",
+1/4 tsp (1/2 tsp maximum, weight-based), sources 3/25, research cards at
+Sources 50–54 and 91.
+
+Clove is the only item whose card already covers all five targets. **It is also
+the best-evidenced item audited so far**, and this pass finds grounds to
+upgrade four of the five chips.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 0 | **2, both swallowed** | many | Lab | **Animal** |
+| Bacteria | **4, all topical** | 1 (rat) | many | Lab | **Human, topical** |
+| Fungi | **1, topical + combination** | 3 (one swallowed) | many | Animal | **Human, topical** |
+| Viruses | 0 | 1, **topical to the eye** | many | Animal | Animal, route needs stating |
+| Biofilms | 0 | **1 (rat ear model)** | many | Lab | **Animal** |
+
+### Parasites — two swallowed animal studies, both modest
+
+- **Mice, *Cryptosporidium*.** Clove oil **33 mg/kg once daily** from day 7
+  after infection for 8 days, 6 mice per group, 42 mice across 7 groups, clove
+  given alone. Oocyst reduction **74.65%** — but that was **the lowest of every
+  treated group, significantly below the others (P < 0.0001)**. The ranking:
+  zinc 98.3%, then *Lactobacillus acidophilus* LB and dill seed oil at 95.77%
+  each, then nitazoxanide 91.55%, then clove 74.65%. **A probiotic and plain
+  zinc both beat clove.** Worth noting given the protocol carries
+  *L. plantarum*. Infect Drug Resist 2022.
+  https://www.dovepress.com/the-effects-of-commercially-available-syzygium-aromaticum-anethum-grav-peer-reviewed-fulltext-article-IDR
+- **Mice, *Schistosoma mansoni*.** El-kady et al., Infect Drug Resist 2019.
+  Eugenol **by mouth**, three groups of 8 adult male BALB/c mice: untreated,
+  eugenol, praziquantel. Eugenol cut total worm recovery by **19.2%**
+  (P < 0.05) — while **praziquantel yielded no live worms at all**. The egg
+  development pattern showed no marked difference, so it did not affect eggs.
+  The paper's real finding is anti-inflammatory and antifibrotic effect on
+  liver pathology, not worm killing.
+  https://www.dovepress.com/eugenol-a-potential-schistosomicidal-agent-with-anti-inflammatory-and--peer-reviewed-fulltext-article-IDR
+  - **Citation error found.** A widely cited eugenol review describes this as
+    "a great reduction (19.2%) following a synergistic effect of EUG in
+    combination with conventional drugs". Both halves are wrong: 19.2% against
+    a drug that cleared every worm is not great, and eugenol was tested as its
+    own group, not in combination. Do not reuse that framing.
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC8357497
+
+Lab: *Giardia* (page Source 50) — clove essential oil IC50 134 µg/mL, eugenol
+IC50 101 µg/mL; the oil blocked trophozoite adherence from the first hour and
+killed nearly 50% of the population over time, and the authors concluded
+eugenol was responsible for the activity. Also *Trichinella spiralis* — eugenol
+at the two highest concentrations killed all muscle larvae within 10–24 hours,
+comparable to albendazole. Reviews additionally list eugenol activity against
+*Fasciola*, *Haemonchus contortus*, *Plasmodium*, *Babesia* and *Theileria*.
+
+### Bacteria — four human trials, all in the mouth
+
+- **Cleanest single-agent trial.** 1.6% *S. aromaticum* aqueous extract mouth
+  rinse versus 0.2% chlorhexidine, randomised, 16 participants aged 18–30,
+  salivary *S. mutans* counted before and one hour after rinsing with 30 mL.
+  Small, but clove alone against the standard antiseptic.
+  https://journals.lww.com/aphd/fulltext/2024/22020/antibacterial_effect_of_mouth_rinsing_with_a.16.aspx
+- Clove mouthwash for gingivitis in adolescents: clove extract outperformed
+  clove decoction and no active ingredient (differences 1.89, 1.22, 0.33 by
+  Mann-Whitney).
+- **Combination, so not attributable to clove alone:** a coriander, mint and
+  clove herbal mouthwash RCT cut plaque index from 2.28 to 0.85 over 21 days,
+  beating placebo.
+- **Combination:** a herbal dentifrice with 2% neem, **0.5% clove oil** and
+  0.3% tea tree oil, randomised double-blind, 90 participants with mild
+  gingivitis over 4 weeks against fluoride dentifrice and placebo. Extracts
+  were HPLC-verified for eugenol. https://pmc.ncbi.nlm.nih.gov/articles/PMC12859292/
+
+Animal: the rat ear model under Biofilms below also measured bacterial
+colonisation.
+
+Lab: clove bud oil killed *S. aureus* (page Source 52); clove oil and eugenol
+are more potent against *S. aureus* than most tested organisms; MDR coverage
+includes *E. coli*, *S. aureus* and *Klebsiella pneumoniae*.
+
+### Fungi — a human trial, and the only swallowed animal evidence on the page
+
+- **Human, randomised, double-blind.** Clove and cinnamon supercritical-fluid
+  extract emulgel versus clotrimazole 1% gel for denture stomatitis, **42
+  patients, 21 per arm, topical three times daily for 21 days**. The optimised
+  formula **significantly (p < 0.001) reduced *Candida* colony counts from the
+  denture surface compared with the commercial gel** — that is, it beat
+  clotrimazole on colony counts. **But it is a clove-plus-cinnamon combination
+  and it is topical**, so it cannot be credited to clove alone.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774589/
+- Animal, swallowed: page Source 53, clove by mouth protected mice from oral
+  and gut *Candida*.
+- Animal, topical: clove essential oil against induced *C. albicans* skin
+  infection in mice, 7 days.
+- Animal, systemic: clove oil at 5 and 10 mg/kg in mice with induced systemic
+  *C. albicans*, with IL-6 significantly reduced versus infected controls.
+  Kufa J Vet Med Sci 2023.
+- Toxicity: *S. aromaticum* essential oil showed **no sign of toxicity up to
+  10 mg/mL, 20 times the MIC**, in the *Galleria mellonella* larval model.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11185461/
+
+### Viruses — the page's card is right but the route needs saying
+
+- Page Source 51 is Benencia & Courrèges, *Phytother Res* 2000;14:495–500.
+  Precisely: eugenol was tested against HSV-1 and HSV-2, and **topically
+  applied eugenol delayed the development of herpes-induced keratitis — an eye
+  infection — in mice**. In cells, **eugenol-acyclovir combinations inhibited
+  herpesvirus replication synergistically.** So the in-body result is topical to
+  the eye, not swallowed, and the striking in-vitro finding is synergy with the
+  antiviral drug.
+- **Compound beat the whole bud here.** Tragoolpua & Jatisatienr showed clove
+  bud ethanol extract inhibited HSV by plaque reduction, but **pure eugenol
+  exerted higher antiviral activity than the whole-bud extract**.
+- **A weak or negative recent lab result.** A 2023 study of commercial clove
+  essential oil (eugenol 76.78%) against HSV-1, hepatitis A virus and an
+  adenovirus found **clove oil had a limited effect on herpes virus and minimal
+  efficacy against one of the others**, while its anti-HAV effect was not due to
+  host cell toxicity. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10058340/
+- Lab elsewhere: eugenol inhibits influenza A replication and was active
+  against Ebola virus in vitro; *S. aromaticum* extract showed potential
+  against hepatitis C.
+- No human antiviral study found.
+
+### Biofilms — there is an animal result, so the "Lab" chip understates it
+
+- **Animal.** Eugenol against MRSA and MSSA clinical strains: biofilms in vitro
+  and **bacterial colonisation in vivo in a rat otitis media (ear infection)
+  model**. At sub-MIC, eugenol **significantly decreased *S. aureus*
+  colonisation by 88%**. Eugenol also showed **synergy with carvacrol** in
+  eradicating pre-established biofilms.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4364371/
+- Page Source 54 confirmed: eugenol and cinnamaldehyde against clinical
+  isolates of *Candidozyma auris*; both inhibited the free-floating form and
+  biofilm biomass was considerably reduced for most isolates. In vitro.
+  **Nomenclature note: *Candida auris* has been reclassified as *Candidozyma
+  auris*; the page uses the older name.**
+  https://pubmed.ncbi.nlm.nih.gov/41623123/
+- Eugenol plus antimicrobial drugs eradicated single and mixed biofilms of
+  *C. albicans* and *S. mutans*.
+- Clove oil and eugenol eradicated *Staphylococcus* spp. and *S. mutans*
+  biofilm cells, with the biofilm-state MIC only **2-fold higher** than the
+  free-floating MIC — unusual, since biofilm cells are normally far harder to
+  kill.
+- Eugenol inhibits quorum sensing in *Pseudomonas aeruginosa* and biofilm
+  formation in *E. coli* O157:H7, *Listeria monocytogenes*, *S. aureus* and
+  *C. albicans*; antibiofilm inhibition of 88.27% against *S. aureus* at 4×MIC,
+  and up to about 90% against MDR strains.
+
+### Notes carried out of this audit
+
+- **The compound genuinely carries the activity here, unlike black pepper.**
+  For *Giardia*, eugenol was more potent than the whole oil and the authors
+  attributed the activity to it; for herpes, pure eugenol beat the whole-bud
+  extract. The page's "Clove (eugenol)" heading is therefore fair for clove in
+  a way it was not for pepper. The remaining gap is that the spice is ground
+  bud and most studies use the essential oil, in which eugenol runs 56–90%.
+- **Route splits by target.** Parasites and fungi have **swallowed** animal
+  evidence. Bacteria, viruses and biofilms have in-body evidence only by the
+  **topical** route — mouth rinse, skin, eye, ear. For a swallowed protocol
+  that distinction should be on the cards.
+- **Breadth is wide, magnitude is modest.** Clove hits every target, but its
+  two swallowed parasite results are 74.65% while ranking last behind zinc and
+  a probiotic, and 19.2% against a drug that cleared every worm.
+- **Clove is the protocol's most consistent potentiator.** Eugenol showed
+  synergy with acyclovir, with antibiotics, with antimicrobial drugs on mixed
+  biofilms, and with **carvacrol** — the main compound of oregano and thyme,
+  both on the page. The sunflower lecithin audit separately found lecithin
+  **enhanced** eugenol and carvacrol. Three independent findings point the same
+  way, which is a real argument for clove's place in a combined cup rather than
+  for its solo numbers.
+- No change made to the page this pass.
