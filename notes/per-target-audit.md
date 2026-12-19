@@ -3460,3 +3460,167 @@ and the two facts are never connected on the page.**
   about the thing it is being used for** — gut bacteria, measured as clinical
   outcomes, in thousands of randomised participants.
 - No change made to the page this pass.
+
+---
+
+## L. plantarum — audit complete 2026-12-18
+
+*Lactiplantibacillus plantarum* (reclassified from *Lactobacillus* in 2020, so
+the page's name is the older one). **1 capsule, or as the label says**, with
+lunch, at least 4 hours after the drink, tagged **Up to 12 weeks**. Page item id
+`plantarum`; sources 122–128, 140, and Kullar 2023 in the source list.
+
+**I expected this to be the worse half of the probiotic pair** — *S. boulardii*
+is a yeast that survives antibacterial pressure, while this is a bacterium
+swallowed inside an explicitly antibacterial protocol. **The evidence says the
+opposite, and clearly.** That is the main finding, and it is reassuring rather
+than alarming.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Viruses | 2 | 0 | — | Human ×2 | correct, **attribution loose** |
+| Bacteria | **2: one positive, one negative** | mice (oral) | yes | Human ×2, Animal | **correct and honest** |
+| Parasites | 0 | 0 | — | *none* | nothing found |
+| Fungi | 0 | 0 | some | *none* | lab only |
+| Biofilms | 0 | 0 | some | *none* | lab only |
+
+### The antibacterial conflict is much smaller than expected
+
+Two separate lines of evidence, both pointing the same way.
+
+**1. *L. plantarum* is unusually resistant to carvacrol and thymol — among the
+most resistant organisms tested.**
+
+- A study of 23 *L. plantarum* strains against oregano essential oils concluded
+  that ***L. plantarum* strains were the most resistant to the total essential
+  oils (mainly thymol and carvacrol)**, with some tolerating thymol above
+  **1,000 µg/mL** and four strains tolerating carvacrol above 1,000 µg/mL.
+  https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.01372
+- A thymol preservative study found every organism tested had a no-inhibition
+  concentration under 100 ppm **"except *L. curvatus* and *L. plantarum*, which
+  were characterized by the greatest resistance against thymol."**
+- A broiler study found the essential oil did inhibit *Lactobacillus* — but at
+  **MIC and MBC both 3,000 µg/mL**, while the same product showed strong activity
+  against *E. coli* and *C. perfringens* at far lower concentrations. **The
+  selectivity runs in the protocol's favour.**
+- An older study found *L. plantarum* **more resistant than *Pediococcus
+  cerevisiae*** to oregano's inhibitory effects.
+- Most directly: **Satureja essential oils (86.5% carvacrol, and a second at 33.5%
+  thymol) were deliberately combined with *L. plantarum* LU5 in a probiotic table
+  cream**, inhibiting *Shigella flexneri* and *E. coli*, with the authors
+  concluding the oils **"can be used as an antimicrobial agent in probiotic food
+  products containing *L. plantarum*."** A food-industry demonstration that the
+  two coexist on purpose. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7684589/
+
+**2. Berberine mostly *increases* Lactobacillus rather than suppressing it.**
+
+- A systematic review of 35 animal and clinical studies found berberine
+  **"reduced the Firmicutes/Bacteroidetes ratio and increased the abundances of
+  *Lactobacillus*,"** with oral-gavage arms recording **↑ *Lactobacillus*, ↑
+  *Bifidobacterium*.**
+- A review of berberine's gastrointestinal microbiota effects reports it
+  increasing **Lactobacillales** among other taxa, and an increase in the
+  symbiotic genus *Lactobacillus*.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC7933196/
+- A 2025 bowel-health review: berberine **reversed a DSS-induced reduction in
+  *Lactobacillus***, increased *Lactobacillus* abundance in GVHD mice, and
+  increased *Lactobacillus* spp. alongside other beneficial genera while reducing
+  pathogenic ones.
+
+**The honest counterweight, and it matters at this page's dose.** The same
+bowel-health review cites a study where **berberine alone reduced *Lactobacillus*
+levels.** A metagenomic study found berberine caused **"a marked decrease in both
+the abundance and diversity of the gut microbiota,"** explicitly attributing this
+to its antibacterial properties. And a broiler study of **high-dose** dietary
+berberine found **"an expansion of Enterobacteriaceae and a reduction in
+beneficial microbiota,"** identifying **a dose-effect** and stressing the
+importance of finding an optimal dose. **This page uses 1,000 mg/day, the high end
+of the trial range** — so the favourable direction cannot simply be assumed here.
+
+**Net:** the naive worry — that an antibacterial protocol must wipe out a
+bacterial probiotic — is **not supported**. *L. plantarum* is among the
+carvacrol- and thymol-tolerant organisms, and berberine more often raises
+*Lactobacillus* than lowers it. **This is the opposite conclusion from the
+*S. boulardii* audit**, where oregano oil was the real conflict and berberine was
+not. Between them, the two probiotics are threatened by different things, and
+each is relatively protected from what threatens the other.
+
+**Caveats, which are real.** All of the above is in vitro, in food matrices, or
+animal microbiome work — **none of it tests this protocol**, exactly as the page
+already says. And **the resistance is strain-variable**: only 3 of 23 strains
+tolerated thymol above 1,000 µg/mL. Whether **299v** is among the tolerant ones
+was not established. *(Our synthesis from adjacent literature, not a finding about
+this regimen.)*
+
+### The strain problem the page half-solves
+
+**Credit first: the page handles strain and dose better here than for *S.
+boulardii*.** The shopping list says **"look for a named strain, such as 299v,"**
+and the comparison table states **"studies used 1–10 billion CFU a day. Results
+depend on the strain, so look for a named one, such as 299v."** That is the CFU
+point and the strain point, both made explicitly — and it is more than the
+*S. boulardii* entry does.
+
+**But the cards use three different strains, and the duration comes from the one
+the page doesn't recommend:**
+
+| Source | Strain | What it supports |
+|---|---|---|
+| 122 | **HEAL9 + *L. paracasei* 8700:2** | the **12-week duration cap** |
+| 124, 125 | **299v** (DSM 9843) | both bacteria chips |
+| 126 | **ZFM4** | the animal chip |
+| Shopping list | **299v recommended** | — |
+
+So the duration cap is taken from a **two-strain product** containing a strain the
+page does not recommend. The page's card discloses the combination honestly
+("L. plantarum HEAL9 **with a second strain**"), but the duration row then calls
+it "**its** cold trial" — and the benefit in that trial cannot be attributed to
+*L. plantarum* alone. *(Reporting only — no change made.)*
+
+**And for the strain the page actually recommends, the better-designed trial was
+negative.** Of the two 299v human results:
+
+- **Source 124, positive but weak:** *C. difficile* infections 0.11% against 1.21%
+  the year before — **a before-and-after comparison across two years, not
+  randomised**, which the page states plainly.
+- **Source 125, randomised and negative:** 438 children on antibiotics, **299v did
+  not reduce diarrhoea (2.8% vs 4.1%).**
+
+**The page prints both, including the negative one, which is the right call.** The
+summary worth stating: **for 299v, the randomised evidence is null and the
+positive evidence is observational.** The item's strongest human results are for
+colds, from a different strain, in combination.
+
+### Smaller points
+
+- **The Cochrane virus chip is about probiotics in general.** Source 123 (23
+  trials, 6,950 people) is a review of probiotics for upper respiratory
+  infections "including *L. plantarum*" — the page's wording is accurate, but the
+  24% figure is not specific to this organism. **The same review is cited in the
+  *S. boulardii* source list with no card** — so one source is carded for one
+  probiotic and uncarded for the other.
+- **The dose instruction is the vaguest on the page**: "1 capsule (or as the label
+  says)." The comparison table's 1–10 billion CFU is the usable figure, but the
+  daily routine doesn't carry it.
+- **Safety is adequately covered.** The page's note groups both probiotics: skip
+  with a weak immune system, a central line, or serious illness. Kullar 2023 on
+  *Lactobacillus* bacteraemia is in the source list and matches — rare, and mostly
+  in people with serious illness, weak immunity or central lines. **One wording
+  gap:** the note explains the capsule-opening warning with "since **the yeast**
+  can spread through the air," which is specific to *S. boulardii*; nothing
+  equivalent is claimed or needed for this organism, so the shared note reads
+  slightly oddly for it.
+- **No parasite, fungal or biofilm evidence of any kind was found** at animal or
+  human level, consistent with the page carrying no cards for those three.
+
+### Notes carried out of this audit
+
+- **Between them, the two probiotics are the most honestly presented items on the
+  page.** Both carry negative human results, both disclose design weaknesses in
+  their positive results, and the page states outright that no study has tested
+  the herbs with the probiotics.
+- **The 4-hour gap looks better after this audit than before it.** It remains
+  untested, but the two organisms turn out to be comparatively robust against the
+  specific things this protocol delivers — the yeast against berberine, the
+  bacterium against carvacrol and thymol.
+- No change made to the page this pass.
