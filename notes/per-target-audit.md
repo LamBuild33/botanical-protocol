@@ -1331,3 +1331,162 @@ includes *E. coli*, *S. aureus* and *Klebsiella pneumoniae*.
   way, which is a real argument for clove's place in a combined cup rather than
   for its solo numbers.
 - No change made to the page this pass.
+
+---
+
+## Peppermint oil — audit complete 2026-12-18
+
+*Mentha* × *piperita* L. essential oil. Page item id `peppermint`, "In the cup",
+2 drops food-grade (about 0.1 mL), "Up to 4 weeks" tag, sources 162/164,
+research cards at Sources 165–168.
+
+The existing card covers parasites well — four animal studies plus an explicit
+"No human study" entry — and claims nothing for the other four targets. This
+audit finds **one animal result for fungi** and lab-only evidence elsewhere, and
+it turns up a delivery problem that matters more than any of the chips.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 0 | 4 | several | Animal + no-human | correct |
+| Bacteria | **1 case report only** | 0 | many | — | Lab, not Human |
+| Fungi | 0 | **1 (topical, rat)** | many | — | **Animal, topical** |
+| Viruses | 0 | 0 | several | — | Lab |
+| Biofilms | 0 | 0 | many | — | Lab, broad but weak |
+
+### The delivery problem — the biggest finding here
+
+Peppermint oil's good human evidence is for **irritable bowel syndrome, using
+enteric-coated capsules**. The coating is the entire point: it carries the oil
+past the stomach so it is released in the intestine. The page's own note
+already records the reference dose as **0.2–0.4 mL three times a day in coated
+capsules**, against the 2 drops (about 0.1 mL) on the page.
+
+Two things follow that the page does not yet say:
+
+1. **Two drops is roughly a sixth to a twelfth of the studied dose**, before
+   accounting for the coating.
+2. **Stirring uncoated oil into warm water does not reproduce the delivery
+   method the evidence rests on.** Whatever the IBS trials show, they show it
+   for a preparation this protocol is not using.
+
+### Bacteria — one case report is not a human study
+
+The only human report of peppermint oil acting on bacteria is **a single case
+report**: Logan & Beaulne, *Alternative Medicine Review* 2002;7(5):410–7 —
+one patient with small intestinal bacterial overgrowth who improved
+symptomatically and showed reduced hydrogen production after enteric-coated
+peppermint oil. The authors' own framing is that it "suggests one of the
+mechanisms by which ECPO improves IBS symptoms is antimicrobial activity in the
+small intestine", and the same paper states plainly that enteric-coated
+peppermint oil **"has not been specifically investigated for an effect on
+SIBO"**. n = 1, in a journal that no longer exists.
+https://pubmed.ncbi.nlm.nih.gov/12410625/
+
+**And the IBS trials cannot be borrowed to fill the gap: they excluded SIBO
+patients by design.** The Mintoil randomised trial explicitly excluded people
+with small intestinal bacterial overgrowth, lactose intolerance and coeliac
+disease because their symptoms mimic IBS. So the strong human evidence was
+generated in people specifically screened to *not* have a bacterial overgrowth.
+https://www.researchgate.net/publication/6402827_Peppermint_oil_MintoilR_in_the_treatment_of_irritable_bowel_syndrome_A_prospective_double_blind_placebo-controlled_randomized_trial
+
+Not counted: a rat SIBO model treated with a probiotic containing coconut oil
+and **traces** of a peppermint-lemon-patchouli essential oil blend. Traces, in
+a combination, of three oils.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10383999/
+
+Lab: *M. piperita* oil MICs of 0.32 µg/mL against *S. aureus* MTCC 902 and
+5.12 against *E. coli* MTCC 443 in one report; inhibition zones 12.0–19.2 mm;
+activity against *Bacillus subtilis*, *S. epidermidis*, *Pseudomonas
+fluorescens*, with one *P. aeruginosa* strain resistant.
+
+### Fungi — one animal study, topical, and for skin fungi not Candida
+
+- **Animal.** *Mentha* × *piperita* essential oil and menthol as **1% ointments**
+  on 2-month-old male Wistar rats infected with dermatophytes (*Trichophyton
+  rubrum*, *T. tonsurans*), against commercial bifonazole. Over a 36-day
+  observation period **the oil-treated animals were cured completely**.
+  Topical, skin fungi — not the gut, and not *Candida*.
+  https://www.tandfonline.com/doi/full/10.1080/13880200600878700
+
+Lab, extensive, against *Candida*:
+
+- *M. piperita* EO against *C. albicans*, *C. tropicalis* and *C. glabrata*:
+  average MIC of the oil **225 µg/mL**, carvone 248, **menthol 500**. Note the
+  direction — **the whole oil was more than twice as potent as menthol**, so
+  here the isolated compound understates the oil, as with black pepper and
+  unlike clove.
+- Strong antifungal activity from 0.12 to 8.0 µL/mL, with menthol at 53.28% of
+  that oil. https://onlinelibrary.wiley.com/doi/10.5402/2012/718645
+- *M. piperita* EO reduced *C. albicans* growth and its yeast-to-hypha
+  transition, reduced biofilm formation, disrupted mature biofilm and altered
+  secreted aspartyl proteinase gene expression — including as a vapour.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6466576/
+- Also active against *Microsporum gypseum* and *M. canis*, *Aspergillus* and
+  *Fusarium* species.
+
+### Viruses — lab only, but documented by the regulator
+
+The EMA assessment report on *Mentha* × *piperita* folium and aetheroleum is
+the best source here, and it is a regulator rather than a review. At a
+non-cytotoxic concentration of **0.01% peppermint oil, HSV-1 titres fell 82%
+and HSV-2 titres fell 92%**, tested by pre-treating cells, pre-incubating the
+virus, and incubating both together.
+https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-mentha-x-piperita-l-folium-and-aetheroleum-revision-1_en.pdf
+
+- Aqueous peppermint **leaf** extracts were active against influenza A,
+  Newcastle disease virus, herpes simplex and vaccinia virus **in egg and cell
+  culture systems** — embryonated eggs are a laboratory system, not an animal
+  study. Also Semliki Forest and West Nile viruses. Herrmann & Kucera 1967.
+- *M. piperita* extracts and menthol acted at several stages of the herpes
+  replication cycle and directly inactivated viral particles.
+- No animal and no human antiviral study found.
+
+### Biofilms — broad coverage, consistently weak effect, and a cytotoxicity flag
+
+- **The most honest result.** Of eight herbal extracts tested against
+  *Pseudomonas aeruginosa* and *Candida albicans*, *M. piperita* was **the only
+  one active against both — "although in both cases activity was less than
+  50%"**, with 38% inhibition of biofilm development. Broad but weak.
+  https://www.sciencedirect.com/science/article/pii/S0254629910001699
+- Sub-MIC peppermint oil and menthol interfered with acyl-homoserine-lactone
+  quorum sensing and biofilm formation in *P. aeruginosa* and *Aeromonas
+  hydrophila*; docking attributed the effect to **menthol**, named a broad
+  spectrum quorum sensing inhibitor.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4429619/
+- Dose-dependent antibiofilm activity across all strains tested, 8.45% to
+  86.50% — **but the same study found the oil cytotoxic to NIH 3T3 fibroblasts.**
+- *Acinetobacter baumannii* clinical isolates: MIC 1.5–6 mg/mL with MBC equal
+  to MIC, **and no significant synergy with ciprofloxacin.** Worth contrasting
+  with clove, which showed synergy with nearly everything it was paired with.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12297010/
+- A wound-healing scoping review records free peppermint oil as **cytotoxic**
+  where encapsulated oil was not. Second independent cytotoxicity signal.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC12860549/
+- No animal and no human biofilm study found.
+
+### Notes carried out of this audit
+
+- **Species and composition vary more here than for most items.** One study
+  comparing *Mentha aquatica*, *M. arvensis* and *M. piperita* found quite
+  different profiles — menthol dominant in *M. arvensis*, menthofuran and
+  menthyl acetate dominant in that *M. piperita* sample. Across the studies in
+  this audit, menthol in *M. piperita* oil ranged from about **23% to 53%**.
+  *M. arvensis* (cornmint) is the main commercial source of menthol and is
+  often sold simply as "mint oil", so a label matters.
+- **The 4-week cap on the page is well supported.** Two independent reports
+  found free peppermint oil cytotoxic to fibroblasts, and peppermint oil
+  contains **pulegone and menthofuran**, both of which regulators restrict on
+  liver-toxicity grounds. One antifungal paper listed pulegone among the major
+  constituents of its sample.
+- **Compound versus whole oil runs the pepper way, not the clove way.** Menthol
+  was less than half as potent as the whole oil against *Candida*, so results
+  generated with menthol likely understate peppermint oil — except for quorum
+  sensing, where menthol was identified as the active part.
+- The page's existing caution — "No parasite study set an amount or length, so
+  this is a cautious choice" — is accurate and now applies across all five
+  targets, since no human study of any target exists.
+- If cards are added in the finalising pass, the honest ones are a Fungi /
+  Animal entry stating skin fungi and the topical route, and a Biofilm / Lab
+  entry that quotes the under-50% figure rather than implying strength. A
+  Bacteria / Human chip would not be defensible on one case report.
+- No change made to the page this pass.
