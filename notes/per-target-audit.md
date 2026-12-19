@@ -2965,3 +2965,158 @@ whatever powder is bought is an unrecorded variable.**
 - **No evidence found** for ginger against fungi, viruses or biofilms in any
   animal or human study — all three remain lab-only, correctly.
 - No change made to the page this pass.
+
+---
+
+## Papaya seeds — audit complete 2026-12-18
+
+*Carica papaya* L., seeds. **10 g ground dried (about 4 tsp), or roughly 20–30 g
+fresh, blended into a smoothie**, tagged **Up to 8 weeks**. Page item id
+`papaya`; sources 134–138; three parasite cards, no cards for the other four
+targets.
+
+**This is the best-sourced item on the page.** Two human trials, one animal
+study, a dose traced directly to a trial, a duration cap with its reason stated,
+an honest measurement caveat ("about 4 tsp, an estimate; weigh if you can"), and
+a safety note that already covers both reproductive findings with primary
+citations. The numbers all check out. **Two things are worth knowing anyway.**
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | **2 trials** | rats | yes | Human ×2, Animal | **correct and well stated** |
+| Bacteria | 0 | 0 | many | *none* | lab only — omission defensible |
+| Fungi | 0 | some, but see below | many | *none* | **isolated compound, not the seed** |
+| Viruses | 0 | 0 | **none found** | *none* | correct to omit |
+| Biofilms | 0 | 0 | a few (gene-level) | *none* | lab only |
+
+### The Kenyan trial, verified in detail — and one thing the page should know
+
+Kugo et al. 2018 (*BMC Complement Altern Med*) is load-bearing: **both the 10 g
+dose and the 8-week cap come from it.** Fetched and checked line by line.
+
+**The page's numbers are accurate.** Ascaris egg reduction **63.9% papaya**
+against **78.8% albendazole** — the page says 64% and 79%. Correct. The control
+group's *Ascaris* count did not significantly change.
+
+**What the page states as the reason for the cap needs one qualification.** The
+duration table says "Up to 8 weeks — *the length of the Kenyan trial*." That is
+literally true. But the paper says follow-up **"was stopped after two months" for
+funding reasons.** So **8 weeks is where the money ran out, not a tested
+ceiling.** Nothing in the trial establishes that 8 weeks is safe and 9 is not, or
+that benefit plateaus there. The page's wording invites the reader to infer more
+than the source supports. *(Reporting only — no change made.)*
+
+**Other details the page doesn't carry, all of which matter:**
+
+- **Only *Ascaris* was analysed.** Hookworm appeared in one child (0.3%) and
+  *Trichuris* in 5.2% — both too rare to assess. So this trial says nothing about
+  any worm except roundworm.
+- **Randomised by school, not by child** — three primary schools, three arms
+  (papaya porridge, plain porridge, plain porridge plus one 400 mg albendazole
+  dose). **Three clusters is a weak randomisation unit.** Blinding is not
+  mentioned, despite the paper calling itself placebo-controlled.
+- **About a quarter of the children dropped out:** 324 recruited, **243 analysed**
+  (90 papaya, 83 albendazole, 70 control). The abstract says 326 participated —
+  **the paper is inconsistent with itself on its own enrolment figure.**
+- **The paper is internally inconsistent on two p-values.** Papaya's *Ascaris*
+  reduction is p<0.002 in the abstract and p<0.05 in the results text; for
+  albendazole and ringworm the abstract says not significant (p=0.608) while the
+  results text says significant.
+- **No adverse events, side effects, palatability or acceptability data were
+  recorded at all.** The paper simply asserts papaya seed has "no known harmful
+  effects" as a food and cites a Nigerian study reporting none. **For a page using
+  this trial to justify a duration cap, the absence of adverse-event data is not
+  evidence of safety.**
+- Children were **4–12 years old**, mean 8.7 (SD 2.3), 48.3% girls. Adult dosing
+  is being taken from a trial in children at the same absolute 10 g — which, per
+  kg of body weight, makes the page's dose **lower** than the trial's.
+- The haemoglobin gain (p<0.001) **cannot be attributed to papaya seed**: a
+  micronutrient premix was added to the porridge.
+
+### The preparation difference — and it runs the protocol's way
+
+**The trial did not give raw ground seed.** Dried seeds were ground with maize
+and millet (5:1:2.5), a micronutrient premix added, and the mixture **boiled into
+porridge with sugar**, served at 10 am.
+
+This matters because of how the active compound forms. **Benzyl isothiocyanate
+(BITC) is produced when the enzyme myrosinase acts on benzyl glucosinolate
+(glucotropaeolin) after plant tissue is disrupted** — structurally the same
+arrangement as garlic's alliin→allicin via alliinase. BITC is also volatile.
+**Boiling would be expected to inactivate myrosinase and drive off BITC already
+formed.**
+
+So **the page's raw ground seed in a smoothie plausibly delivers more BITC than
+the trial's boiled porridge did at the same 10 g.** Unlike garlic — where the
+protocol's method matched the chemistry and the page under-claimed its own
+rationale — here the protocol may **exceed** the exposure of the trial it cites
+for both dose and duration. That cuts against reading the trial's silence on
+adverse events as reassurance. *(Our inference from the chemistry, not a finding
+either paper states.)*
+
+### Benzyl isothiocyanate is the whole story
+
+Kermanshai et al., *Phytochemistry* 2001;57(3):427–435 tested papaya seed
+extracts fractionated by chromatography against *Caenorhabditis elegans*:
+**anthelmintic activity correlated positively with BITC content for every
+preparation and fraction tested**, and the authors conclude **BITC is "the
+predominant or sole anthelmintic agent in papaya seed extracts regardless of how
+seeds are extracted."** Benzyl thiocyanate, benzyl cyanide and benzonitrile were
+not detected; **cyanogenic glucosides were present but could not account for the
+activity.** https://pubmed.ncbi.nlm.nih.gov/11393524/
+
+An earlier study found **BITC about 20 times more toxic to *Ascaris lumbricoides*
+than benzyl thiourea.**
+
+**This creates a rule 5 problem across most of the non-parasite literature.**
+Papaya seed **essential oil (PSEO) is 99.36% BITC** — so a "papaya seed essential
+oil" study is a near-pure single-compound study, not a seed study. The *Candida*
+work is mostly of this kind: He et al. 2017 (*Lett Appl Microbiol*, PSEO against
+*Candida* spp., lab); PSEO against fluconazole-resistant *C. tropicalis* in vitro
+and in vivo; and a **BITC-loaded nanostructured lipid carrier** tested in vitro
+and in vivo against *C. albicans* (*Drug Delivery* 2025) — which is two steps
+removed from a seed. One study does use actual **papaya seed extract** against
+*C. albicans*, working through mitochondrial dysfunction and reactive oxygen
+species (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5618507/). And a widely
+cited antifungal result against *Microsporum canis*, in vitro and in rats, used
+**papaya *fruit* extract — the wrong plant part entirely.**
+
+**Bacteria:** lab only, no animal or human study found — *E. coli*, *Salmonella
+typhi*, *Pseudomonas aeruginosa*, *S. aureus*, *Klebsiella pneumoniae*, *Proteus
+vulgaris*, *Bacillus subtilis*, *Vibrio cholerae*, with MICs reported in the
+125–1,000 µg/mL range.
+
+**Biofilms:** only gene-level and synergy work — BITC with resveratrol against
+*S. aureus*, and PSEO regulating adherence, hyphae and biofilm-formation genes in
+resistant *Candida*. Lab.
+
+**Viruses:** **nothing found.** No lab, animal or human antiviral study for papaya
+seed.
+
+**So the page is right to carry parasite cards only.** Every other target is
+either lab-only, a near-pure isolated compound, a nanoformulation, or the fruit
+rather than the seed.
+
+### Notes carried out of this audit
+
+- **The safety note is one of the page's strongest** and needs nothing added: not
+  in pregnancy (Raji 2006, abortifacient in female rats), men trying to conceive
+  should skip it (Lohiya 2002, **long-term reversible azoospermia in langur
+  monkeys** — a primate, which is stronger evidence than rodents), not for young
+  children without a doctor. Both citations are primary and correctly
+  characterised, including the reversibility.
+- **Okeniyi 2007 was not re-fetched this pass.** The page's summary — 60 Nigerian
+  children, one dose of about 4 g dried seeds, 77% stool clearance against 17%,
+  checked at 7 days — matches how the trial is cited elsewhere, but the primary
+  was not opened. Worth a direct check before the page is finalised.
+- **The two human trials disagree about what a dose is**, and the page carries
+  both without reconciling them: Okeniyi used **one ~4 g dose** and got 77%
+  clearance in 7 days; Kugo used **10 g daily for 8 weeks** and got a 64% egg
+  reduction, not clearance. Different endpoints (clearance vs egg count),
+  different parasites, different dosing logic. **The page's regimen follows
+  Kugo's, which is the less impressive result.**
+- **Papaya seeds are the one item on this page whose human evidence is directly
+  about the thing the protocol is for** — clearing intestinal parasites, measured
+  in stool, in people — rather than about inflammation, blood sugar, or a
+  laboratory proxy.
+- No change made to the page this pass.
