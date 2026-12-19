@@ -102,9 +102,24 @@ against **½ tsp of seed in a cup**.
   antibacterial negative**.
 - **Probiotics** — *S. boulardii* hamsters (oral, live); *L. plantarum* mice
   (oral). Both real, both dwarfed by their own human data.
-- **Peppermint oil (4)** and **olive leaf extract (3)** — animal parasite studies
-  the page already cards. **This audit accepted them from the existing cards and
-  did not re-verify dose, species or route.** *Open item.*
+- **Peppermint oil** — **verified 2026-12-19, and the reason for Tier C changed.**
+  Of its four animal parasite studies only **one is a clean oral gut result**
+  (*Anisakis* in rats, 2014, and anisakiasis is an acute accidental infection in
+  which the larvae never establish). One is a **gut result by a route that is not
+  swallowing** — essential oil placed **directly into the rumen** of sheep — and
+  it **failed to reach significance on one of the two farms** (28.73% vs 63.35%;
+  albendazole 95.06%). One is ***Schistosoma*, an intravascular parasite** whose
+  worms were recovered by perfusing the hepatic portal system, so **this ranking,
+  not the page, is what miscounted it.** One is **paywalled and unverifiable**
+  beyond its abstract.
+- **Olive leaf extract** — **verified 2026-12-19, same conclusion.** Of its three,
+  **one is a clean oral gut result** (*Aspiculuris* pinworm, gavage, worms counted
+  in the GI tract) — **but the page omits the 250 mg/kg arm, which at 70.03% beat
+  the 500 mg/kg arm's 63.18%, so the dose series is not ordered by dose**, and
+  **21 of about 91 mice (~23%) died during oral administration**, unreported. The
+  other two are ***Babesia*, a red-blood-cell parasite** established by injecting
+  infected cells, and an **injected** leishmaniasis study the page already flags.
+  See `verification-peppermint-oliveleaf.md`.
 - **Sunflower lecithin** — nothing, at any level, for any target.
 
 ---
@@ -182,9 +197,16 @@ but it should not be lost in a trim.
 
 ## Open items from this pass
 
-- **Peppermint oil's 4 and olive leaf's 3 animal parasite studies were accepted
-  from the existing cards, not re-verified.** Dose, species and route unchecked
-  for all seven. **This is the main gap in this ranking.**
+- ~~**Peppermint oil's 4 and olive leaf's 3 animal parasite studies were accepted
+  from the existing cards, not re-verified.**~~ **Closed 2026-12-19.** All seven
+  verified; see `verification-peppermint-oliveleaf.md`. **Every figure on the page
+  checked out, but four cards omit something material**, and **four of the seven
+  studies are not gut-oral evidence at all** — so **neither item carries the
+  weight this ranking first gave it, and the dose-conversion table below must not
+  be extended to them.**
+- **Source 165's in vivo dose, route and percentages are still unverifiable**
+  (Vet Parasitol 2026;342:110663, paywalled). Its abstract's claim that peppermint
+  oil beat albendazole against invasive and encapsulated larvae is all there is.
 - **Source 61 (turmeric and ginger, *Giardia* in animals) is credited only on
   turmeric's card.** Ginger's card has an equal claim to it.
 - Pomegranate's **Animal bacteria chip is well supported on Mayyas alone** and
