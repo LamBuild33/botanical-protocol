@@ -2455,3 +2455,176 @@ documented even though no study has measured this exact pairing.
   other items from this page (Chedid 2014, Redondo-Cuevas, and the NMA),
   which makes it the protocol's most interconnected item.
 - No change made to the page this pass.
+
+---
+
+## Garlic — audit complete 2026-12-18
+
+*Allium sativum* L., **1 fresh clove**, crushed and rested 10 minutes, chopped
+and stirred into the warm drink (about 100°F / 38°C). Page item id `garlic`,
+sources 18, 50, 82, 83; research cards at Sources 43–49.
+
+**This is the most honest card on the page.** Three of garlic's seven germ lines
+are **negative or null results, all marked Human** — colds, *H. pylori* alone,
+and *Pseudomonas* in cystic fibrosis — and the fungal line already says in so
+many words "This was a cream, not garlic eaten." Rule 3 (mark negatives too) is
+being followed better here than anywhere else on the page.
+
+The audit's main contribution is that **garlic's pharmacology explains why
+those three results were negative**, and separately validates the page's
+preparation method for a reason the page doesn't give.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | **1 positive (1991, uncontrolled) + 1 null (2023)** | gerbils, hamsters | yes | Animal | **human data exists, weak both ways** |
+| Bacteria | 1 null + 1 adjunct review | 0 | many | Human ×2 | correct |
+| Fungi | 1 (**topical cream**) | 0 | many | Human | correct, caveat already there |
+| Viruses | 1 null | 0 | several | Human | correct |
+| Biofilms | 1 null | 1 (mice, lungs) | many | Human + Animal | correct |
+
+### The mechanism that explains the negatives
+
+Four facts from Lawson & Hunsaker, *Nutrients* 2018, the definitive source on
+this question (https://pmc.ncbi.nlm.nih.gov/articles/PMC6073756/):
+
+- **Alliinase, the enzyme that makes allicin, is inactive at pH 3.5 or below** —
+  the normal stomach range. A meal can briefly lift stomach pH to 4.4 or above,
+  where it works again, but the authors call in-body allicin formation from
+  supplements "questionable."
+- **Allicin's half-life in whole blood is under one minute.**
+- **After volunteers ate 25 g of chopped raw garlic, neither allicin, its
+  transformation compounds, nor allyl mercaptan were found in blood, urine or
+  stool.** Not reduced — not found.
+- Separately, allicin permeates **less than 5%** through the intestine.
+  https://lpi.oregonstate.edu/mic/food-beverages/garlic
+
+**So a swallowed clove cannot deliver allicin anywhere distant.** That makes the
+page's three negative human results pharmacologically expected rather than
+surprising:
+
+- **Colds (Source 44, Cochrane, null)** — a respiratory target.
+- ***Pseudomonas* in cystic fibrosis (Source 48, Smyth 2010, null)** — a lung
+  target reached by capsule.
+- **Athlete's foot (Source 47, positive)** — the one clear win, and it was
+  **ajoene applied to the skin**, bypassing the gut entirely. The page's own
+  caveat is exactly right.
+- **Mouse *Pseudomonas* lung clearance (Source 49, Bjarnsholt 2005, positive)**
+  — an animal result at a distant site, which by the same logic does not
+  transfer to a swallowed clove in a person.
+
+The gut is the one place a crushed clove plausibly acts, and that is precisely
+where garlic's human evidence sits — and where it is thin.
+
+### The page's crush-and-rest step is right, and better justified than it says
+
+Step 1 says to crush the clove and let it stand 10 minutes, citing Cavagnaro
+(2007) and the USDA summary for "crushing garlic before heating preserves its
+active compounds." True, but the stronger reason is the pH finding above:
+**allicin has to be made before it is swallowed, because stomach acid
+irreversibly kills the enzyme that makes it.** The 10-minute rest is the only
+window in which any allicin gets made at all. And **100°F / 38°C is safely below
+the heat that destroys alliinase.** The method is sound; the page under-sells
+why.
+
+**Preparation matters enormously**, measured as allicin bioequivalence by breath
+allyl methyl sulfide over 32 hours, with raw crushed garlic as the 100%
+reference:
+
+| Preparation | Allicin bioequivalence |
+|---|---|
+| **Raw crushed (the page's method)** | **100% (reference)** |
+| Acid-minced | 66% |
+| Roasted | 30% |
+| Pickled | 19% |
+| Boiled | 16% |
+| Black garlic | 5% |
+| Non-enteric tablets | 80–111% |
+| Enteric-coated tablets | 36–104%, but **22–57% with a high-protein meal** |
+
+**Dose:** the paper cites a normal human dose of **3–5 g of crushed raw
+garlic**. A typical clove is around 3 g *(our arithmetic, not the paper's)*, so
+**the page's single clove sits at the bottom of that range** — defensible, but
+not generous.
+
+### Parasites — human evidence exists, pointing both ways
+
+The page's Animal chip is conservative. Two human studies were found.
+
+**Positive, and very weak.** Soffar & Mokhtar, *J Egypt Soc Parasitol*
+1991;21:497–502 — an **open, uncontrolled trial**: 26 patients with giardiasis
+and 10 children with dwarf tapeworm (*Hymenolepis nana*), given 5 mL of fresh
+garlic blended with distilled water, or commercial garlic capsules, **twice
+daily for 3 days**. Symptoms subsided within 24–36 hours and stool cleared
+within 72 hours; the authors called garlic "efficient, safe and shortens the
+duration of treatment." **No control group, no randomisation, 1991, and never
+replicated.** Multiple current reviews state flatly that no controlled human
+trial has shown garlic alone clears *Giardia*.
+
+**Null, and recent.** Abdo et al., *Iran J Parasitol* 2023;18(1):48–55 — Egyptian
+schoolchildren, adding garlic to the drug nitazoxanide:
+
+| Treatment | Giardiasis cure | *Blastocystis* cure |
+|---|---|---|
+| Control | 20% (6/30) | — |
+| Nitazoxanide | 40% (12/30) | 57.7% (26/45) |
+| **Nitazoxanide + garlic** | **43% (13/30)** | **55.5%** |
+| Tinidazole | **96.6%** | 75.5% |
+
+Adding garlic moved giardiasis cure by **three percentage points — one extra
+child in thirty — and made *Blastocystis* slightly worse.** Tinidazole, a single
+dose, beat everything.
+https://ijpa.tums.ac.ir/index.php/ijpa/article/download/3664/1267
+
+**Animal (Source 43), now precise:** in **gerbils**, aged garlic extract or
+allicin reduced *Giardia* numbers and **allicin eliminated the organisms
+entirely** in experimentally infected animals, with electron microscopy showing
+destroyed parasite membranes; hamsters were also used. Lab IC50 for whole garlic
+extract against *Giardia*: 0.3 mg/mL.
+
+### The large trial the page doesn't have — and where it belongs
+
+**The Shandong Intervention Trial** (Li WQ et al., *BMJ* 2019;366:l5016) is the
+largest and longest human garlic trial in the *H. pylori* field, and the page
+has no line for it. Linqu County, China; blinded, randomised, placebo
+controlled; **3,365 participants**, garlic supplementation for **7.3 years**,
+follow-up to **22.3 years** (1995–2017), 151 gastric cancers and 94 gastric
+cancer deaths.
+
+| Arm | Gastric cancer incidence | Gastric cancer mortality |
+|---|---|---|
+| **Garlic supplementation** | **OR 0.81 (0.57–1.13) — not significant** | **HR 0.66 (0.43–1.00) — borderline** |
+| Vitamin supplementation | OR 0.64 (0.46–0.91) — significant | significant |
+| *H. pylori* treatment | OR 0.48 (0.32–0.71) | significant |
+
+Three caveats before this gets read as a garlic win:
+
+- **It measured cancer, not germ clearance.** It is not evidence for any of the
+  five targets, and would need its own topic row rather than a germ card.
+- **The garlic arm used garlic extracts, not fresh cloves** — aged garlic
+  extract plus steam-distilled garlic oil, per the trial's own description.
+  Rule 5 applies: an extract is not the clove, and on the bioequivalence table
+  above those preparations are not interchangeable.
+- **The mortality confidence interval's upper bound is exactly 1.00.** Garlic
+  did not significantly reduce incidence, while vitamins in the same trial did.
+
+Read honestly, it belongs with the page's other negatives: **22 years, 7 years
+of supplementation, and garlic did not significantly reduce gastric cancer
+incidence in an *H. pylori*-positive population.** It is consistent with Source
+45 (garlic alone did not clear *H. pylori*).
+
+### Notes carried out of this audit
+
+- **Garlic is the clearest case on the page of a well-evidenced item whose
+  evidence mostly says "no."** That is a finding about garlic, not a flaw in the
+  page — and the page already reports it.
+- **The bleeding warning is well placed.** The page groups turmeric, ginger and
+  garlic as additive blood thinners (Sources 12, 13, 15) and NIH's garlic page
+  flags bleeding risk for supplements. One clove is a food amount, not a
+  supplement dose, which is the safer side of that line.
+- **Same shape as berberine, different cause.** Both act essentially only in the
+  gut — berberine because it is pumped back out of the gut wall, garlic because
+  allicin is destroyed before it can be absorbed. In both cases, injected or
+  topical animal and human results do not transfer to swallowing.
+- **No evidence found** for garlic against any target at a systemic site by the
+  swallowed route, in any species.
+- No change made to the page this pass.
