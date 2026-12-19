@@ -189,11 +189,68 @@ omit something that changes how a reader should read them**:
 
 *(Reporting only — no change made to the page.)*
 
+## Second attempt at Source 165 — 2026-12-19. Still closed.
+
+Tried ScienceDirect, PubMed, ResearchGate, repository copies and citation
+trails. **The full text is paywalled and no accessible copy exists.** PubMed
+itself now also returns a reCAPTCHA interstitial to automated fetching, as the
+black seed audit recorded.
+
+**One thing was gained.** The claim is stronger than the abstract alone showed:
+it appears as **the paper's own highlight bullet** — *"PEO has a higher activity
+than albendazole against invasive and encapsulated larvae."* The in vitro arms
+were **2.5%, 5% and 10% for 4 and 24 h**, with the highest mortality and clearest
+cuticular damage at **10% after 24 h**.
+
+**What is still unavailable, and it is everything that matters for this ranking:
+the in vivo dose, the route, the number of mice, the group sizes, and every
+percentage reduction.** The in vivo result cannot be weighed, only reported.
+
+**Treatment for the finalising pass:** the page's wording — *"cut parasites at
+every stage and did better than albendazole against the larvae that invade
+muscle"* — **is a fair paraphrase of what the authors published.** It is simply
+not checkable past the abstract and highlights, and **it should not be leaned on
+as the item's strongest card.**
+
+## One detail gained on Source 166
+
+A fuller statement of the *Anisakis* outcome than the abstract gives: **"In rats
+treated with peppermint essential oil, no lesions appeared in the gastrointestinal
+tract, nor were there any larvae attached to the digestive tract, from which we
+can deduce that this essential oil significantly (P < 0.001) reduces the
+pathogenic capacity of the larvae when compared to the control."**
+
+So the measured outcome was **larvae failing to attach to the digestive tract,
+plus absence of lesions, at P < 0.001** — a clearer and better-supported result
+than "killed larvae better than albendazole" conveys. **This is peppermint's
+single best animal gut finding** and the card understates how it was measured.
+
+## A new lead for thyme, found incidentally
+
+**Attia RA, Mahmoud AE, Farrag HM, Makboul R, Mohamed ME, Ibraheim Z (2015).
+"Effect of myrrh and thyme on *Trichinella spiralis* enteral and parenteral
+phases with inducible nitric oxide expression in mice."** PMC4708024.
+
+**This is a thyme animal study with an enteral — intestinal — phase, by mouth, in
+mice, with albendazole as comparator**, and **neither the per-target audit nor the
+animal-gut ranking has it.** Thyme's animal gut evidence in those files rests on
+Source 112 (thymol vs *Salmonella*) alone.
+
+The retrieved snippet reports reductions of **90.9% and 79.4%**, a 1,000 mg/kg arm
+giving **79.6% and 71.3%**, and **albendazole 50 mg/kg giving 94.2% and 90.9%** —
+but **the snippet does not make clear which figures belong to thyme and which to
+myrrh**, so none of them is attributed here. **This needs the primary read before
+any of it is used.** *Open item.*
+
 ## Still open after this pass
 
-- **Source 165's in vivo dose, route and percentages** remain unverifiable
-  without the Vet Parasitol full text. **The abstract's superiority claim is all
-  there is.**
+- **Source 165's in vivo dose, route and percentages** — paywalled, two attempts,
+  **treat as permanently unavailable** unless the user can supply the PDF.
+- **Attia 2015 (myrrh and thyme, *Trichinella*)** — a thyme oral gut study missing
+  from both earlier files; figures retrieved but unattributable from the snippet.
+- Oral rat toxicity reports for peppermint oil describe lesions at **10–100
+  mg/kg/day** across several studies — the same range as the efficacy doses here.
+  **Not pursued; worth checking before any dose discussion.**
 - Oral rat toxicity reports for peppermint oil describe lesions at **10–100
   mg/kg/day** across several studies — the same range as the efficacy doses here.
   **Not pursued in this pass; worth checking before any dose discussion.**
