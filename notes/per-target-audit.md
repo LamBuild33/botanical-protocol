@@ -1490,3 +1490,163 @@ https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-mentha-x-
   entry that quotes the under-50% figure rather than implying strength. A
   Bacteria / Human chip would not be defensible on one case report.
 - No change made to the page this pass.
+
+---
+
+## Olive leaf extract — audit complete 2026-12-18
+
+*Olea europaea* L., leaf. Page item id `olive`, "In the cup", 500 mg,
+"Up to 8 weeks" tag, sources 184/186, research cards at Sources 187–189 plus a
+Human blood-pressure card.
+
+The parasite card is strong — three animal studies and a no-human entry with
+the best dose-gap arithmetic anywhere on the page. This audit finds **one human
+study, for viruses, with a mixed result**, lab-only evidence elsewhere, a
+significant negative on breadth, and a safety signal the page does not carry.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 0 | 3 | several | Animal + no-human | correct |
+| Bacteria | 0 | 0 | many, **narrow** | — | Lab |
+| Fungi | 0 | 1, unverified | **contradictory** | — | Lab |
+| Viruses | **1, mixed** | 0 | several | — | **Human, mixed** |
+| Biofilms | 0 | 0 | many, strong | — | Lab, its best target |
+
+### Bacteria — the key corrective to the marketing claim
+
+Olive leaf extract is sold as a broad-spectrum antimicrobial. The best lab test
+of that says otherwise. A commercial *Olea europaea* leaf extract was screened
+against **122 microorganisms** by agar dilution and broth microdilution. The
+authors' conclusion: **"olive leaf extract was not broad-spectrum in action,
+showing appreciable activity only against *H. pylori*, *C. jejuni*, *S. aureus*
+and MRSA."** Four organisms out of 122.
+https://www.sciencedirect.com/science/article/abs/pii/S0924857908005542
+
+Other lab work: oleuropein inhibits *H. pylori* urease, a virulence factor, in
+a dose-dependent way — an enzyme assay plus network pharmacology and docking,
+not live infection. https://pubs.rsc.org/ra/article/16/26/23637/1238985/Oleuropein-derived-from-olive-leaves-inhibits-the
+
+**Different material, not counted:** extra virgin olive *oil* inhibited
+*H. pylori* in vitro and reduced gastric mucosa lesions in infected mice. Same
+species, but olive oil is not leaf extract. A good deal of the "olive
+antimicrobial" literature is about the oil or the fruit; it has been kept out
+of this section. https://pmc.ncbi.nlm.nih.gov/articles/PMC9389160/
+
+No animal and no human antibacterial study found.
+
+### Viruses — the one human study, and it missed its primary outcome
+
+- **Somerville, Moore & Braakhuis, *Nutrients* 2019;11(2):358.** Randomised
+  controlled trial, **32 high school athletes recruited (about 29 analysed)**,
+  daily olive leaf extract **equivalent to 20 g of olive leaf containing
+  100 mg oleuropein**, or placebo, for **nine weeks** across a competitive
+  season. Respiratory illness tracked twice weekly by the SUPPRESS
+  questionnaire.
+  **Result: it did not reduce the incidence of upper respiratory illness, but
+  shortened illness duration by about two days versus placebo.**
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6412187/
+  - Limits worth stating: small, self-reported symptoms with no virological
+    confirmation, a single season, and an adolescent athlete population.
+  - **The dose basis differs from the page's.** This trial defined its dose by
+    **oleuropein content (100 mg) from extract equivalent to 20 g of leaf**,
+    whereas the page specifies 500 mg of extract. Whether 500 mg of a given
+    brand delivers 100 mg of oleuropein is a label question, and the page
+    already notes that strength varies by brand.
+- The industry's own body is candid about the gap: olive leaf extract "has not
+  been significantly investigated under human clinical trial conditions and
+  there is an absence of systematic literature reviews".
+  https://olivewellnessinstitute.org/article/can-olive-leaf-extract-help-support-your-immune-system/
+- Lab: olive leaf extracts active against herpes simplex virus 1 in HeLa cells,
+  with effects on the PKR innate immune pathway; oleuropein reported active
+  against respiratory syncytial virus.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9953111/
+- No animal antiviral study found.
+
+### Fungi — the literature contradicts itself
+
+**A widely repeated claim.** The sentence "Oleuropein and hydroxytyrosol have
+significant in vitro activity against fungi including opportunistic pathogen
+*Candida albicans*" appears **verbatim across multiple reviews**, which is the
+signature of a claim copied forward rather than independently verified.
+
+**A primary study contradicts it.** BMC Complement Med Ther 2024 found that
+*Candida albicans* and *Aspergillus niger* were **not affected by 0.4% or 0.6%
+oleuropein**; that **0.2% olive leaf extract had no inhibitory effect on
+*C. albicans***; and that raising it to 0.3% still had **no effect on
+*C. albicans*** growth, while *A. niger* fell 1.56–1.81 log. A summary of the
+same work puts it plainly: oleuropein "had very slight effect on investigated
+fungi (in particular, *Candida albicans*...)".
+https://link.springer.com/article/10.1186/s12906-024-04596-x
+
+**Another primary study supports it**, at least for biofilm: see the oleuropein
+anti-biofilm work under Biofilms below, which did act on *C. albicans* and
+fluconazole-resistant *C. glabrata*. Both papers are from 2024. The honest
+reading is that activity against *Candida* is concentration- and
+preparation-dependent and not reliably present.
+
+Other lab work: synergy with fluconazole against dermatophytes (reported as a
+first), and synergy with nystatin or miconazole against clinical oral *Candida*
+isolates. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11357380/
+
+**Animal, unverified:** a review states that Somova et al. tested an
+oleuropein-rich olive leaf extract on **induced dermatophytosis in an animal
+model**. Not read in the original, so not counted.
+
+### Biofilms — lab only, but this is olive leaf's strongest target
+
+- **Best study.** 204 *Pseudomonas* isolates from Egyptian hospitals; over 90%
+  were biofilm-forming and 26% strong producers. Seven plant extracts were
+  compared at sub-inhibitory concentrations, **and olive leaf came second only
+  to green tea — 82.2% against 84.8% biofilm inhibition.** Olive leaf also
+  altered the transcription of biofilm-related quorum sensing genes. Notably,
+  **propolis was one of the seven comparators and olive leaf outperformed it
+  here.** https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7560099/
+- Oleuropein against *E. coli* and **fluconazole-resistant** *C. albicans* and
+  *C. glabrata*: anti-biofilm effect confirmed by electron microscopy, with
+  significant downregulation of biofilm genes — *Hwp1* and *Als3* in
+  *C. albicans*, *Epa1* and *Epa6* in *C. glabrata*, *LuxS* and *Pfs* in
+  *E. coli* — at half the MIC (p < 0.0001).
+  https://bmcmicrobiol.biomedcentral.com/articles/10.1186/s12866-024-03305-5
+- An oleuropein-rich olive leaf gel reduced biofilm biomass by **73.7% for
+  *S. aureus*, 63.8% for *E. coli* and 66.7% for *P. aeruginosa* at 400 µg/mL**,
+  with significant inhibition from 100 µg/mL. A topical wound formulation.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC13115471/
+- No animal and no human biofilm study found.
+
+### A safety signal the page does not carry
+
+The page records "No official limit" for olive leaf and caps use at 8 weeks.
+Two animal findings pull in opposite directions and both belong in the record:
+
+- **Reassuring.** Acute oral administration of graded doses **up to 4 g/kg** in
+  Wistar rats was "considered generally safe".
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10229708/
+- **Concerning, and more recent.** A 2025 study giving aqueous formulations of
+  **methanolic** olive leaf extract to BALB/c mice found **dose-dependent
+  hepatic and renal histopathological alterations, dysregulated immunological
+  profiles and elevated liver enzymes**.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12127348/
+
+The two differ in extract type and exposure length, which may explain the
+divergence, but a liver-and-kidney finding for an item with no official limit
+is worth the user seeing.
+
+### Notes carried out of this audit
+
+- **The page's dose-gap note is the best on the site** and should be the model
+  for other items: "500 mg a day is about 7 mg per kg at 68 kg, against 150 to
+  1,000 mg per kg in mice." The same reasoning extends to the virus trial,
+  whose dose is pinned to oleuropein content rather than extract weight.
+- **Keep leaf separate from oil.** Much of the olive antimicrobial literature,
+  including the *H. pylori* mouse work, is extra virgin olive oil or fruit, not
+  leaf extract. Transferring it would be the same error as treating cassia
+  evidence as Ceylon.
+- **The breadth claim does not survive.** On the only large screen, 118 of 122
+  organisms were unaffected. Any card should avoid implying broad-spectrum
+  action.
+- If cards are added in the finalising pass, the defensible ones are a Viruses
+  / Human entry that states both halves of the Somerville result — no change in
+  how often people got ill, about two days shorter when they did — and a
+  Biofilm / Lab entry, which is the best-supported target. A Bacteria entry
+  should carry the narrow-spectrum finding rather than a positive claim.
+- No change made to the page this pass.
