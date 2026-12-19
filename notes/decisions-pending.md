@@ -227,3 +227,203 @@ with the paper calling it suppression.
 infections in people."** Everything found in both inverted searches supports that
 sentence rather than undermining it, and it may deserve to be more prominent
 rather than less.
+
+---
+---
+
+# Round 2 — weighing the two "might be added" candidates, and the probiotic layering question
+
+Added 2026-12-19 at the user's request: treat asafoetida and long pepper as live
+candidates rather than filed notes, and work out whether to layer the probiotics.
+
+---
+
+## Probiotic "layers" — **the evidence says no, not as a principle**
+
+The intuition that more strains is better **is not supported**, and the best
+systematic review aimed at exactly this question says so plainly.
+
+**Kligler/McFarland-type review, *Digestive Diseases and Sciences* (2020),
+"Efficacy of Single-Strain Probiotics Versus Multi-Strain Mixtures: Systematic
+Review of Strain and Disease Specificity":**
+
+> **"In most cases, multi-strain mixtures were not significantly more effective
+> than single-strain probiotics."**
+> **"In most cases, single strains were equivalent to mixtures."**
+> **"Choice of an appropriate probiotic should be based, not on the number of
+> strains in the product, rather based on evidence-based trials of efficacy."**
+
+And the head-to-head comparisons went **both ways**:
+
+- ***L. rhamnosus* GG alone was significantly MORE protective** for necrotising
+  enterocolitis than two mixtures that also contained *B. lactis* strains — the
+  single strain beat the mixtures.
+- But **the mixture of *L. rhamnosus* GG + *B. lactis* Bb12 was significantly more
+  effective than *L. rhamnosus* GG alone** in a different comparison.
+
+https://link.springer.com/article/10.1007/s10620-020-06244-z
+
+**The honest counterweight, and why it does not transfer.** A meta-analysis of
+**25 trials and 7,345 preterm infants** found multi-strain probiotics markedly
+better: **NEC pooled OR 0.36 (95% CI 0.24–0.53, P < 0.00001)** and **mortality
+OR 0.58 (95% CI 0.43–0.79, P = 0.0006)**, while **single-strain *Bifidobacterium*
+and *S. boulardii* showed no benefit** and single-strain *Lactobacillus* was
+borderline (**OR 0.60, 95% CI 0.36–1.0, P = 0.05**).
+https://pubmed.ncbi.nlm.nih.gov/28182644/
+**But that is necrotising enterocolitis in premature infants** — a different
+population, a different condition, and nothing like what this page addresses.
+Transferring it here would be the same error the page already avoids elsewhere.
+
+**And the comparison is rarely done properly.** A 2011 review found multi-strain
+better than single strains, **but "it was unclear whether it was a result of
+synergy or merely a higher dose,"** and **"only 16 studies compared the effect of a
+mixture with that of its component strains separately."** Without that comparison,
+a mixture beating a single strain may just be more organisms.
+
+### What this means for the page
+
+**Don't add probiotic layers. Choose strains with trial evidence for the purpose.**
+That gives the same answer as before, for a better reason:
+
+- ***S. boulardii*** — keep. Its own card (antibiotic-associated diarrhoea, 21
+  trials, 4,780 people) is the strongest undisputed human evidence on the page.
+- ***L. reuteri*** — swap in for *L. plantarum*, because it has the largest
+  single-strain RCT evidence base for *H. pylori*, not because it adds a layer.
+- **Two is the right number here, and for a reason the layering literature does
+  not cover:** one is a **yeast** and one is a **bacterium**, and the per-target
+  audit established that **this protocol threatens them differently** — oregano's
+  carvacrol is the real risk to the yeast while berberine spares it, and
+  *L. plantarum*-type lactobacilli are unusually carvacrol-tolerant while berberine
+  more often raises *Lactobacillus* counts. **Keeping one of each is hedging
+  against the protocol's own antimicrobial load**, which is a better argument than
+  "more strains."
+
+**A third organism would need its own trial evidence to earn a place** — not a
+general belief in mixtures. If one were added, ***B. longum*** has the best claim:
+a 2024 network meta-analysis found it **had the highest efficacy** against
+*H. pylori* of the strains compared.
+
+---
+
+## Asafoetida — **recommend: "researched, not added", and it would be the page's best such note**
+
+Strongest new finding since the last pass: **there IS a human randomised trial**,
+and it is not about germs.
+
+**For:**
+
+- **FDA lists asafoetida as Generally Recognized As Safe (GRAS)** as a flavouring
+  agent — a real regulatory status, which the page's rule 6 prefers. **Typical
+  culinary use is about 0.1 to 0.5 g.**
+- **A human RCT exists:** *"Safety and Efficacy of Ferula asafoetida in Functional
+  Dyspepsia: A Randomized, Double-Blinded, Placebo-Controlled Study"* (2018),
+  which states it reports the safety and efficacy of the kitchen spice **"for the
+  first time."** https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6129344/
+- Strong animal antiparasitic record (from `inverted-search-parasites.md`):
+  therapeutic **and prophylactic** arms against *C. parvum* in immunosuppressed
+  mice, marked reduction in oocyst shedding, anticestode effects in animals.
+
+**Against — and these are decisive for now:**
+
+- **The human trial is for functional dyspepsia, not any of the five targets**, and
+  it used **"Asafin," a proprietary food-grade formulation** of the oleo-gum-resin.
+  Rule 5 applies: that is not kitchen hing.
+- **The adulteration problem is structural and legal, not incidental.**
+  **"Compounded hing — the yellow powder sold in tins — legally contains 30–65%
+  wheat or rice flour plus 10–30% gum arabic and only 5–35% actual asafoetida."**
+  Most commercial powders are **5–30% resin**, and some test below 5%.
+  **This is worse than the turmeric adulteration issue flagged earlier**, because
+  there the adulteration is illegal and here the dilution *is* the standard retail
+  product.
+- **The animal studies used methanol extract of the resin.** Between a solvent
+  extract of pure resin and a tin of 10%-resin compounded powder, there is no
+  usable dose relationship. **This is structurally identical to the page's own
+  onion-and-coconut exclusion** — the studies used a preparation you cannot buy.
+- **Commercial hing with wheat filler is not gluten-free.**
+- **It may slow blood clotting and interact with warfarin** — which would make it
+  the **fifth** item in the page's bleeding grouping, after turmeric, ginger,
+  garlic and now cranberry.
+- Avoid in pregnancy (possible uterine contractions). No established upper limit;
+  one source puts GI irritation above 3–6 g daily, and notes habitual use beyond
+  2–3 pinches a day **lacks safety documentation**.
+
+**Verdict: the evidence is real; the buyable product is the problem.** A
+"researched, not added" note citing the GRAS status, the animal results, the
+dyspepsia RCT, and the compounded-hing dilution would be **the page's best
+exclusion note** — it has exactly the shape of the onion–coconut entry, which the
+audit already called the best discipline on the page. **If pure lab-tested Afghan
+resin were specified, this could be revisited** — but the dose relationship to the
+methanol extracts would still be unknown.
+
+---
+
+## Long pepper — **recommend: do not add. It duplicates the page's biggest existing problem.**
+
+**The piperine numbers settle it, and not in the direction expected.**
+
+| Source | *P. longum* | *P. nigrum* (page's black pepper) |
+|---|---|---|
+| ScienceDirect (Piperine overview) | **1–2%** | 1–5% |
+| ScienceDirect (*Piper longum* overview) | **3–5%** dry weight | 2–7.4% (up to 9%) |
+| Korean risk-characterisation study | **1.67–7.85%** | 2.53–8.07% |
+| Eurofins analysis (Steenbergs) | **3.7%** | — |
+| US patent literature | **4%** | 2–7.4%, up to 9% |
+
+**"No study has measured piperine in long pepper and black pepper side by side,"**
+and published figures for long pepper disagree by roughly fourfold. **The usable
+conclusion: long pepper's piperine is broadly comparable to black pepper's,
+possibly a little lower.**
+
+**Which is exactly why it should not be added.** Four reasons, strongest first:
+
+1. **It duplicates the page's single biggest interaction rather than adding a new
+   mechanism.** The turmeric audit found that **½ tsp of black pepper already
+   delivers roughly 25–85 mg of piperine (our arithmetic) against the 20 mg used in
+   Shoba's twentyfold-bioavailability study**, and that this piperine is
+   bioenhancing **both curcumin (via glucuronidation) and berberine (via
+   P-glycoprotein)** — two items that each carry a liver signal. **Adding a second
+   piperine-rich fruit compounds precisely that, and adds nothing the page does not
+   already have.**
+   **Corroboration found this pass:** the bioenhancer patent literature gives the
+   piperine dose "considered as bioenhancing" as **0.0004–0.15 mg/kg body weight**
+   — about **0.03 to 10.5 mg for a 70 kg adult**. **The page's half-teaspoon is
+   already above the top of that range.** It also notes average US black pepper
+   intake is about **359 mg/person/day**, so the page's ~1.15 g is roughly **three
+   times** typical intake.
+2. **The strong human result is not the spice.** The 92% clearance belongs to
+   **Pippali Rasayana**, a two-plant formulation with *Butea monosperma*, and that
+   formulation **had no killing effect on *Giardia* in vitro** — it appears to work
+   by immune stimulation. The plain fruit kills *Giardia* in a dish but has no
+   human trial of its own.
+3. **There is a species-specific reproductive signal.** The piperine bioenhancer
+   patents cite **"Antifertility activity of the fruits of *Piper longum* in female
+   rats" (1979)**. The page already carries a reproductive caution for papaya seeds
+   on comparable animal evidence, so consistency would require the same treatment
+   here. *(Primary not read this pass — flagged, not verified.)*
+4. **Rule 4 cuts both ways.** *P. longum* is not *P. nigrum*, so none of the
+   page's existing black pepper evidence transfers to it, and none of the long
+   pepper parasite work transfers to the black pepper already on the page.
+
+**Verdict: no.** Unlike asafoetida, where the obstacle is the product, here the
+obstacle is that **the item would make an existing problem worse while adding
+nothing new.** A short "researched, not added" note is still worth writing, because
+the *Giardia* mouse data is genuine and someone will ask.
+
+---
+
+## Revised candidate ranking after this pass
+
+| Candidate | Verdict | Reason |
+|---|---|---|
+| **Cranberry** | **Put back** (user's decision) | Largest human evidence base; fix the twice-daily dose and PAC problem |
+| ***L. reuteri*** | **Swap in for *L. plantarum*** | Largest single-strain RCT base; displaces an item whose own strain failed its trial |
+| **Mastic gum** | **Add, with caveats printed** | Two RCTs, but one non-significant and both adjunct-only |
+| **Broccoli sprouts** | **Consider** | Real human trial; suppression only, reverts in two months |
+| **Purslane** | **Watch** | Best new parasite candidate, but animal-only and an extract |
+| **Asafoetida** | **Note, not add** | Good animal data; **the buyable product is 5–35% resin** |
+| **Long pepper** | **Note, not add** | **Duplicates the piperine problem; adds no new mechanism** |
+| **Wormwood** | **Note, not add** | Zero human studies; failed in goats and lambs |
+| **Myrrh** | **Reject** | 9–15.6% against praziquantel's 73.7–76.3% |
+| **More probiotic strains** | **No** | Mixtures are not generally better than single strains |
+
+**Still unsearched from the target end: fungi, viruses, biofilms.**
