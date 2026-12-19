@@ -1825,3 +1825,212 @@ the protocol.
 - Biofilms can move to Animal, provided the card says the mouse result was
   thymol **with vancomycin**, not thymol alone.
 - No change made to the page this pass.
+
+---
+
+## Sage — audit complete 2026-12-18
+
+*Salvia officinalis* L., dried leaf. Page item id `sage`, "In the cup", 1/8 tsp
+(1/4 tsp maximum, weight-based), **Short-term tag, 2 weeks maximum**, sources
+4/5, research cards at Sources 88–90.
+
+Audited after the user added it back on 2026-12-18, having skipped it earlier.
+
+**The page carries no germ research card for sage at all.** Its three cards are
+Menopause / Human ×2 and Memory / Animal. For an item on a protocol aimed at
+five germ targets, that is a notable blank — and this audit finds the blank is
+not justified by the literature. Sage has **more** germ evidence than any chip
+currently shows.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 0 | **4, swallowed** | several | **none** | **Animal** |
+| Bacteria | **4+, all topical** | 0 | many | **none** | **Human, topical** |
+| Fungi | 0 | 0 | many | **none** | Lab |
+| Viruses | **1, topical cream** | 0 | many | **none** | **Human, topical** |
+| Biofilms | 0 | 0 | many | **none** | Lab |
+
+### The finding that bears on the wormwood decision
+
+**Thujone sets sage's safety limit. Thujone does not appear to be doing the
+antimicrobial work.** Three independent lines point the same way:
+
+- **Antibacterial activity is attributed to manool**, alongside salvigenin and
+  viridiflorol — diterpene and flavone constituents, not thujone. One study of
+  sage fractions against periodontal pathogens concludes "SODH1 and manool are
+  promising antibacterial agents".
+- **Antifungal:** the Jordanian sage paper cites prior work stating plainly
+  that **"thujones do not play an important role against yeasts and filamentous
+  fungi"**, and its own data support that.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3809930/
+- **Antiviral activity is attributed to safficinolide and sageone**, diterpenes
+  isolated from sage leaf and stem. https://pmc.ncbi.nlm.nih.gov/articles/PMC7129285/
+
+On top of that, the Jordanian *S. officinalis* oils were **1,8-cineole
+39.5–50.3% and camphor 8.8–25.0%** — not thujone-dominant at all, which is a
+reminder that sage chemotype varies as much as thyme's.
+
+So on the evidence found, **sage's thujone cost buys none of its germ
+activity.** Two readings follow, and the choice is the user's:
+
+1. If thujone is the reason for the 2-week cap, the weight-based limit and a
+   shared budget with wormwood, and thujone is not delivering the antimicrobial
+   effect, then sage is paying a safety price for nothing on the five targets.
+2. Or: a **low-thujone sage** would keep the manool, safficinolide and sageone
+   and drop the cost. *Salvia lavandulifolia* (Spanish sage) is the recognised
+   low-thujone species — but it is a **different species**, so none of the
+   *S. officinalis* evidence above transfers to it under handoff rule 4.
+
+### A discrepancy to resolve before deciding on wormwood
+
+The two items share a thujone budget, and the record currently holds **two
+different EMA figures**:
+
+- The handoff's wormwood section: **3 mg thujone per person per day** (EU limit
+  for wormwood herb).
+- The page's sage source 5: **6.0 mg thujone per person per day, 2 weeks
+  maximum** (EMA public statement on *Salvia officinalis* aetheroleum).
+
+The page's own calculator puts 1/8 tsp of sage at **0.87 mg thujone (range
+0.12–2.5)**, from 0.7 g of leaf at 1–3% essential oil, of which thujone is
+14–96%. Against a 3 mg ceiling the top of that range is already most of the
+budget; against 6 mg it is not. **Which figure applies decides how much room
+wormwood would have**, so it is worth settling before answering that open
+question.
+
+### Parasites — four swallowed animal studies, none on the page
+
+- **Mice, *Trichinella spiralis*.** Ethanolic leaf extract **250 mg/kg by mouth
+  for 5 days**, mice infected with 250 larvae. **Sage alone: 80% fewer adult
+  gut worms and 60% fewer muscle larvae** (both P < 0.05). Albendazole alone at
+  50 mg/kg gave 97.3% and 74.19%. **The combination of half-dose albendazole
+  (25 mg/kg) plus sage gave 91.9% and 81.4% — beating full-dose albendazole
+  against muscle larvae (81.4% vs 74.19%) though not against adults.** The
+  paper's framing is antiparasitic plus heavy antioxidant and antifibrotic
+  emphasis. Reporting flaw: the abstract says 70 mice in six groups, but the
+  design describes 10 per subgroup (20 in group 3), which does not add up.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC12484373/
+
+  **Direct comparison available on this page.** Thyme, on the same *Trichinella*
+  model with the same drug comparator (page Source 110), gave **79% adults and
+  71% larvae**. So sage matches thyme on adult worms and is weaker on larvae.
+  Peppermint (Source 165) reportedly beat albendazole on muscle larvae. These
+  three can be read side by side.
+
+- **Mice, malaria (*Plasmodium berghei*).** Methanol leaf extract **by mouth**
+  in curative, suppressive and prophylactic models at 250, 500 and 1,000 mg/kg:
+  parasite suppression of **37.13%, 57.18% and 66.80%**, against 74.38% for the
+  positive control. Dose-dependent, and the best dose still below the drug.
+  https://www.researchgate.net/publication/257875643_Wild_sage_Salvia_officinalis_as_a_potential_anti-malarial_drug
+- **Mice, malaria, second study** reporting in vivo antiplasmodial activity
+  **together with liver function profiles** — relevant given the thujone
+  question. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11837798/
+- **Mice, *Syphacia obvelata*, *Aspiculuris tetraptera* and *Hymenolepis
+  nana*.** Ethanol extracts reduced parasite eggs per gram of faeces;
+  niosome-encapsulated sage extract was the most stable and effective
+  preparation. Amirmohammadi et al. 2014.
+- Lab: *Leishmania major* promastigotes and amastigotes, methanolic leaf
+  extract (Nikmehr et al.).
+
+### Bacteria — human evidence, all in the mouth or throat
+
+- **Sage mouthwash against *Streptococcus mutans* in dental plaque**,
+  randomised clinical trial in 11–14 year-olds, plaque sampled at baseline and
+  after 21 days: **sage mouthwash significantly reduced the colony count
+  (P = 0.001)**. A genuine colony-count outcome, not just symptoms.
+  https://www.researchgate.net/publication/282742321_The_antibacterial_effect_of_sage_extract_Salvia_officinalis_mouthwash_against_Streptococcus_mutans_in_dental_plaque_A_randomized_clinical_trial
+- **Sage gel in periodontitis**, split-mouth randomised controlled trial,
+  14 patients, applied after root surface debridement against untreated control
+  sites: significantly improved clinical periodontal parameters. An adjunct to
+  mechanical cleaning. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11102653/
+- **15% sage throat spray for acute pharyngitis**, randomised, double-blind,
+  parallel-group, 140 µl sage extract per dose: **significantly superior to
+  placebo on throat pain intensity**. Note the paper specifies **acute *viral*
+  pharyngitis**, and the outcome is **pain**, not germ clearance — so this is
+  symptom relief, not antibacterial action.
+  https://daignet.de/media/filer_public/0f/6a/0f6a5d05-8fad-4163-a528-8e86ae454d80/hubbert_kopie.pdf
+- **Echinacea/sage spray against chlorhexidine/lidocaine spray**, 154 patients
+  with acute pharyngitis or tonsillitis: the herbal spray was "just as rapidly
+  effective and well tolerated". A **combination** product, and again a
+  symptom-score outcome.
+- One mouthwash comparison found sage significantly reduced colonies, but the
+  **comparison between sage and the positive control was not significant** —
+  i.e. no better than a standard rinse.
+- Lab: crude extract, fractions, **manool**, salvigenin and viridiflorol
+  inhibited *Porphyromonas gingivalis*, *Aggregatibacter actinomycetemcomitans*,
+  *Prevotella intermedia*, *P. nigrescens* and *Fusobacterium nucleatum*.
+
+### Fungi — lab only, and skewed to skin fungi
+
+- *S. officinalis* oil was active against **dermatophytes more than against
+  *Candida* or *Aspergillus***, with MIC 0.64 µL/mL against *Trichophyton
+  rubrum* and *Epidermophyton floccosum*, at concentrations safe to macrophages
+  and keratinocytes.
+- A second study across five *Candida* species, five dermatophytes and four
+  phytopathogens reached the same conclusion: **higher antifungal activity
+  against dermatophytes than other species**, with a fungicidal effect on
+  *C. albicans*.
+- No animal and no human antifungal study found.
+
+### Viruses — one human result, topical
+
+- **Human, topical.** Creams containing sage extract, and a sage-plus-rhubarb
+  (*Rheum palmatum*, *R. officinale*) cream, were **efficient in patients with
+  recurrent herpes simplex labialis** — cold sores. Both the sage cream and the
+  mixture worked. Topical, and one arm is a combination.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC7129285/
+- **An important lab limitation.** Sage leaf water extract was active against
+  two HSV-1 strains and HSV-2 **with treatment prior to infection, but not
+  after infection**. Pre-treating cells with 10 µg/mL inhibited 70% of
+  infection, while direct virucidal activity on the virus itself was only
+  moderate. Ethanolic extracts were more potent than water extracts. So in the
+  dish it protects cells beforehand rather than clearing an established
+  infection. https://doi.org/10.1177/2515690X20978394
+- Lab, HIV: sage extracts showed concentration-dependent activity against HIV-1
+  in T-cell lines and primary cells, in vitro and ex vivo (Geuenich 2008); a
+  tailored extract inhibited HIV-1 p24 at 0.25 mg/mL and showed activity
+  against SARS-CoV-2 and influenza by TCID50.
+- **Species traps here are severe.** *Salvia miltiorrhiza* (danshen),
+  *S. desoleana*, *S. ballotiflora* and *S. fruticosa* all appear in the
+  antiviral literature and are **not** *S. officinalis*. Note also that
+  **rosemary has been reclassified into *Salvia* as *Salvia rosmarinus***, so a
+  "Salvia" antiviral paper may be rosemary.
+
+### Biofilms — lab only, quantified, with one clear failure
+
+- *S. officinalis* supercritical CO2 extract against *Streptococcus mutans*:
+  **72 ± 4% inhibition of biofilm formation at twice the minimum biofilm
+  inhibitory concentration**, against **over 90% for the controls**; it
+  eradicated **74 ± 3%** of established biofilm and cut metabolic activity by
+  **65 ± 5%**. Sage was stronger against *S. mutans*; **_Nigella sativa_ —
+  black seed, also on this page — was stronger against *Candida albicans***,
+  and the two were tested for synergy.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC12649734/
+- **Clear negative.** Against *Porphyromonas gingivalis* biofilm, both the ATCC
+  strain and a clinical isolate were **"considerably resistant to all the
+  samples"**, manool included. Only one fraction showed additive action when
+  combined with chlorhexidine. The crude extract had moderate activity against
+  most organisms tested in planktonic form, so the failure is specifically
+  against the biofilm.
+- Sage inhibits growth and biofilm formation of oral microorganisms,
+  particularly oral streptococci.
+- No animal and no human biofilm study found.
+
+### Notes carried out of this audit
+
+- **Sage was mis-ranked as weak.** It sat second in the weakest-first order, but
+  on germ evidence it is mid-pack or better: four swallowed animal parasite
+  studies, human topical evidence for two targets, and quantified lab biofilm
+  data. The page's zero germ cards understate it substantially.
+- **Every human result is topical** — mouthwash, gel, throat spray, cream — and
+  two of the four are symptom outcomes rather than germ outcomes. Same pattern
+  as the rest of the protocol.
+- **The potentiator pattern repeats.** Half-dose albendazole plus sage beat
+  full-dose albendazole against *Trichinella* muscle larvae. Sage also pairs
+  with *Nigella sativa* in the biofilm work. This is now the fifth item —
+  after clove, thyme, black pepper and Ceylon cinnamon — whose best in-body
+  results are as an add-on rather than alone.
+- The real decision point is not whether sage does anything, but **whether its
+  thujone cost is worth what it delivers**, given that the evidence credits the
+  activity to manool, safficinolide and sageone rather than to thujone.
+- No change made to the page this pass.
