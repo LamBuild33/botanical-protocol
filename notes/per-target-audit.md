@@ -2239,3 +2239,219 @@ No animal and no human antiviral study found.
   carvacrol **with** tobramycin, and carvacrol's antibiotic synergy is stronger
   than thymol's.
 - No change made to the page this pass.
+
+---
+
+## Berberine — audit complete 2026-12-18
+
+A **compound, not a plant** — an isoquinoline alkaloid found in barberry
+(*Berberis*), goldthread (*Coptis chinensis*), goldenseal (*Hydrastis
+canadensis*), Oregon grape (*Mahonia*) and *Phellodendron*. Rule 5 (an isolated
+compound is not the whole herb) applies in reverse here: berberine **is** the
+isolate, so compound studies transfer directly and plant-extract studies are
+the ones needing care.
+
+Page item id `berberine`, "Right after the drink", **1,000 mg (two 500 mg
+capsules)**, tagged "Up to 3 months". Sources 7, 97, 143, 144; research cards
+at Sources 32–38 and 71–74.
+
+**This is the best-evidenced item on the page, and the page already handles it
+more carefully than any other** — it is the only item whose note says it "acts
+like a medicine", the only one with a pharmacist warning, and the quality
+caveats ("very poor quality", "rated the trials' quality as low", "the effect
+on cholera was slight") are accurate. Four findings are new or understated.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 2 (1972, 1975, poor quality) | 0 | several | Human | correct but weak |
+| Bacteria | **3 lines, incl. a new one** | several (all injected) | many | Human ×2 | **correct, strongest on the page** |
+| Fungi | 0 | several, **nearly all injected** | many | Lab | **Lab is right — see route** |
+| Viruses | 0 | 1 (flu, mice) | several | Animal | correct |
+| Biofilms | 0 | 0 | many | Lab | correct |
+
+### New since the page's sources: berberine vs rifaximin for SIBO
+
+Berberine is **the only single herb that has been compared head to head with an
+antibiotic in a randomised SIBO trial.**
+
+- **Duan et al. (China)** — 46 people, **berberine 800 mg/day against rifaximin
+  800 mg/day for 2 weeks**, 1-month follow-up. Reported as non-inferior.
+- **Zhang Q et al., *Therapeutic Advances in Gastroenterology* 2025** (PubMed
+  41394885) — network meta-analysis, **30 randomised trials, 1,552 people, 12
+  interventions**. **Berberine had the highest SUCRA ranking** for uncomplicated
+  SIBO. https://journals.sagepub.com/doi/10.1177/17562848251399033
+- **But:** the advantage over rifaximin was **not statistically significant**,
+  the ranking **rests on that single 46-person trial**, and the meta-analysis
+  itself called the ranking **hypothesis-generating**.
+- **BRIEF-SIBO**, the proper head-to-head (180 patients, 400 mg twice daily for
+  2 weeks, Peking University Third Hospital), **is still under way** — protocol
+  published 2023, no final result. https://pubmed.ncbi.nlm.nih.gov/36873985/
+
+Also in that meta-analysis: **Redondo-Cuevas et al. (Spain), 179 patients** —
+rifaximin plus herbal preparations plus berberine plus neomycin plus probiotic
+plus prebiotics, against rifaximin alone. Another berberine-in-combination arm.
+
+Taken with Chedid 2014 from the oregano audit, **three separate human datasets
+now test berberine alongside other items from this page** for gut overgrowth.
+None of them isolates berberine's own contribution except the 46-person trial.
+
+### The fact that reframes everything else: almost none of it is absorbed
+
+**Berberine's absolute oral bioavailability is under 1%** — measured at
+**0.68% in rats** — for two compounding reasons: it is a **P-glycoprotein
+substrate**, so what little crosses the gut wall is actively pumped back into
+the gut lumen, and what gets past that is heavily metabolised on first pass
+through the liver. Roughly half of an oral dose leaves via the
+gastrointestinal tract.
+https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2024.1429050/full
+https://www.sciencedirect.com/science/article/abs/pii/S1043661820301493
+
+Two consequences, pulling opposite ways:
+
+- **For this protocol's purpose, that is favourable.** The targets are in the
+  gut, and that is where a swallowed berberine capsule stays and concentrates.
+  It is the same property that makes rifaximin a SIBO drug.
+- **It means injected animal results do not transfer.** Which matters a great
+  deal for the fungal card.
+
+### Fungi — the page's Lab chip is right, and the reason is route
+
+There **are** animal antifungal results, and they look impressive until the
+route is checked. From the in vivo table of a 2025 antifungal review
+(*ACS Omega* 11(35):52349):
+
+| Model | Berberine regimen | Outcome |
+|---|---|---|
+| Mouse, systemic candidiasis (tail-vein inoculation, cyclophosphamide-pretreated) | **1 mg/kg, intraperitoneal injection**, from 6 h post-infection, daily × 3 | Markedly increased survival, **stronger than fluconazole** |
+| Mouse, systemic candidiasis | **25 mg/kg, intraperitoneal injection**, daily × 4 | Effective |
+| Mouse, systemic cryptococcosis (IP inoculation) | injected | Effective |
+| Mouse, aspergillosis | **5, 10, 15 mg/kg, orally**, daily × 7 | Effective — **the one oral row** |
+| Rabbit, *Microsporum canis* dermatitis | topical | Effective |
+| *Galleria mellonella* larvae, *Fonsecaea monophora* | — | Prolonged survival (**an insect, not a mammal**) |
+
+https://pubs.acs.org/acsodf/article/11/35/52349/5328132/Berberine-as-a-Promising-Antifungal-Agent-Insights
+
+Also: **Han & Lee 2005** — mice with disseminated candidiasis given diluent,
+amphotericin B 0.5 mg/kg, or **berberine 1 mg/kg** had mean survival times of
+roughly **12, 14 and 17 days** — berberine alone outlasting the antifungal
+drug. And Tong et al. 2021 (*Sci Bull* 66:1895–1905) showed berberine
+prolonging survival in mice with blood-borne multidrug-resistant candidiasis by
+hijacking the *Candida* efflux pump Mdr1p to accumulate inside the fungal cell.
+
+**Every systemic result above is by injection.** Given <1% oral
+bioavailability, a swallowed 1,000 mg capsule cannot reproduce them. The review
+says so itself — "limited in vivo and clinical evidence", and "animal studies
+reveal low systemic exposure after oral administration".
+
+**So the page is correct to keep Fungi at Lab, and an upgrade to Animal would
+be misleading.** This is the opposite conclusion from oregano, where Manohar
+fed the mice. Worth noting as the clearest example in this audit of why rule 3
+(record the route) is not a formality.
+
+### Parasites — correct as Human, and correctly flagged as weak
+
+Sources 32 and 150 check out. Gupte (1975), *Am J Dis Child*: children given
+**10 mg/kg a day for 10 days** for giardiasis — the page's source list already
+carries this dose. Both studies are **non-randomised**, 1972 and 1975, and the
+page's own line that "a later review rated the giardiasis research overall as
+very poor quality" is the right summary. No modern trial found. Nothing to add.
+
+### Viruses and biofilms — both correct
+
+Source 34 (influenza in mice and cell culture) supports the Animal chip; no
+human antiviral study found. Source 38 (*Staph aureus* biofilm) is lab only; no
+animal or human biofilm study found. Berberine does inhibit *Candida* biofilms
+in vitro, including mature ones, but that is lab as well.
+
+### Safety — where the page understates its own sources
+
+Two gaps, both in the limits box under the calculator.
+
+**1. The EFSA draft is substantially more serious than the one line given.**
+The box says: *"No toxicity limit has been set for pure berberine. Europe's
+food safety agency (EFSA, 2026 draft) said no safe amount can be set yet."*
+Accurate as far as it goes. The fuller position:
+
+- **29 January 2026** — EFSA's NDA Panel endorsed a **195-page draft opinion**
+  on plant preparations containing berberine, under Article 8(2) of Regulation
+  (EC) No 1925/2006, referred by **ANSES (France)**. Public consultation ran
+  March to 10 July 2026.
+- No **acceptable daily intake or any other toxicological reference point**
+  could be established — not merely "no limit set", but *cannot currently be
+  set from the data*.
+- Reasons cited: **in vitro genotoxicity signals** (gene mutation and
+  chromosomal damage, **not confirmed in vivo**), **liver injury**, and a
+  **two-year rodent bioassay linking goldenseal-derived berberine to
+  carcinogenic activity in the liver**.
+- **Belgium and Poland already cap berberine at 10 mg/day**, and commentators
+  read EFSA as implying even that may not be conservative enough. **This page's
+  amount is 1,000 mg/day.**
+- **Scope caveat, and it cuts both ways:** EFSA assessed *plant preparations*
+  and **explicitly excluded synthetic berberine**, which falls under the novel
+  food regime. A purified berberine HCl capsule may therefore sit outside the
+  opinion's formal scope — but the genotoxicity and liver findings are about
+  the molecule, not the plant matrix.
+  https://www.nutraingredients.com/Article/2026/03/10/no-safe-intake-level-for-berberine-efsa-opens-consultation/
+
+**2. ANSES's actual number is in the page's source list but not in the limits
+box.** Source 7, already cited on the page, gives a **reference value of
+1.7 µg/kg/day**. For a 70 kg adult that is about **0.12 mg a day** — against
+the page's 1,000 mg. *(Our arithmetic, not ANSES's.)* ANSES also puts
+**drug-like effects from 400 mg/day**, says safety cannot be guaranteed, and
+advises avoiding it with medicines, in pregnancy, breastfeeding, children,
+diabetes, and liver or heart conditions — all already in the page's source
+entry. The limits box surfaces none of it.
+
+### The interaction the protocol builds into itself
+
+**The page puts ½ tsp of black pepper in the cup and the two berberine capsules
+"right after the drink"** — step 4 says to swallow them after the slurry. Those
+two are the best-documented bioenhancer pair in this whole protocol, and they
+are taken minutes apart.
+
+- **Piperine inhibits P-glycoprotein** — the exact pump responsible for
+  berberine's poor absorption — **and CYP3A4**, berberine's main
+  cytochrome route.
+- Berberine's **P-gp substrate probability is put at 93%**: a strong efflux
+  substrate, so relieving that efflux has a large proportional effect.
+- A rabbit study (Narade & Pore) found **piperine pretreatment significantly
+  improved berberine chloride's pharmacokinetics and bioavailability**.
+- One herbal-formulation study reported piperine raising berberine's
+  **relative bioavailability 13.68-fold**.
+  https://www.sciencedirect.com/science/article/abs/pii/S3117576726000388
+
+**Dose check (our arithmetic, not the sources'):** ½ tsp of ground black pepper
+is roughly 1.1–1.2 g; piperine is commonly 2–7.4% of the dried fruit, giving
+very roughly **25–85 mg piperine**. Published bioenhancer studies typically use
+**5–20 mg**. So the amount in the cup is plausibly several times what the
+enhancement studies used — not a trace.
+
+**Why this matters for this page specifically:** the protocol's berberine
+evidence is gut evidence, and it works *because* so little is absorbed. Raising
+absorption does not strengthen that case — it shifts berberine from a
+gut-acting agent toward a systemic one, at 1,000 mg a day, for up to three
+months, in exactly the window where EFSA says no safe intake can be set and the
+concerns are hepatic. None of the cited human trials dosed berberine alongside
+a piperine load.
+
+**This is a verify-then-discuss finding, not a recommendation** — the page
+already carries a pharmacist warning, and the direction and mechanism are well
+documented even though no study has measured this exact pairing.
+
+### Notes carried out of this audit
+
+- **Berberine is also itself a P-gp inhibitor**, raising exposure to other P-gp
+  substrates — it dose-dependently increases bioavailability of **digoxin and
+  cyclosporine A**. So the page's "ask a pharmacist" line is doing real work
+  and should stay prominent.
+- **The "Up to 3 months" tag is well chosen.** The metabolic trials behind
+  Sources 71 and 144 ran 14 days to 6 months, and the SIBO trials ran 2–4
+  weeks. Three months sits at the upper end of what has been studied.
+- **The page's split-dose note (line 352) is better supported than it looks** —
+  trials do generally split the daily amount, usually 500 mg two or three times
+  daily, so 1,000 mg at once is not the studied schedule even where the daily
+  total matches.
+- Berberine now appears in **three** human gut-overgrowth datasets alongside
+  other items from this page (Chedid 2014, Redondo-Cuevas, and the NMA),
+  which makes it the protocol's most interconnected item.
+- No change made to the page this pass.
