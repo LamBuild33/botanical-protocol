@@ -3296,3 +3296,167 @@ the peel as simply the safe part, and the page's framing implies that it is.**
   (pomegranate beat nitazoxanide). Few pages cite the study that undercuts their
   own item.
 - No change made to the page this pass.
+
+---
+
+## S. boulardii — audit complete 2026-12-18
+
+*Saccharomyces cerevisiae* var. *boulardii* — **a strain of baker's yeast, not a
+separate species.** **500 mg, capsule swallowed whole, with lunch, at least 4
+hours after the drink**, tagged **Up to 3 months**. Page item id `sboulardii`;
+sources 114–121, 127, 149.
+
+**This item has the strongest human evidence on the page by a wide margin** —
+roughly **6,250 people across randomised trials** — and the page's safety note is
+the best-constructed one it has. Two findings: one that confirms the page's
+caution is correctly aimed, and one interaction the page's own source list
+implies but the visible text does not state.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Bacteria | **2 reviews, 6,184 people** | hamsters (oral, live) | yes | Human ×2, Animal | **correct — best on the page** |
+| Parasites | 1 (65 adults, **adjunct**) | 0 | yes | Human | correct |
+| Fungi | 0 | 0 | yes | *none* | see note below |
+| Viruses | 0 | 0 | — | *none* | a cited source is uncarded |
+| Biofilms | 0 | 0 | yes | Lab | correct |
+
+### What the page gets right, and it is a lot
+
+- **The duration cap is the best-reasoned on the page:** "Up to 3 months — its
+  benefits were shown in shorter courses; **a 1-year study found it safe and well
+  tolerated**." That is a real safety basis, unlike papaya's funding-limited 8
+  weeks or pomegranate's extract-mismatched one.
+- **The page states its own evidence gap out loud:** "**No study has tested these
+  herbs with probiotics, so they're kept at least 4 hours apart to be safe.**"
+  Naming the gap and the mitigation without claiming the mitigation is validated
+  is exactly right.
+- **The honesty block names this item specifically** — "Some items have human
+  trials, such as S. boulardii for diarrhea from antibiotics. Most findings are
+  lab or animal work, and no study has tested this whole routine."
+- The practical advice (swallow whole, with a meal containing fat and fibre) is
+  sensible, and the capsule-opening warning is correctly sourced to Hennequin
+  2000.
+
+### The fungaemia caution is correctly aimed — and could add one thing
+
+The page says: skip it with a weak immune system, a central line, or a serious
+illness; swallow capsules whole; don't open them near anyone seriously ill.
+**That matches the regulator.** EMA's periodic safety review concluded that **S.
+boulardii-containing products should be contraindicated in critically ill or
+immunocompromised patients**, and the product information was updated
+accordingly — citing **19 fungaemia cases in the review period and 61
+cumulatively**, mostly in patients with a central venous catheter.
+
+Scale and severity, from the case literature:
+
+- A systematic review analysed **108 cases of *Saccharomyces* fungaemia**. Main
+  risk factors: **ICU admission, parenteral or enteral nutrition, diarrhoea,
+  diabetes, immunosuppression, gastrointestinal surgery and catheter use.**
+- A case series: mean age 59.4 (range 21–88); **80% on total parenteral or
+  enteral nutrition, 70% with a central venous line, 33% in ICU, 63% with prior
+  GI surgery**; prior probiotic exposure in 30%; **a central venous catheter in
+  every fatal case**; **overall mortality 50%** (33% among those with proven
+  probiotic intake), 30-day mortality 27%.
+- **The 2003 outbreak report** (*J Clin Microbiol* 41:5340–5343) is the one behind
+  the page's capsule-opening warning: fungaemia occurred **in patients
+  neighbouring those being treated with the probiotic.** It also notes fungaemias
+  **can occur in immunocompetent patients**, while recording that **no death has
+  been clearly attributable to this yeast**, though septic shock with positive
+  cultures has been documented twice. Cases resolved rapidly on stopping the
+  probiotic, removing the catheter, and/or antifungal therapy.
+
+**Two things the page's note could carry.** First, **EMA reported fatal cases in
+patients with no central venous catheter** — so a catheter is the dominant risk
+factor, not a prerequisite. Second, **age appears to be an independent risk
+factor**: in the case series above, **the three patients with neither ICU
+admission nor a central line were all 80 or older.** The page's list covers
+immune status, lines and serious illness, but not advanced age. *(Reporting only
+— no change made.)*
+
+### The interaction the page's own sources imply
+
+**The page cites Memorial Sloan Kettering's entry, which says to check with a
+doctor if you "have a weak immune system, a catheter in a vein, **or take an
+antifungal**."** The visible safety note carries the first two and **drops the
+third** — while **the protocol prescribes several antifungals every morning.**
+
+A clinical drug reference (Davis's Drug Guide) lists it explicitly under
+interactions: **"Antifungals may ↓ effectiveness"** and, by name, **"Oregano
+oil, garlic, or berberine may ↓ effectiveness."** Three ingredients of this
+protocol, named in a professional reference as reducing this item's
+effectiveness.
+https://www.drugguide.com/ddo/view/Davis-Drug-Guide/109984/all/saccharomyces_boulardii
+
+**But the mechanism does not implicate all three equally, and the distinction
+matters:**
+
+- **Oregano oil is the real conflict.** Carvacrol and thymol disrupt fungal
+  membranes directly — and *S. boulardii* is a yeast. **This is not speculation
+  from the interaction listing; it follows from this audit's own oregano
+  findings:** carvacrol *eradicated* the fungal burden in rats with vaginal
+  candidiasis, and oregano oil was fungicidal rather than fungistatic against
+  four *Candida* species at 0.05–0.2% v/v. A compound that does that to *Candida*
+  has no reason to spare *Saccharomyces*.
+- **Berberine probably does not conflict**, despite the Davis listing. It acts on
+  bacterial membranes and bacterial cell division, and **has little effect on a
+  eukaryotic yeast** — which is precisely why *S. boulardii*, unlike a bacterial
+  probiotic, survives antibacterial pressure. **The two sources disagree here and
+  the mechanistic account is the more plausible.**
+- **Thyme and clove belong in the same bracket as oregano** — thyme is
+  thymol-dominant, and clove's eugenol was tested *alongside* carvacrol against
+  candidiasis in the Chami rat studies from the oregano audit.
+- **Coconut oil deserves a mention too, and this one is neat:** the page's own
+  **Source 118** is capric acid secreted by *S. boulardii* inhibiting *Candida*
+  filamentous growth, adhesion and biofilm formation. **Capric and caprylic acids
+  are antifungal medium-chain fatty acids, and coconut oil is rich in both** —
+  and coconut oil is an option in the morning cup.
+
+**Does the 4-hour gap solve it?** Probably not entirely, and the reason is
+pharmacological rather than about timing. **A gap between doses is not a gap
+between gut exposures.** Oregano oil is taken as softgels designed to release
+along the intestine, and carvacrol's action is in the gut lumen where the yeast
+must establish. Berberine, at under 1% absorption, stays in the gut for a long
+while — though per above it is unlikely to trouble a yeast. **So the morning's
+carvacrol and thymol may still be present in the intestine when the afternoon
+capsule arrives.** *(Our inference from the pharmacology established in the
+oregano and berberine audits, not a finding any study states — and the page is
+already explicit that no study has tested this combination.)*
+
+**What this does and does not mean:** it is an efficacy question, not a safety
+one. The likely consequence is that **less of the yeast survives than the trials
+delivered**, not that anything harmful happens. The page is already honest that
+nothing has been tested. The narrow finding is that **its own MSKCC source names
+antifungals as a reason to check with a doctor, the protocol supplies them daily,
+and the two facts are never connected on the page.**
+
+### Two smaller points
+
+- **Strain, not species (rule 4).** Nearly all the trial evidence is for **CNCM
+  I-745** — the page's own Source 117 names that strain explicitly. The page says
+  "S. boulardii" generically. **A product that is not CNCM I-745 does not
+  straightforwardly inherit the trial results**, and commercial products vary.
+- **Milligrams do not measure a live organism.** The page's calculator is in mg,
+  and 500 mg matches the Besirbellioglu *Giardia* trial's dose. But the page's own
+  **Health Canada** source specifies **10–30 billion CFU a day** for
+  antibiotic-associated diarrhoea. **CFU is the meaningful unit for a live yeast
+  and mg does not determine it.** Two 500 mg products can differ severalfold in
+  viable count.
+
+### Notes carried out of this audit
+
+- **The parasite chip is for an adjunct, and the page says so.** Besirbellioglu
+  2006: 65 adults, metronidazole **plus** S. boulardii left no cysts against 17%
+  with the drug alone. It is not evidence that the yeast clears *Giardia* by
+  itself — the card's wording already makes that clear.
+- **Source 118 is carded under Biofilm only**, though the paper covers *Candida*
+  filamentous growth and adhesion as well as biofilm formation, and would support
+  a Fungi/Lab line. Minor. *(Reporting only.)*
+- **A cited source has no card:** the Cochrane review of probiotics for acute
+  upper respiratory tract infections (23 trials, 6,950 people) sits in the source
+  list with no corresponding research line, and would be the item's only virus
+  entry. Worth deciding whether it belongs, especially as it concerns probiotics
+  generally rather than this strain.
+- **This is the only item on the page whose human evidence is both large and
+  about the thing it is being used for** — gut bacteria, measured as clinical
+  outcomes, in thousands of randomised participants.
+- No change made to the page this pass.
