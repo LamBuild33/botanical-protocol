@@ -859,3 +859,135 @@ mice. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4944089/
   is what the efflux-pump and adjuvant findings describe. Worth keeping the
   two framed as one fact rather than two.
 - No change made to the page this pass.
+
+---
+
+## Sunflower lecithin — audit complete 2026-12-18
+
+*Helianthus annuus* lecithin, granules or powder. Page item id `lecithin`,
+"In the cup", 1 tbsp, source 27 only.
+
+**This item has no research card of any kind on the page — not even a non-germ
+one.** Its ITEMS entry reads `compound: "Food ingredient"`, its calculator
+status is "food" / "Food amount", and its single source is FDA's GRAS listing
+(21 CFR 184.1400). The page already treats it as a food ingredient rather than
+an evidence-backed active, and this audit finds that to be exactly right.
+
+| Target | Human | Animal | Lab | Tier |
+|---|---|---|---|---|
+| Parasites | 0 | 0 | 0 | none |
+| Bacteria | 0 | 0 | 0 (see below) | none |
+| Fungi | 0 | 0 | **1 negative** | none |
+| Viruses | 0 | 0 | 0 | none |
+| Biofilms | 0 | 0 | 0 | none |
+
+**There is no study of sunflower lecithin against any of the five targets, at
+any level of evidence.** What the searches return instead are four things that
+look like evidence and are not.
+
+### The four near-misses
+
+1. **Sunflower antimicrobial results are for a different substance.** The
+   "antimicrobial activity of *Helianthus annuus*" papers test the **essential
+   oil of the sunflower receptacle** — the flower head — against *E. coli* and
+   others. Same species, entirely different material and plant part. Lecithin
+   is a phospholipid by-product of oil refining, not an essential oil. Does not
+   transfer. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7697854/
+2. **The herbal-cream "antimicrobial test" is a preservative test.** A study
+   using sunflower lecithin as an emulsifier in a cream reports that the cream
+   "was determined to be protected against microbial growth" over 28 days.
+   That is a shelf-stability challenge test — whether the product resists
+   spoilage — not evidence that lecithin kills germs in a person.
+   https://dergipark.org.tr/tr/download/article-file/1244186
+3. **Lecithin is the delivery vehicle, not the active.** Across the antifungal
+   and antiviral literature, lecithin appears as the carrier in liposomes and
+   nanoparticles. The cleanest test of this: in lecithin/chitosan nanoparticles
+   built to carry the antifungal clotrimazole, **the empty particles showed no
+   antifungal activity at all** against two *Candida* strains. A drug-free
+   lecithin control doing nothing is the most direct negative available.
+   https://pmc.ncbi.nlm.nih.gov/articles/PMC10302193/
+4. **Phosphatidylcholine is what cells are made of.** It is a major structural
+   phospholipid of all cell membranes, fungal ones included; *Candida* builds
+   it, and *Candida*'s own phospholipases break down host phospholipids as a
+   virulence factor. Its presence in the microbiology literature is structural
+   biology, not antimicrobial activity.
+
+Weak and not counted: a 2009-era paper on quercetin-enriched lecithin reports
+the combination outperformed "individual lecithin or quercetin". No full text,
+and the formulation is not sunflower lecithin as sold.
+
+### Pointing the other way: it may feed bacteria
+
+A patent filing claims sunflower lecithin, with or without oleic acid,
+**stimulates the growth and lactic-acid-producing activity of *Lactobacillus*
+and *Bifidobacterium***, and can replace polysorbate 80 in probiotic
+formulations. That is a prebiotic claim — the opposite direction from
+antimicrobial. It is a patent, not peer-reviewed, so it is not counted as
+evidence, but it is worth noting that the protocol also carries *L. plantarum*
+and *S. boulardii* with lunch.
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8105577
+
+### What swallowed lecithin actually becomes
+
+EFSA's re-evaluation of lecithins (E 322) is the authoritative source and is
+more useful here than any antimicrobial paper. Composition of sunflower
+lecithin: liquid form 14.34–17.23% phosphatidylcholine, 12.30–14.92%
+phosphatidylinositol, 4.85–6.82% phosphatidylethanolamine, 1.32–3.21%
+phosphatidic acid; de-oiled form 24.97–27.57% / 15.12–21.17% / 9.91–10.50% /
+2.56–2.80%.
+
+Critically: **"Following oral administration, phosphatidylcholine is absorbed
+intact or as lysophosphatidylcholine or choline after intestinal hydrolysis.
+In humans, dietary lecithins are hydrolysed by phospholipases to liberate
+choline which is rapidly absorbed and appears in plasma predominantly as free
+choline."** Swallowed lecithin is taken apart in the gut. It does not travel
+around the body as an intact emulsifier, so any mechanism that depends on it
+behaving like an emulsifier can only operate in the cup and the gut, not
+systemically. https://pmc.ncbi.nlm.nih.gov/articles/PMC7010002/
+
+### The question that actually matters for this item: does it help or hinder
+### the other things in the cup?
+
+Lecithin's real role here is presumably to emulsify the oils and help the
+fat-soluble compounds disperse. The relevant question is therefore not whether
+it kills germs but whether it changes what the other items do. The evidence is
+split and all of it is in a dish:
+
+- **Hindering, in principle.** Lecithin is a standard **neutralising agent** in
+  microbiology — it is added to test media precisely to switch antimicrobials
+  off. Soya lecithin neutralises quaternary ammonium compounds such as
+  benzalkonium chloride by binding their cationic sites. None of those
+  compounds are in this protocol, but the principle is that lecithin can bind
+  and inactivate certain antimicrobials.
+  https://www.himedialabs.com/us/blog/post/sterility-testing-media-usp-71-compliance-overview/
+- **Hindering, by analogy.** Polysorbate 80, lecithin's usual partner in those
+  neutralising mixtures, **reduced the antimicrobial efficacy of oregano and
+  thyme essential oils** across 40 organisms. Polysorbate 80 is a different
+  emulsifier and is not in this protocol, so this is an analogy, not a finding
+  about lecithin. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11721988/
+- **Helping, and this is the on-point study.** Research specifically on
+  **lecithin plus essential oil components found that lecithin *enhanced* their
+  antimicrobial activity** against *E. coli* — tested with **eugenol and
+  carvacrol**, and the proposed mechanism was better interaction between the
+  positively charged lecithin-containing oil components and the target.
+  **Eugenol is clove's main compound and carvacrol is oregano and thyme's**, so
+  this is the most directly applicable evidence to this protocol, and it is
+  favourable. https://trace.tennessee.edu/server/api/core/bitstreams/eea6915f-47ee-4ad8-b7be-e5f4b4acb2d1/content
+
+On the evidence found, lecithin is more likely to help than hinder the oils in
+this particular cup, but every study is in a dish and none used sunflower
+lecithin with this combination.
+
+### Notes carried out of this audit
+
+- Soy and sunflower lecithin are reported to have broadly similar phospholipid
+  distributions, so soy lecithin work is closer to transferable here than, say,
+  one *Artemisia* species to another. Even so, nothing in the soy lecithin
+  literature establishes germ activity either.
+- The page claims nothing for sunflower lecithin, has no research card for it,
+  and labels it a food ingredient. That is the correct call and nothing in this
+  audit changes it. If the finalising pass is deciding what stays, the honest
+  framing for this item is **functional, not antimicrobial**: it is in the cup
+  to emulsify, and the one on-point study suggests that job may also make the
+  clove, oregano and thyme components work better rather than worse.
+- No change made to the page this pass.
