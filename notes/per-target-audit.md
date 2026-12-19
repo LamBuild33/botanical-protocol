@@ -2628,3 +2628,168 @@ incidence in an *H. pylori*-positive population.** It is consistent with Source
 - **No evidence found** for garlic against any target at a systemic site by the
   swallowed route, in any species.
 - No change made to the page this pass.
+
+---
+
+## Turmeric (curcumin) — audit complete 2026-12-18
+
+*Curcuma longa* L., **1 tsp powder**, weight-scaled with clove under Amounts.
+Page item id `turmeric`, checked as curcumin; 3.0 g powder, curcumin 2–5%,
+typical 3.1% (Tayyem 2006: 3.14%), estimated **94 mg curcumin (range 60–150)**
+against the **EFSA ADI of 3 mg/kg/day** for curcumin (E 100). Sources 2, 12, 15,
+60–65, 75–78; BfR and NIH in the source list.
+
+**All five germ chips are correct and nothing needs changing.** The notable
+result is what that means: **turmeric is the page's headline ingredient and has
+no positive human evidence against any of the five targets.** Its one human germ
+result is a failure.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | **0** | mice (malaria), animals (*Giardia*) | many | Animal ×2 | correct |
+| Bacteria | **1, negative** | 0 | many | Human | correct |
+| Fungi | 0 | 0 | yes | Lab | correct |
+| Viruses | 0 | 0 | yes | Lab | correct |
+| Biofilms | 0 | 0 | yes | Lab | correct |
+
+### Per target
+
+**Parasites — Animal is right; no human trial exists.** Source 60 (curcumin
+reduced malaria parasites in mice) and Source 61 (turmeric and ginger extracts
+against *Giardia*, lab and infected animals) both check out. A systematic review
+of curcumin–piperine as an antimalarial found **only in vitro and mouse work —
+no human trial** (https://pmc.ncbi.nlm.nih.gov/articles/PMC8523290/). Curcumin
+synergises additively with artemisinin in mice, and curcumin-loaded nutriosomes
+improved survival in *P. yoelii*-infected mice over free curcumin — which is a
+delivery-system result, not a turmeric-powder result.
+
+**Bacteria — the one human study, and it failed.** Source 63 stands: a
+curcumin-based one-week therapy did not clear *H. pylori*. Consistent with
+garlic's Source 45 and with the Shandong garlic arm; **three separate items on
+this page have now been tested against *H. pylori* in people and none cleared it
+alone.**
+
+**Fungi, viruses, biofilms — all lab, all correctly chipped.** No animal or
+human study found for any of the three. Source 62 (COVID virus in cell culture),
+Source 64 (*Candida* and its biofilms), Source 65 (urinary-tract biofilms) are
+all in vitro and the page says so.
+
+### The absorption problem, and why the pepper is there
+
+Curcumin's medicinal properties "cannot be utilised because of poor
+bioavailability due to its rapid metabolism in the liver and intestinal wall."
+**Shoba et al., *Planta Med* 1998;64(4):353–356**, n=8 healthy volunteers:
+
+- 2 g curcumin alone → serum levels **undetectable or very low**
+- 2 g curcumin **+ 20 mg piperine** → much higher concentrations from 0.25 to 1 h
+  (P<0.01 at 0.25 and 0.5 h, P<0.001 at 1 h), **bioavailability increased 2000%**
+  — about twentyfold
+- In rats, 2 g/kg curcumin + 20 mg/kg piperine: **+154%**, with time to maximum
+  up and elimination half-life and clearance down
+- Mechanism: **piperine inhibits hepatic and intestinal glucuronidation**
+
+**One honest caveat on the 2000% figure:** the curcumin-alone arm was at or below
+the detection limit, so it is a percentage increase over near-zero. That inflates
+the number without making it wrong.
+
+**The page knows all of this and cites it** — the NIH entry for piperine
+improving absorption, the note "Black pepper raises how much curcumin is
+absorbed, so the real exposure may be higher than this", and, most tellingly, the
+**BfR (Germany)** source: *piperine raises curcumin absorption, so the 3 mg/kg
+limit may need to be lowered for combinations.*
+
+**Which is where the one page-accuracy point sits.** The calculator returns a
+green **"Within limit"** chip at 94 mg against the ADI. That compares curcumin
+*content* with an ADI set for intake — while the page's own cited regulator says
+the ADI itself may be too high when piperine is present. The verdict chip is the
+page's most confident claim about turmeric and the one its own source list most
+undercuts. *(Reporting only — no change made.)*
+
+**Dose check on the pepper (our arithmetic, not the sources'):** from the black
+pepper audit, ½ tsp of ground black pepper carries very roughly **25–85 mg
+piperine**. Shoba used **20 mg**. So the page's cup plausibly delivers more
+piperine than the study that produced the twentyfold figure.
+
+### The liver signal — specific to this exact pairing
+
+This is the finding worth the user's attention, because the case literature
+names **turmeric plus piperine**, not turmeric alone.
+
+**LiverTox (NCBI Bookshelf)** records that turmeric-induced liver injury appears
+idiosyncratic and probably immune-mediated, with a **close association with the
+HLA allele B\*35:01, found in over 70% of cases against 10–15% of controls**.
+https://www.ncbi.nlm.nih.gov/sites/books/NBK548561/
+
+**The DILIN case series** ("Liver Injury Associated with Turmeric — a Growing
+Problem: Ten Cases"), the primary dataset behind that:
+
+- **10 cases**, all enrolled since 2011; 8 women, 9 White, median age 56
+- Injury **hepatocellular in 9**, mixed in 1
+- **One patient died of acute liver failure**
+- **Latency 1 to 4 months**
+- Chemical analysis confirmed turmeric in all 7 products tested; **3 also
+  contained piperine**
+- **7 of 10 carried HLA-B\*35:01, two homozygous**
+- Authors' conclusion: liver injury from turmeric "appears to be increasing in
+  the United States, perhaps reflecting usage patterns or **increased
+  combination with black pepper**"
+
+**Three separate 2025 case reports name the turmeric–piperine combination
+directly:** Koo et al. (*Cureus*, Oct 2025, a 35-year-old man on a statin),
+Spitofsky et al. (*Case Rep Gastroenterol* 2025;19:140–145, a 59-year-old woman —
+the first published case with marked **ferritin elevation**, flagged as relevant
+to heterozygous haemochromatosis carriers), and Shrestha et al. (*Case Rep
+Gastroenterol* 2025;19:96–106, case and review). The *Cureus* paper states the
+mechanism plainly: piperine inhibits glucuronidation and can raise curcumin
+bioavailability up to 2,000%, and **this potentiation may also raise the risk of
+hepatotoxicity**.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12633785/
+
+**The caveat that matters, and it favours this page.** In all of those cases the
+hepatotoxicity was associated with *Curcuma longa* formulations with **high
+bioavailability and high dosage of curcumin/curcuminoids** — concentrated
+extract capsules, typically 500–1,000 mg of curcuminoids or more. **This page
+uses 1 tsp of culinary turmeric powder, about 94 mg of curcumin** — roughly an
+order of magnitude less. The page's dose is a food amount, and the case reports
+are supplement cases. **That is a real and important difference, and it should
+not be flattened.**
+
+**What still carries over, though, is the pattern rather than the dose:**
+
+1. The pairing condition is met and probably exceeded — **more piperine in the
+   cup than Shoba used.**
+2. The protocol is **taken daily for months**, which sits squarely inside the
+   **1-to-4-month latency** the DILIN series reports.
+3. **The protocol stacks a second hepatic signal in the same window** — berberine
+   at 1,000 mg/day for up to 3 months, which EFSA's January 2026 draft flagged
+   for liver injury and for a two-year rodent bioassay linking
+   goldenseal-derived berberine to liver carcinogenic activity.
+4. DILI of this kind is described as **idiosyncratic and largely not
+   dose-dependent**, underpinned by genetic risk (HLA-B\*35:01, PTPN22) — which
+   means a lower dose reduces but does not cleanly eliminate the mechanism.
+
+**Verify-then-discuss finding, not a recommendation and not an alarm.** No study
+has tested this combination at culinary doses, and none of the case reports
+involves anything like 1 tsp of powder. The useful output is narrower: **turmeric
+with pepper and berberine, daily, for three months, is a combination whose two
+liver signals the page documents separately and nowhere together.**
+
+### Notes carried out of this audit
+
+- **The pepper is doing two jobs in this protocol at once** — bioenhancing
+  curcumin (Shoba) and, per the berberine audit, bioenhancing berberine by
+  inhibiting P-glycoprotein. One ingredient is raising systemic exposure to two
+  others, both of which carry liver signals. **This is the clearest
+  protocol-level interaction found in the audit so far.**
+- **Turmeric is the page's weakest germ performer among its well-studied
+  items** — no positive human result against any target, where garlic at least
+  has one uncontrolled positive and berberine has three human bacteria lines. Its
+  strong human evidence (Sources 75, 76: CRP and knee pain) is for inflammation
+  and joint pain, not germs, and the page keeps those on a separate card, which
+  is correct.
+- The blood-thinner grouping (turmeric, ginger, garlic, Sources 12, 13, 15) and
+  the platelet note (Srivastava 1995) are accurate and well placed.
+- **Not yet checked, worth a later pass:** turmeric is among the most commonly
+  adulterated spices, including with lead chromate as a colourant. At 3 g a day
+  for months, sourcing is a live question the page does not address.
+- No change made to the page this pass.
