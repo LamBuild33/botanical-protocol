@@ -3928,3 +3928,141 @@ claim about people, and not a reason to rely on it.)*
   anything behind a PubMed link. This is in addition to the handoff's existing note
   that `eutils` is blocked by the URL allowlist.
 - No change made to the page this pass.
+
+---
+
+## The oil (coconut) — audit complete 2026-12-18
+
+Page item id `coconut`, titled simply **"Oil"**, compound **"Food fat"**,
+**1 tbsp in the cup**, with a dropdown offering **olive oil (default)** or
+**coconut oil**, both specified unrefined extra virgin. Verdict chip: **"Food
+amount."** Source 17 (UConn Extension, saturated fat per tablespoon).
+**No duration cap.**
+
+*Olive oil to be audited separately as an addition, per the user's instruction.
+This pass covers the slot and the coconut option.*
+
+**This item has no research cards of any kind** — confirmed against the full list
+of section headers. **That is the correct call and the page should keep it.** No
+germ chip is claimed, so there is nothing to verify; the audit question is
+instead whether the two options are really interchangeable, and what the oil is
+doing in the cup at all.
+
+| Target | Page chip | Audit finds |
+|---|---|---|
+| All five | **none** | **correct — no claim made, none needed** |
+
+### Credit: the page's record of what it rejected
+
+The header list shows **six sections for things researched and deliberately left
+out or removed**, each with reasons: **activated charcoal (removed), ajwain (not
+added), colloidal silver (not added), cranberry juice (removed), eucalyptus oil
+(not added), and onion and coconut extract (not added).**
+
+**The onion-and-coconut entry is the most relevant here, and it is exemplary:**
+
+> "Not in the protocol. These studies used a lab-made onion and coconut extract
+> prepared with chemical solvents (polyethylene glycol and propylene carbonate),
+> which can't be bought. **Kitchen onion with coconut oil is not the same thing and
+> was not tested.** No human studies and no safety data were found."
+
+Those studies are real and would have looked good on a card — Klimpel et al. 2011
+had a coconut–onion 1:1 mixture in PEG/PC fed daily for 8 days **eliminating
+whipworm (*Trichuris muris*) in mice**, with sheep and tapeworm results alongside.
+**The page found them, recognised the preparation was unbuyable, and wrote the
+exclusion down instead of claiming the evidence.** That is rule 5 applied against
+the page's own interest, and it is the single best piece of discipline found in
+this entire audit. One of those source entries even notes that **"in vitro results
+did not reliably predict animal results"** — a caveat most pages would omit.
+
+### The two options are not interchangeable, and the page says nothing about it
+
+The dropdown presents olive and coconut oil as equivalent choices. They differ in
+two ways that matter for daily use over months.
+
+**1. Cholesterol — the better-evidenced difference.** **Neelakantan et al.,
+*Circulation* 2020;141:803–814**, a meta-analysis of **16 clinical trials** of at
+least two weeks:
+
+| Comparison | LDL | HDL |
+|---|---|---|
+| Coconut oil vs **non-tropical vegetable oils** (olive, canola, soybean, corn) | **+10.47 mg/dL** (95% CI 3.01–17.94) | +4.00 mg/dL (95% CI 2.26–5.73) |
+| Coconut oil vs **palm oil** | **+20.50 mg/dL** | +2.83 mg/dL |
+
+Coconut oil **did not significantly affect glycaemia, inflammation or adiposity**.
+The authors' conclusion is unusually direct: **"Coconut oil consumption results in
+significantly higher LDL-cholesterol than nontropical vegetable oils. This should
+inform choices about coconut oil consumption."** Coconut oil is around **82%
+saturated fat**.
+https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.119.043052
+
+**Two honest qualifications.** Heterogeneity was high (**I² = 84%** for LDL), and
+the direction **depends on the comparator** — coconut oil may *lower* LDL when it
+replaces animal fats rich in saturated fat. So this is an argument about which
+plant oil to choose, not a blanket verdict.
+
+**The page already holds the relevant source.** Source 17 is UConn Extension on
+**"saturated fat per tablespoon"** — so the difference is known and cited, but **no
+note tells the reader that the two options differ or how to choose**. The dropdown
+**defaults to olive oil, which is the right default**, and the finding is only
+that the choice is presented as a free one when the evidence says it is not
+neutral. *(Reporting only — no change made.)*
+
+**2. Antimicrobially they are different substances — and this connects to the
+probiotics.** Coconut oil carries **medium-chain fatty acids — lauric (roughly
+half the oil), capric and caprylic** — which are the fraction with documented
+antimicrobial and specifically antifungal activity. Olive oil carries oleic acid
+and phenolics instead.
+
+**This matters for one item downstream.** The *S. boulardii* audit established
+that the page's own **Source 118** is **capric acid, secreted by *S. boulardii*
+itself, inhibiting *Candida* filamentous growth, adhesion and biofilm
+formation** — and that **capric and caprylic acids are antifungal medium-chain
+fatty acids**. **Choosing coconut oil therefore adds antifungal MCFAs to the
+morning cup; choosing olive oil does not.** Given that the oregano-oil finding
+already put carvacrol in conflict with the afternoon yeast, **the coconut option
+adds a second, smaller antifungal to the same cup, and the olive option avoids
+it.** *(Our synthesis across audits; no study tests this combination, as the page
+already says.)*
+
+So the two options differ in opposite directions depending on what is wanted:
+**coconut adds antifungal fatty acids and raises LDL; olive does neither.**
+
+### What the oil is actually for
+
+The page gives the oil a **functional** rather than a therapeutic role, and states
+it in step 3: stir the peppermint oil and olive leaf extract **"into the olive (or
+coconut) oil and black seed oil first, so they are spread out."** **Dispersion of
+a two-drop essential oil dose and a powdered extract through the cup** is a real
+and sensible job, and it explains why a fat is in the recipe at all without
+claiming any germ activity for it.
+
+A second plausible role the page does **not** claim: **fat aids the absorption of
+fat-soluble compounds, and curcumin is strongly lipophilic.** The turmeric audit
+established that curcumin's central problem is absorption, and that the page
+already deploys piperine against it. **Fat would be a second lever on the same
+problem** — but the page asserts no such benefit, and **this audit did not test
+that claim**, so it is flagged as an open question rather than a finding.
+**Worth noting in the other direction too:** if fat does raise curcumin uptake, it
+compounds the piperine effect already recorded under turmeric, and the liver
+signal noted there.
+
+### Notes carried out of this audit
+
+- **"Food amount" with no duration cap is right.** One tablespoon of either oil is
+  an ordinary dietary quantity, and neither needs a time limit of the kind applied
+  to berberine, papaya seeds or peppermint oil.
+- **This is the only item on the page that makes no germ claim whatsoever**, and
+  the page is better for it. Several other items would read more honestly if they
+  did the same.
+- **Minor, for the handoff:** the section-header list shows **two separate "Thyme"
+  headers** — "Thyme" and "Thyme (thymol)". Black seed oil and one or two others
+  legitimately have two cards (germs plus other outcomes), so this may be the same
+  pattern, but **it is worth confirming the two thyme sections are intentional and
+  not a duplicate.** *(Noted, not investigated this pass.)*
+- **Olive oil is still to be audited** as a separate addition, at the user's
+  direction. The LDL and MCFA points above frame the comparison but are not a
+  substitute for auditing olive oil on its own terms — in particular its phenolics
+  (hydroxytyrosol, oleocanthal) and any overlap with the olive leaf extract
+  (oleuropein) already on the page.
+- No change made to the page this pass.
