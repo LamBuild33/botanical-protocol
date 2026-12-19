@@ -3120,3 +3120,179 @@ rather than the seed.
   in stool, in people — rather than about inflammation, blood sugar, or a
   laboratory proxy.
 - No change made to the page this pass.
+
+---
+
+## Pomegranate peel — audit complete 2026-12-18
+
+*Punica granatum* L., fruit peel, home-dried and ground. **1.5 g dried (about
+½ tsp), or about 7 g fresh**, in the morning smoothie, tagged **Up to 8 weeks**.
+Page item id `pomegranate`; sources 152–161; **six parasite cards and no cards
+for the other four targets.**
+
+Supersedes the 2026-11-09 assessment in `notes/saved-research.md`, which had not
+been re-checked.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 1, **unverifiable** | 4 (oral) | yes | Human, Animal ×4, Lab | **Human chip is the weak link** |
+| Bacteria | 0 | **3 oral rat studies** | many | *none* | **card missing** |
+| Fungi | 0 | 0 | yes | *none* | lab only |
+| Viruses | 0 | 0 | yes (flu) | *none* | lab only |
+| Biofilms | 0 | 0 | yes | *none* | lab only |
+
+### The dose matches a number, not a substance
+
+**This is the clearest rule 5 problem on the page.** Source 154 (PMC10464300) is
+cited as "the reference amount and length for the peel here," and the duration
+table reads "Up to 8 weeks — the length of a human trial of peel extract."
+Fetched and checked:
+
+- **It used a hydro-alcoholic extract, not ground peel.** Dried peel was soaked
+  in 50% ethanol, shaken at 37 °C for 72–96 hours, concentrated by rotary
+  evaporation and freeze-dried. **Mean ellagic acid content 15%**, with no
+  punicalagin standardisation. Capsules were 500 mg each, holding **375 mg
+  extract plus 125 mg microcrystalline cellulose**; four a day gives the
+  1,500 mg.
+- **No drug-extract ratio is given.** The paper names 750 kg of starting material
+  but no extract yield, **so the raw-peel equivalent of 1,500 mg cannot be
+  calculated from it.**
+
+**So "1,500 mg" and "1.5 g" are the same number and different substances.** A
+50% ethanol extract concentrates polyphenols several-fold, so 1.5 g of plain
+ground peel almost certainly delivers **less** active material than the trial's
+1,500 mg — by an amount the paper makes it impossible to state. **This is the
+mirror image of papaya seeds**, where the protocol's raw preparation probably
+*exceeds* the trial's boiled one. In both cases the page presents its dose as
+tracking a trial.
+
+**And the trial has nothing to do with germs.** It enrolled adults aged 18–60
+with **non-alcoholic fatty liver disease** confirmed by elastography (Mashhad,
+Iran, Dec 2021–Nov 2022), 78 enrolled, 39 extract and 37 placebo analysed,
+randomised and double-blind — **with both arms on a 500-kcal deficit diet** and
+Mediterranean diet advice. The dose itself was **extrapolated from a rat study
+(150 mg/kg) to a 60 kg human**, not established by dose-finding.
+
+**Its reported results are hard to credit.** The extract arm lost **5.10 kg
+against the placebo arm's 0.62 kg in 8 weeks while both followed the same
+calorie deficit** — an implausibly large separation for a peel extract. Other
+problems in the paper: **blood pressure reported in cmHg**, several
+**implausibly small standard deviations**, and an internal inconsistency where
+the 750 kg figure is called peel in one place and whole fruit in another.
+Tolerability was reassuring as far as it went — gastrointestinal symptom scores
+did not change significantly within or between groups — but no separate
+adverse-event section appears.
+
+**What this source can and cannot support:** it is fair evidence that *some*
+pomegranate peel preparation was taken by adults for 8 weeks without reported
+gut problems, which is presumably how the page intends it, and the duration
+table's wording is literally accurate. **It establishes neither efficacy for any
+germ target nor a safety ceiling**, and it does not establish that 1.5 g of
+ground peel is an equivalent dose.
+
+### The only Human parasite chip is one the project previously rejected
+
+Source 155 (al-Muawi, *Medical Journal of Basrah University*) — 150 people with
+*Giardia*, **50 on peel extract against 100 on metronidazole**, with *Giardia*
+found less often in the extract group at 7 days and one month.
+
+**The page already discloses the problems in the card itself:** "A small trial in
+a regional journal with uneven groups; **exact numbers weren't available.**" That
+is unusually honest and the right thing to print.
+
+**But it sits oddly with this project's own earlier judgement.** The 2026-11-09
+note in `saved-research.md` listed this trial under **"Left out: … Giardia human
+trial (al-Muawi 2002; unreliable report)."** It was assessed, judged unreliable,
+and excluded — and it is now the item's **only Human chip**. Nothing was found
+this pass to resolve the numbers either. **The decision to include it should be
+a conscious one rather than an inherited one**, especially since the item's four
+Animal cards are stronger than its Human card. *(Reporting only — no change
+made.)*
+
+The animal parasite cards check out as described: *Giardia* in rats (Source 156),
+*Giardia* in mice with ~97.4% cleared by day 28 and ~50% prevention (Source 157),
+*Cryptosporidium* in mice beating nitazoxanide (Source 158) **with the page
+honestly carrying the contradicting study where garlic outperformed pomegranate
+(Source 159)**, and malaria in mice (Source 160).
+
+### Bacteria — there is oral animal evidence and no card for it
+
+**Three in vivo rat studies, all by the swallowed route**, none represented on
+the page:
+
+- **Mayyas et al. 2021** (*Veterinary World* 14(1), PMC7896906): pomegranate peel
+  **ethanol** extract against *H. pylori* NCTC 11916. **MIC 0.156 mg/mL**;
+  **urease inhibition IC50 ~6 mg/mL**. **Oral treatment of female Wistar rats for
+  8 days produced a significant reduction in *H. pylori* gastritis and a
+  significant decrease in both lymphocytic and positive chronicity.** Reported
+  **no acute toxicity in vivo even at 2,000 mg/kg**. Synergy with metronidazole
+  was also assessed. https://pubmed.ncbi.nlm.nih.gov/33642795/
+- **Pomegranate exocarp anthocyanin methanol extract** against clinical *H.
+  pylori* isolates from antral gastric biopsies, in vitro and in rats: reduced
+  malondialdehyde and raised catalase (both p<0.001), downregulated TNF-α and
+  COX2, enhanced autophagy; **combined with metronidazole it markedly reduced
+  viable counts.** https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9495706/
+- **Hashem et al. 2026** (*Food Sci Nutr*, PMC12750140): peel extract against
+  omeprazole in rats — reduced gastric acidity and ulcer indices, restored
+  mucosal health, with in vitro anti-*H. pylori* and anti-inflammatory activity.
+  **Note the in vivo model was indomethacin-induced ulcers, not *H. pylori*
+  infection** — so this supports gastroprotection, not bacterial clearance.
+
+**An Animal chip for bacteria is well supported** on Mayyas alone. This is the
+one item in the audit so far where the page substantially **understates** a
+target. *(Reporting only — no change made.)*
+
+**Fungi, viruses and biofilms** remain lab-only, consistent with the earlier
+note: peel extract blocked flu virus in cells, and pomegranate extract acted
+against bacterial and fungal biofilms in vitro. No animal or human study found
+for any of the three.
+
+### Safety — one listing the page doesn't carry
+
+The page's note is sound practical advice: "use the fruit peel only, never the
+root or stem bark, which contain stronger compounds that can harm nerves," plus
+NCCIH's line that large amounts of the peel may not be safe, and the liver-enzyme
+caution.
+
+**But Hong Kong's Hospital Authority toxic-plant database lists the poisonous
+parts of *Punica granatum* as "Roots, bark and peels" — the peel included.**
+Toxic constituents named: **pelletierine, isopelletierine and pseudopelletierine**.
+Symptoms listed run to mydriasis, hyperreflexia, convulsion, hypertension and
+hypotension, respiratory depression and death.
+https://www3.ha.org.hk/toxicplant/en/punica_granatum.html
+
+**Three things keep this in proportion, and they matter:**
+
+- **Every documented harm is from bark, not peel.** The reported lethal dose is
+  **40 g of bark**, and the single documented fatality was a young man who drank
+  a decoction made from 40 g of bark, developed complete heart block and left
+  heart failure, and died 12 hours after admission.
+- **The same database gives a therapeutic dose for peel of 3–9 g** — two to six
+  times the page's 1.5 g. It lists peel as poisonous and gives a peel dose
+  without explaining how the two fit together.
+- A 90-day rat study of a pomegranate extract (30% punicalagins) found **no harm
+  at 600 mg/kg/day, the highest dose tested.**
+
+So the practical advice on the page is right, and the dose is conservative
+against the one official figure that exists for peel. **The finding worth
+recording is narrower: at least one government toxicology resource does not treat
+the peel as simply the safe part, and the page's framing implies that it is.**
+
+### Notes carried out of this audit
+
+- **The entire pomegranate literature is extract-based** — ethanol, methanol,
+  hydro-alcoholic, freeze-dried. Across every target and every species, almost
+  nothing tests plain ground peel at a food dose. **Rule 5 applies to this item
+  more pervasively than to any other on the page.**
+- **Tannins**, from the earlier note and not re-checked this pass: can upset the
+  stomach, add to constipation and **reduce iron absorption** — relevant to daily
+  use for 8 weeks, and worth revisiting alongside the same concern for other
+  tannin-rich items.
+- **The page's practical preparation guidance is good** — washed organic fruit,
+  outer peel only, dried until it snaps rather than bends, then ground. That is
+  more specific and more useful than most of the page.
+- **The contradicting-study discipline here is exemplary.** Source 159 (garlic
+  beat pomegranate against *Cryptosporidium*) sits on the same card as Source 158
+  (pomegranate beat nitazoxanide). Few pages cite the study that undercuts their
+  own item.
+- No change made to the page this pass.
