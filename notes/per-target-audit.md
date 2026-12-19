@@ -2034,3 +2034,208 @@ question.
   thujone cost is worth what it delivers**, given that the evidence credits the
   activity to manool, safficinolide and sageone rather than to thujone.
 - No change made to the page this pass.
+
+---
+
+## Oregano oil — audit complete 2026-12-18
+
+*Origanum vulgare* L., essential oil. Page item id `oregano`, "Right after the
+drink", "Follow the label", sources 9/96, research cards at Sources 39–42 and
+94/95.
+
+Audited next to close the thymol/carvacrol overlap question opened by the thyme
+audit. All five targets are already carded, including **the protocol's only
+Human parasite chip**. That chip needs a caveat the page does not carry, and
+the Fungi chip is substantially understated.
+
+| Target | Human | Animal | Lab | Page chip | Audit finds |
+|---|---|---|---|---|---|
+| Parasites | 1 weak + 1 combination | 0 | several | Human | **Human, heavily caveated** |
+| Bacteria | 1 combination | 1 (injected, with antibiotic) | many | Lab | **Animal at least** |
+| Fungi | 0 | **3, one swallowed and systemic** | many | Animal | **Animal, understated** |
+| Viruses | 0 | 0 | several | Lab | correct |
+| Biofilms | 0 | 0 (1 ex vivo) | many | Lab | correct |
+
+### Closing the thyme overlap question
+
+**They are not redundant, but they are also not two independent agents. Three
+facts settle it.**
+
+**1. They deliver the same two molecules in reversed ratios.** Thymol and
+carvacrol are **structural isomers** — identical formula, hydroxyl group in a
+different position. Across the comparison studies:
+
+| | Carvacrol | Thymol |
+|---|---|---|
+| Oregano oil | 59.6–84.2% | 5.7% |
+| Thyme oil | 2.3–6% | 36.1–52.3% |
+
+So oregano is carvacrol-dominant and thyme is thymol-dominant. **Oregano oil
+already contains both.**
+
+**2. Carvacrol is the more potent isomer.** In a direct side-by-side MIC
+comparison: **carvacrol 0.005–0.01 against thymol 0.04–0.16** — roughly 8 to 16
+times more potent against *S. aureus*, MRSA and *E. coli*. Carvacrol also
+synergised with antibiotics more strongly (FICI 0.125–0.25 against thymol's
+0.5–1). https://pmc.ncbi.nlm.nih.gov/articles/PMC12011810/
+
+**3. Whole-oil head-to-heads disagree, because chemotype confounds them.**
+Four comparisons, four verdicts: oregano more potent against *Klebsiella* and
+*Pseudomonas* (Bulgarian, 2025); **thyme** oil stronger than oregano oil
+(Bulgarian Chemical Communications, 2016); thyme more efficient per unit of
+active compound against *Monilinia*; oregano first and thyme "second place"
+across six oils; and against oral pathogens the **difference was under 1 mm and
+borderline significant** for *S. aureus* and *E. coli*.
+
+**The practical answer for this page is about dose, not chemistry.** Thyme here
+is **3/4 tsp of ground leaf**; oregano is a **concentrated essential oil
+supplement**. Ground leaf delivers a small fraction of the thymol that thyme
+oil does, while an oregano oil capsule delivers carvacrol at 60–85% of the oil.
+**On delivered dose of the active pair the two are not close** — oregano
+supplies far more, of the more potent isomer. The overlap is real at the
+compound level; at the level of what actually reaches the gut they are not
+equivalent, and oregano is the one carrying the load.
+
+Worth noting: **the page's own Source 41 is a single paper covering both thymol
+and carvacrol against *Staphylococcus* biofilms**, and it is cited on both the
+thyme and the oregano cards. The overlap is already visible in the citations.
+
+Also relevant to item selection: in one antifungal head-to-head, oregano oil
+had the **highest activity of the oils tested and remained effective at
+one-tenth the strength of mint, sage and lavender** — two of which are also on
+this page.
+
+### Parasites — the Human chip rests on much less than it appears to
+
+Force, Sparks & Ronzio, *Phytother Res* 2000;14(3):**213–4** — a **two-page
+paper**. 14 adults with stool-positive enteric parasites, **13 completed**,
+given **600 mg emulsified oregano oil daily for 6 weeks**, **open-label with no
+placebo and no comparison group**. Results: complete disappearance of
+*Entamoeba hartmanni* in 4 cases, *Endolimax nana* in 1 case, and *Blastocystis
+hominis* in 8 of 11.
+https://www.unboundmedicine.com/medline/citation/10815019/
+
+Three caveats the page should carry:
+
+- **The organisms cleared are largely non-pathogenic.** *Endolimax nana* is
+  regarded as a commensal, *Entamoeba hartmanni* is non-pathogenic (unlike
+  *E. histolytica*), and *Blastocystis hominis* pathogenicity is contested.
+  Clearing commensals is not the same as treating an infection.
+- **Commercial affiliation.** One author is affiliated with **Biotics Research
+  Corporation**, a supplement manufacturer.
+- Open-label, uncontrolled, n=13 completers, two pages.
+
+Second human study, a **combination**: Chedid et al., *Glob Adv Health Med*
+2014;3:16–24 — a **retrospective chart review**, not a trial. 104 SIBO patients
+**chose** rifaximin 1,200 mg/day or one of two herbal regimens for 4 weeks.
+**17 of 37 (46%)** on herbals had a negative follow-up breath test against
+**23 of 67 (34%)** on rifaximin, **P = 0.24 — not statistically significant**.
+The paper's "at least as effective" is a non-inferiority reading of an
+underpowered, self-selected comparison.
+https://www.semanticscholar.org/paper/Herbal-Therapy-Is-Equivalent-to-Rifaximin-for-the-Chedid-Dhalla/a87933c021e8c6579c94cc002e48cf0cf47e23c2
+
+**But this study is unusually relevant to this protocol.** Only one of the two
+herbal arms contained oregano: **Candibactin-AR, which combines thyme oil and
+oregano oil with sage leaf extract 75 mg and lemon balm leaf extract 50 mg** —
+and it was paired with **Candibactin-BR, built around berberine**. So the
+herbal arm is approximately **oregano + thyme + sage + berberine: four items
+from this page, given together.** It is the closest thing in the literature to
+a test of this protocol's antimicrobial core — and it did not reach
+significance against the antibiotic.
+https://www.bacterialovergrowth.com/treatment/candibactin/
+
+### Bacteria — there is an animal result, so the Lab chip understates it
+
+- **Animal, injected, with an antibiotic.** Neutropenic BALB/c mice infected
+  intraperitoneally with MRSA, then given **intravenous** tobramycin alone or
+  **carvacrol mixed with tobramycin (10:1)**. All untreated mice died within 3
+  days; **survival reached 70%** with carvacrol plus tobramycin at 30 mg/kg.
+  Lung MRSA fell **2.93 log10** with the combination at 30 mg/kg against
+  **2.23** for tobramycin alone. **Oregano oil itself was not tested in mice,
+  and thymol was not tested in vivo at all.** Reporting inconsistency: Methods
+  say 30 and 10 mg/kg, Results say 30 and 15 mg/kg.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC12011810/
+- Lab MICs for whole oils (mg/mL): wild and white-flower oregano oils 0.5–1
+  across *S. aureus*, MRSA and *E. coli*; a commercial oil 0.25–0.5;
+  purple-flower oil much weaker at 0.5–8. **A fourfold-to-sixteenfold spread
+  between oregano oils**, which is the chemotype problem again.
+- Also human but topical, not followed up here: a 40-patient trial of 3%
+  oregano extract ointment on surgical wounds.
+
+### Fungi — the strongest target for this item, and the chip understates it
+
+Three animal studies, one of them **swallowed and systemic**:
+
+- **Swallowed, systemic, survival outcome.** Manohar et al., *Mol Cell Biochem*
+  2001;228:111–117. Mice inoculated **intravenously with a lethal dose of
+  *Candida albicans***, then **fed** origanum oil or carvacrol (63% v/v in olive
+  oil). **Mice fed origanum oil survived, while the group fed olive oil alone
+  died within 10 days**, and the oil-fed mice looked clinically better. This is
+  one of very few results in this whole audit where something **swallowed**
+  changed survival in a **systemic** infection.
+  https://www.northamericanherbandspice.com/wp-content/uploads/2018/09/Antifungal-activities-of-origanum-oil-against-Candida-albicans.pdf
+- **Page Source 42, now precise.** Chami et al., *Oral Microbiol Immunol* 2005:
+  oral candidiasis in **immunosuppressed rats** inoculated with 3×10⁸
+  *C. albicans*, treated for 8 consecutive days, **nystatin as positive
+  control**, oral colony counts measured. Note this is the **same paper that
+  tested eugenol** — carvacrol and eugenol side by side, another oregano-clove
+  link. https://pubmed.ncbi.nlm.nih.gov/15720571/
+- **Vaginal candidiasis in immunosuppressed rats**, prophylaxis and treatment:
+  **carvacrol eradicated the vaginal fungal burden**, while eugenol cut colony
+  counts 98.9% at 10 days.
+  https://www.researchgate.net/publication/8258262_Evaluation_of_carvacrol_and_eugenol_as_prophylaxis_and_treatment_of_vaginal_candidiasis_in_an_immunosuppressed_rat_model
+
+Lab: fungicidal rather than merely fungistatic against *C. albicans* at
+0.05–0.2% v/v, with comparable values for *C. glabrata*, *C. krusei* and
+*C. parapsilosis*.
+
+### Viruses — correct as Lab, but note what the authors proposed it for
+
+Page Source 40, precisely: against murine norovirus, **carvacrol inactivated
+the virus within 1 hour** by acting directly on the **viral capsid** and then
+the RNA, expanding capsids from ≤35 nm to up to 75 nm. **Carvacrol was far more
+effective than the whole oregano oil**, which managed a 1.07-log reduction only
+after 24 hours.
+
+**The authors' own stated application is "a natural food and surface (fomite)
+sanitizer"** — surface disinfection, not something swallowed. Worth keeping in
+mind before reading this card as support for taking it internally.
+https://pubmed.ncbi.nlm.nih.gov/24779581/
+
+Also lab: human rotavirus, HIV, pseudorabies virus and herpes simplex virus.
+No animal and no human antiviral study found.
+
+### Biofilms — correct as Lab, with one ex vivo study and a useful distinction
+
+- Carvacrol against *Streptococcus pyogenes* biofilm: **minimum biofilm
+  inhibitory concentration 125 µg/mL**, with reduced cell surface
+  hydrophobicity and downregulation of *speB*, *srtB*, *luxS*, *covS*, *dltA*,
+  *ciaH* and *hasA*. https://pmc.ncbi.nlm.nih.gov/articles/PMC11171306/
+- **Ex vivo**, not in vivo: oregano oil in a topical gel against *S. aureus*
+  biofilms in a sheep percutaneous implant model — significant biofilm
+  reduction. Tissue outside the animal, so between lab and animal.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9696298/
+- **The same distinction that came up for black pepper:** carvacrol interferes
+  with bacterial communication **at concentrations well below those needed to
+  kill**, and at those concentrations **bacterial counts were not reduced** —
+  so the biofilm effect is not a by-product of killing.
+- No animal and no human biofilm study found.
+
+### Notes carried out of this audit
+
+- **Species traps are severe for oregano.** "Oregano oil" on a label may be
+  *Origanum vulgare*, *O. onites*, *O. syriacum*, **_Thymbra capitata_
+  ("Spanish oregano", a Thymus relative)** or **_Lippia graveolens_ ("Mexican
+  oregano", a different plant family entirely)**. The eight-cultivar comparison
+  found carvacrol content and potency varying widely even within *Origanum*.
+  A label naming only "oregano oil" does not identify what is in the capsule.
+- **The page's own note is doing useful work** — "strength varies by brand; some
+  also contain black seed oil and ginger, which add to the drink's amounts."
+  That is accurate and worth keeping.
+- **Oregano is the one item whose in-body evidence is strongest where the
+  protocol actually uses it**: swallowed, systemic, survival outcome, in the
+  Manohar fungal study. Most other items' in-body results are topical.
+- **The potentiator pattern holds here too** — the mouse bacteria result is
+  carvacrol **with** tobramycin, and carvacrol's antibiotic synergy is stronger
+  than thymol's.
+- No change made to the page this pass.
