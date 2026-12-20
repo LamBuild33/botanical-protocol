@@ -251,20 +251,20 @@ them; edit `protocol-v2.html` and run `scripts-v2/build.sh`.**
     and CYP3A4 in Caco-2 cells and human liver microsomes. **Direction sound,
     magnitude for curcumin unsettled.**
 
-- **NEXT (user approved in principle, not yet done): soften three existing lines
-  that state the curcumin boost as fact.** They conflict with Source 239.
-  1. Turmeric calculator note - "Black pepper raises how much curcumin is absorbed..."
-  2. Limits table, turmeric row - "black pepper boosts absorption, so this limit may
-     need to be lower when they're combined"
-  3. Limits table, pepper row - "normal food amount; boosts turmeric absorption"
+- **Three curcumin-boost lines softened - done (2026-12-20).** They stated the boost
+  as fact and conflicted with Source 239.
+  | Line | Now reads |
+  |---|---|
+  | Turmeric output panel | "**may raise** ... could be higher than this. How much it raises it, or whether it does at all, **is disputed**" - src 1, 2, 14, 15, 31, **238, 239** |
+  | Limits table, turmeric row | "black pepper **may boost** absorption ... **though the size of that boost is disputed**" - src 1, 2, 31, **239** |
+  | Limits table, pepper row | "**may help** turmeric absorption, **though the evidence for that is disputed**" - src 6, **239** |
 
-  **Source 31 (BfR) says piperine raises curcumin absorption; Source 239 (COT, more
-  recent) says the claim is questionable. Two regulators genuinely disagree - do not
-  silently resolve it.** **Lower the certainty, keep the caution:** COT itself treats
-  possible enhanced absorption as a safety consideration (it doubts the curcumin ADI
-  fits supplements *because* most contain piperine). **Weakening the safety warning
-  because the benefit claim weakened would be backwards.** Each line lives twice (JS
-  + baked output); `scripts-v2/build.sh` now regenerates the baked copy.
+  **The safety caution was deliberately kept in all three** - only the certainty of
+  the benefit claim was lowered, per COT's own position. **Source 31 (BfR) was left
+  in place:** the two regulators disagree and the page now shows both.
+  **Edited the JS only; `scripts-v2/build.sh` regenerated both baked copies** (each
+  string verified present exactly twice, no stale wording anywhere). **This is the
+  first proof the v2 build path propagates calculator edits correctly.**
 
 - **THEN: remaining group 5 cards** - sunflower lecithin, then the oil. One at a
   time. Lecithin's on-point evidence is the eugenol/carvacrol synergy vs *E. coli*;
