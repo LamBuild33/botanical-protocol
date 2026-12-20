@@ -184,19 +184,33 @@ The renderer's `WHEN` map already contained `afternoon` and `bed` slots, left
 over from when cranberry and charcoal were in the protocol, so returning
 cranberry needed no new slot logic.
 
-## Two open defects found 2026-12-20, not yet fixed
+## The two defects found 2026-12-20 — both fixed
 
-**1. `<summary>Sources (218)</summary>` is stale in both files.**
-`protocol.html` lists 224; v2 lists 236. Both say 218. The old handoff required
-keeping this in step and it was missed across sources 219–224 and 225–236. This
-is user-visible. One-line fix in each file, awaiting the user's go-ahead.
+**1. Sources label — fixed (`d0e3589`).** `protocol.html` now says 224, v2 says
+236. The built `index.html` / `large-text.html` say 218 and list 218 — correct
+for their last build. **Note:** `protocol.html` gained sources 219–224 after that
+build, so the built pages lag it; a rebuild is needed before any merge of v1.
 
-**2. v2 has no build path.** `scripts/build.sh`, `build_pages.py` and
-`prerender.js` all reference `src/protocol.html` only. So v2's `<!--pre:…-->`
-blocks were hand-edited rather than machine-generated, and v2 does not appear in
-`index.html` or `large-text.html`. The hand edits are currently consistent — see
-the baseline above — but publishing v2 needs either a build parameter or a second
-build path. **Decide this before any merge.**
+**2. v2 build path — added.** User's choice: v2 sits **alongside** the current
+pages at a **separate address, large-text only**.
+- `bash scripts-v2/build.sh` → `v2/index.html` → served at `…/botanical-protocol/v2/`.
+- `scripts-v2/` holds copies of the original scripts with **only file paths
+  changed** (`protocol-v2.html`, `build/v2/`). `scripts/` is untouched, so the
+  frozen-files check stays clean.
+- No tabs version is built for v2 (the jump/tabs intermediates are made in
+  `build/v2/` but only the large-text one is published).
+- Not live until `new-additions` is merged to `main`, which needs the user's approval.
+
+**The first machine build of v2 corrected two hand-edit misses** that the
+baseline did not cover (it checked limits table and panels only):
+- Calculator summary chip said "4 within limit"; the script computes **3**
+  (stale since cayenne's removal). Only the no-JavaScript fallback was wrong.
+- The pre-rendered ingredient list lacked the **"Mid-afternoon"** heading above
+  cranberry (stale since cranberry's return).
+- Also `&minus;` → `−` in one stepper button: the same character.
+
+**From now on v2's `<!--pre:…-->` blocks are machine-made — do not hand-edit
+them; edit `protocol-v2.html` and run `scripts-v2/build.sh`.**
 
 ## Pending decisions and tasks
 
@@ -270,6 +284,7 @@ activated charcoal, cayenne, *L. plantarum*, mastic gum.
   the user's explicit approval.
 - After a merge, two Claude artifacts need republishing: tabs
   `FxoxDM2hi34RgQvnJuQZwf`, large text `W2EPUe9pQ1b8DfUCyWCyLS`.
+- v2: `bash scripts-v2/build.sh` → `v2/index.html` (large text only).
 - Build with `bash scripts/build.sh` — prerender.js (Playwright bakes JS output
   into the `<!--pre:…-->` markers), then build_pages.py, then wraps into
   index.html and large-text.html. **Currently protocol.html only; see open defect
