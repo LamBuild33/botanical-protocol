@@ -1,252 +1,327 @@
-# Research handoff — deep audit of items against the five targets
+# Research handoff — Botanical Protocol
 
-Written 2026-12-18. Read this first if you are picking up the research work.
+Rewritten 2026-12-20. **Read this first.** It supersedes the 2026-12-18 version,
+kept as `notes/research-handoff-2026-12-18.md` for the wormwood audit detail.
 
-The goal: go through each item and record, in depth, what was actually tested
-against parasites, bacteria, fungi, viruses and biofilms — animal and human
-studies separately, lab work marked as lab. Then come back to the user to
-settle which items stay on the page.
+## Where the work stands
 
-## Next step, as the user set it on 2026-12-18
+| Phase | State |
+|---|---|
+| 1. Per-target audit of all 23 page items | **complete** |
+| 2. Inverted search — start from each of the five targets, not each item | **complete** |
+| 3. Decisions, rankings, verification passes | **complete** |
+| 4. Page edits, now on a separate v2 page | **in progress** |
 
-Continue the per-target procedure below to get more depth on the items already
-on the page — what each was actually tested against for parasites, bacteria,
-fungi, viruses and biofilms. Work the suggested order, one item at a time, and
-report each item's findings before starting the next. The finalizing of which
-items stay on the repo page happens back in the original chat, not here, so do
-not add, remove or reorder items on the page during this research pass.
+`src/protocol.html` is **frozen** — the original, still 23 items. All page work
+happens in `src/protocol-v2.html`, forked from it byte-for-byte at commit
+`40491cd`. The user's words: *"separate like an updated version."*
+
+**The earlier instruction not to add, remove or reorder page items has been
+lifted.** It applied to the research pass only.
 
 ## Rules the user set (follow these)
 
 - Follow the existing protocol. Do not offer medical solutions.
-- A new product is **verified, then discussed for approval, then added**. Never
+- A new product is **verified, then discussed for approval, then added.** Never
   add first.
 - Research thoroughly. Animal studies count as meaningful evidence.
 - Show safety from human evidence where it exists.
 - Plain language, bite-sized, spell out any jargon.
-- One task at a time. Do not prepare several at once.
+- **One task at a time.** Do not prepare several at once. Report each item's
+  findings before starting the next.
 - Claude Code runs with opusplan. This chat interface runs as Sonnet 5.
 - Python modules go in a notebook cell that writes the file, never as a `.py`
   download.
+
+### The framing decision, which governs everything else
+
+The user chose **mechanism over efficacy**, and said: *"let's keep it honest
+that way."*
+
+- A **mechanism** claim is "this substance, at this amount, by this route, does
+  this to that organism." All four parts must be right.
+- An **efficacy** claim promises an outcome in a person. The page does not make
+  these.
+
+Practical consequence: an item can have real evidence and still not belong,
+because the route does not reach the gut. That is why mastic gum, propolis's
+dental work and cranberry's urinary work are described for what they are.
+
+### A standard the user set explicitly
+
+*"I never agreed to that rule about tiers beating a comparator because often it
+is against strong pharmaceuticals I'm just looking for positive and effective
+outcomes."*
+
+Rank on the **size and reliability of the positive result**, not on whether it
+beat a drug comparator. Applies to animal and human rankings alike.
 
 ## The procedure
 
 For one item at a time:
 
-1. Search each target separately: parasites, bacteria, fungi, viruses,
+1. **Search each target separately:** parasites, bacteria, fungi, viruses,
    biofilms. A combined query returns shallow results for all five.
-2. For every study found, record: the species tested (human, mouse, rat, goat,
-   pig, lab dish), whether it worked, the dose, and the route (swallowed,
-   injected, on the skin).
-3. Mark negative results too. A failed animal study counts.
-4. Check the plant species name matches. Related species do not transfer. For
-   example, evidence for *Artemisia annua* is not evidence for *A. absinthium*.
-5. An isolated compound is not the whole herb. Say so when that is the finding.
-6. Check safety separately, and prefer official limits (EMA, EFSA, FDA) over
-   review articles.
-7. Produce a list of studies, not a bare count.
+2. Record for every study: species tested (human, mouse, rat, goat, pig, lab
+   dish), whether it worked, the dose, and the route (swallowed, injected, on
+   the skin).
+3. **Mark negative results too.** A failed animal study counts.
+4. Check the plant species name matches. Related species do not transfer.
+5. **An isolated compound is not the whole herb.** Nor is an extract with a
+   fraction removed. Say so when that is the finding.
+6. Check safety separately; prefer official limits (EMA, EFSA, FDA, ANSES,
+   Health Canada, BfR, UK COT) over review articles.
+7. Produce a **list of studies, not a bare count.**
 
-**Time frame: all years, no cutoff.** These plants have few studies, so a
-cutoff drops useful ones, and older animal work still counts. Start with the
-last 5–10 years and follow their reference lists back.
+**Time frame: all years, no cutoff.**
 
-**PubMed note:** direct `eutils` API calls are blocked in the chat session
-(URL allowlist). So a real database count is not available there — use web
-search and say plainly that the result is a search-based list, not a count.
-Do not state a count as if it came from the database.
+**PubMed note:** `eutils` API calls are blocked in the chat session, and PubMed
+returns a reCAPTCHA to WebFetch. Do not try to work around it. Use web search,
+and say plainly that a result is a search-based list, not a database count.
 
-## Evidence tiers (the page's own wording)
+**Rule 1 is the one that gets skipped.** On 2026-12-20 mastic gum was "verified"
+against bacteria alone and reported as settled; the user caught it. Checking the
+other four reversed nothing about bacteria but surfaced a CYP3A4 drug-interaction
+finding that the bacteria search never would have. Do all five, separately, every
+time.
 
-| Chip | Means |
-|---|---|
-| `chip ok` → "Human" | A human study exists |
-| `chip near` → "Animal" | Animal study only |
-| `chip none` → "Lab" or "No human study" | Dish or test-tube only |
+## Verifying your own work — read this before writing any check script
 
-Current page totals: 59 Human, 67 Animal, 57 Lab.
+**Three false alarms were raised against this page on 2026-12-20 by checks that
+were themselves broken.** Each nearly caused a damaging edit to a correct page.
+The rules below are the cost of those mistakes.
 
-## Item audit status
+1. **A count is not an audit.** State what was matched and what was subtracted.
+2. **Validate the pattern against known-present cases before believing its
+   output.** One worked example is enough: turmeric's five sources in a single
+   anchor would have exposed two bad regexes instantly.
+3. **Establish that two things are supposed to be equal before comparing them.**
+   "Should these agree?" comes before "do these agree?" A mismatch between
+   components with different jobs is not a defect.
 
-23 items are on the draft. The page already carries evidence chips for each,
-from the earlier pass. The deep per-target audit described above has been done
-for wormwood only.
+**Corollary: when a check says a working page is broken, the check is the
+likelier suspect.**
 
-In the cup: turmeric, black pepper, cayenne, ginger, clove, Ceylon cinnamon,
-sage, thyme, fennel, sunflower lecithin, oil, black seed oil, olive leaf
-extract, peppermint oil, garlic.
-Right after the drink: berberine, oregano oil, propolis, papaya seeds,
-pomegranate peel.
-With lunch: S. boulardii, L. plantarum, pumpkin seeds.
+### The page's citation formats — the thing that caused two of the three
 
-Suggested order for the deep audit, weakest evidence first, since those are the
-items most likely to come off the page: fennel, sage, cayenne, black pepper,
-sunflower lecithin, Ceylon cinnamon, clove, peppermint oil, olive leaf extract,
-thyme, then the rest.
+Citations live in **four** places and look different in each. A pattern that
+handles only some of them will invent orphans.
 
-## Wormwood — audit complete, decision pending
-
-*Artemisia absinthium* (common wormwood). Not on the page and never was.
-Earlier session notes say it was skipped for safety; that reason is not
-recorded anywhere in the page source.
-
-| Target | Animal | Human | Tier |
-|---|---|---|---|
-| Parasites | 8, mixed | 0 | 2 at best |
-| Bacteria | 0 confirmed | 0 | 3 (lab only) |
-| Fungi | 0 confirmed | 0 | 3 (lab only) |
-| Viruses | 0 | 0 | 3 (lab only) |
-| Biofilms | 0 | 0 | none |
-
-Parasite studies found:
-
-- Mice, dwarf tapeworm: egg counts and worm burden down at 400 and 800 mg/kg.
-  Positive. https://pubmed.ncbi.nlm.nih.gov/28606189/
-- Mice, malaria (*P. berghei*): 200 mg/kg for 4 days cut parasites 94%. The
-  authors could not detect artemisinin in the plant.
-  https://pubmed.ncbi.nlm.nih.gov/20480374/
-- Mice, cutaneous leishmaniasis: essential oil in nanoparticles, injected into
-  the lesion, cut infection about 50%. Injected, not swallowed.
-  https://doi.org/10.3390/medicines4020038
-- Rats, Trichinella worm: methanol extract. Seen in a review only, not verified.
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC7570121/
-- Mice, Cryptosporidium: wormwood plus turmeric in nanoparticles, not wormwood
-  alone. https://journals.ekb.eg/article_373539_a86e7180231bacb9745e8c1bc5f368d8.pdf
-- Goats, gut worms: 600 mg/kg gave about 1.6% egg reduction at day 15, against
-  91% for albendazole. Negative.
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC12665296/
-- Lambs, Haemonchus: treated and untreated egg counts did not differ, although
-  it killed the eggs in the dish. Negative.
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC7070545
-- Pigs, gut parasites with garlic: authors say the minimum effective dose is
-  still to be established. Result not read.
-  https://hal.inrae.fr/hal-04566646/document
-
-Bacteria, fungi and viruses, lab only:
-
-- Bacteria: essential oil clear zones only 9–11 mm against *S. aureus*,
-  Listeria and *E. coli*; lowest effective concentrations 7.3 and 10.4 mg/mL,
-  which is high. https://agris.fao.org/search/en/records/65de16797c7033e84be9bd1d
-- Bacteria and fungi: herb ethanol extract stopped bacteria at 0.25–4 mg/mL and
-  Candida species at 0.5–1 mg/mL.
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC8324356
-- Fungi: isolated arborescin stopped *Candida glabrata* at 83 µg/mL. A single
-  compound, not the herb.
-  https://doaj.org/article/e1f3307cbf784b7e8f0c369705152940
-- Viruses: crude leaf extract, best activity against influenza A/Sydney/5/97 in
-  an enzyme-blocking test, not live virus in cells or animals.
-  https://revistaschilenas.uchile.cl/handle/2250/181923
-- One review mentions a significant antibacterial effect from topical
-  application in rats. Not verified, so not counted.
-  https://www.mdpi.com/2413-4155/7/4/186
-- Biofilm: nothing found for *A. absinthium*. Biofilm findings in the
-  literature are for other *Artemisia* species.
-
-Human trials exist but are not about germs: Crohn's disease, 40 patients,
-1.5 g/day of a herbal blend for 10 weeks. Shows people have taken it for weeks.
-Side-effect results not yet read. https://pubmed.ncbi.nlm.nih.gov/17240130/
-
-Safety:
-
-- EU limit for wormwood herb: 3 mg thujone per person per day.
-  https://www.ema.europa.eu/en/documents/scientific-guideline/public-statement-use-herbal-medicinal-products-containing-thujone-revision-1_en.pdf
-- Stricter per-weight figure in one review: 10 µg/kg body weight per day, with a
-  safety factor of 500. About 0.7 mg/day at 70 kg (that is our arithmetic, not
-  the source's). https://pmc.ncbi.nlm.nih.gov/articles/PMC1475830/table/T3
-- Thujone's main acute toxic sign is convulsions. Reviewers note human
-  dose-effect data is missing. https://pubmed.ncbi.nlm.nih.gov/23201408/
-- EU use: adults only, temporary appetite loss or mild stomach upset, see a
-  doctor past 2 weeks. https://www.ema.europa.eu/ro/medicines/herbal/absinthii-herba
-- Sage is already on the page and supplies thujone, so the two share one daily
-  thujone budget.
-
-**Recommendation given to the user:** a "researched, not added" card, not a
-protocol item. The user has not yet said yes or no. Do not add it either way
-without their word.
-
-### The user's own tincture
-
-They have a wormwood tincture, cane sugar alcohol 56–76%, 395 mg per 0.45 mL
-serving (assumed to be dried-herb equivalent — not yet confirmed).
-
-Estimated thujone per serving, from oil yield 0.35–1.3% of herb and thujone
-0–90% of the oil:
-
-| Thujone share of oil | Low yield (1.4 mg oil) | High yield (5.1 mg oil) |
+| Where | Markup | Note |
 |---|---|---|
-| 20% | 0.3 mg | 1.0 mg |
-| 50% | 0.7 mg | 2.6 mg |
-| 90% | 1.2 mg | 4.6 mg |
+| Research cards | `<a class="src" …>Source 140</a>` | single number |
+| Output panels | `<a class="src" …>Source 1, 2, 14, 15, 31</a>` | **one anchor, singular "Source", a list** |
+| Limits table | `<span class="cite">8, 28</span>` | **bare numbers, no word at all** |
+| Prose notes | `<span class="cite">Sources 19, 20, 151</span>` | word present |
+| Calculator script | `src: "98, 100, 105, 106"` | feeds the output panels |
 
-Typical case lands at 0.3–2.6 mg per serving, so one serving can use most of
-the weight-based limit and a few servings can pass the EU cap. No dose was
-given, and none should be without a lab test of the product. Sources:
-https://www.fao.org/4/x5043E/x5043E0j.htm and
-https://www.sigmaaldrich.com/AT/en/tech-docs/paper/248280 and
-https://ojs.openagrar.de/index.php/JKA/article/view/11046/10062
+A correct citation scan takes every number from all of these.
+
+### Which component cites what, and why they differ
+
+**These are different components and they cite different sources on purpose.**
+
+- `limitsTable()` → the "Your daily amounts" table
+- the `case` blocks' `src:` fields → the per-item output panels, `#out-<id>`
+
+Black seed oil is the clearest example. The limits row says *"about 5 mL; the
+amount used in an 8-week trial"* and cites **8, 28** — the human trial the amount
+comes from. The output panel says *"No regulator has set a human limit"* with a
+rat platelet note, and cites **8** — the rat study. **Each cites what it says.
+Forcing them to match would be an error.**
+
+### Regression baseline — reproduce these before trusting any new check
+
+Verified at commit `cf92631`:
+
+| Check | `protocol.html` | `protocol-v2.html` |
+|---|---|---|
+| Sources listed | 224 | 236 |
+| Distinct sources cited | **224** | **236** |
+| Orphans | **none** | **none** |
+| Cited beyond the list | **none** | **none** |
+| Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
+| Pre-rendered panels vs `case` blocks | **22/22 identical** | **22/22 identical** |
+
+A check that contradicts any of these is wrong until proven otherwise.
+
+### Checks to run after every page edit
+
+- HTML well-formedness: unclosed none, issues 0.
+- Script delimiter balance. v2 currently: 200/200 braces, 420/420 parens,
+  20/20 brackets, backticks even.
+- Citation integrity, per the formats above.
+- Chip counts before and after.
+- `git diff --stat <base> HEAD -- src/protocol.html index.html large-text.html scripts/`
+  must be **empty** — v2 work must not touch the frozen page.
+- `git ls-remote origin main` must still be `9cb31197a837`.
+- **Write nothing partial.** Assert every anchor is unique *before* writing, and
+  compute trailing whitespace from the file rather than hardcoding it. Two
+  failures were caught this way and wrote nothing.
+
+## v2 — what changed from the original
+
+| Change | Commit |
+|---|---|
+| Forked from `protocol.html` | `40491cd` |
+| **Cayenne removed** → "researched, removed" card, Sources 10, 11, 22, 24, 30 | `1741500` |
+| ***L. plantarum* removed** → "researched, removed" card, Sources 122, 124, 127 | `5002f0a` |
+| **Cranberry returned** at two 240 mL servings daily | `2e2f2a4` |
+| **Mastic gum** → "researched, not added" card, Sources 225–236 | `d4f690b` |
+
+Item count 23 → 22. The 22 ids, for grep: turmeric, pepper, ginger, clove,
+cinnamon, sage, thyme, fennel, lecithin, coconut, blackseed, olive, peppermint,
+garlic, berberine, oregano, propolis, papaya, pomegranate, sboulardii, pumpkin,
+cranberry.
+
+Chips: ok 64, near 71, none 60.
+
+**Removing an item means editing five zones:** static HTML, `<!--pre:limits-->`,
+`<!--pre:list-->`, `<!--pre:serving-->`, and the calculator `<script>`. The
+pre-rendered blocks must match what the script regenerates.
+
+The renderer's `WHEN` map already contained `afternoon` and `bed` slots, left
+over from when cranberry and charcoal were in the protocol, so returning
+cranberry needed no new slot logic.
+
+## Two open defects found 2026-12-20, not yet fixed
+
+**1. `<summary>Sources (218)</summary>` is stale in both files.**
+`protocol.html` lists 224; v2 lists 236. Both say 218. The old handoff required
+keeping this in step and it was missed across sources 219–224 and 225–236. This
+is user-visible. One-line fix in each file, awaiting the user's go-ahead.
+
+**2. v2 has no build path.** `scripts/build.sh`, `build_pages.py` and
+`prerender.js` all reference `src/protocol.html` only. So v2's `<!--pre:…-->`
+blocks were hand-edited rather than machine-generated, and v2 does not appear in
+`index.html` or `large-text.html`. The hand edits are currently consistent — see
+the baseline above — but publishing v2 needs either a build parameter or a second
+build path. **Decide this before any merge.**
+
+## Pending decisions and tasks
+
+- **Regroup the v2 research section by evidence**, with an intro line explaining
+  the groups. **The group labels are the user's call.** Proposed plain
+  descriptions: *Human evidence in the gut* / *Animal evidence only* / *Evidence
+  by another route* / *There for absorption, not germs* / *Human evidence, but
+  not against germs* / *Lab evidence only*.
+- ***L. reuteri*** — verify, then write a "researched, not added" card stating it
+  was set aside because five other items already aim at *H. pylori*. The user:
+  *"LGG but we can keep reuteri as a note."*
+- **Turmeric weight-based dosing** — does it keep it, or inherit something
+  simpler? This is the dose where the lead-contamination question bites.
+- **Berberine bioavailability caution line** — injected animal work versus
+  under-1% oral bioavailability. No card to attach it to yet.
+- **Ingredient photo alt text** — rewrite when the photo is replaced. It is the
+  only place a removed item can linger without showing in a source or chip count.
+  Cayenne is still in the current photo; the user knows and accepts this.
+- **Wormwood note card — yes or no?** Audit complete in the 2026-12-18 handoff.
+  Still unanswered.
+- Did *"without thyme"* mean without **sage**? Thyme carries no thujone; sage
+  does.
+- The user's body weight, to fix the weight-based thujone cap exactly.
+- Store availability unverified: peppermint oil, olive leaf extract, fennel,
+  Ceylon cinnamon.
+- Berberine product mismatch left as is, by the user's choice.
+
+## Open research ends
+
+Source 111 (Kara 2023) primary unread; lactoferrin; the unverified 56%
+broccoli-sprout figure; the other two Ranasinghe RCTs; Okeniyi 2007;
+*P. longum* 1979; nutmeg myristicin; lemongrass; tannins and iron; peppermint rat
+lesions at 10–100 mg/kg/day; whether FDA's ground-cinnamon lead alert bears on
+Ceylon cinnamon; chromium, the other half of lead chromate; and the ginger lead —
+the only extract effective against both *Cryptosporidium* and *Giardia* in vivo.
+
+## Findings worth not rediscovering
+
+- **Garlic** has the strongest animal gut result on the page (complete *Giardia*
+  elimination in gerbils) and the clearest human non-transfer: allicin is
+  undetectable in human blood, urine and stool, and alliinase dies below pH 3.5.
+- **Route pattern across all five targets:** parasites → topical or injected;
+  bacteria → adjunct only; fungi → mouth or skin; viruses → respiratory;
+  biofilms → dental plaque. **Every human biofilm result on this page is dental.**
+- **Olive oil** served as the negative control in Manohar 2001, the page's own
+  oregano study. Verdict: do not add.
+- The page mentions lead, heavy metals, contamination and adulteration **zero
+  times** outside the turmeric note added in `f8a7dab`. A page-wide gap.
+- **Garlic's 40% → 43%** is 12/30 versus 13/30 — one person in thirty. Not a
+  failure; not yet confirmed either.
 
 ## Decisions already locked
 
-Removed from the protocol, kept as note cards, restorable from
-`notes/parked/`: colloidal silver, activated charcoal, cranberry juice.
+Removed from the protocol, kept as note cards, restorable from `notes/parked/`:
+colloidal silver, activated charcoal. **Cranberry has been returned to v2.**
 
-Declined, no note added: bentonite clay, NAC, a caraway note, swapping in
-ajwain.
+Declined, no note added: bentonite clay, NAC, a caraway note, swapping in ajwain.
+Verified and declined: olive oil, mastic gum (now a card), LGG.
 
 Daily structure stays as it is. No 2-weeks-on, 2-weeks-off cycling.
 
-Note cards already on the page: ajwain, eucalyptus oil, onion and coconut,
-colloidal silver, activated charcoal, cranberry juice.
+Note cards on v2: ajwain, eucalyptus oil, onion and coconut, colloidal silver,
+activated charcoal, cayenne, *L. plantarum*, mastic gum.
 
 ## Repo mechanics
 
-- All edits go on branch `new-additions`, pushed. Base commit on main is
-  9cb3119. Branch HEAD before this handoff was 1e44079.
-- `main` is untouched. The live GitHub Pages site still shows the old version.
-  Do not merge or publish without the user's explicit approval.
-- After a merge, the two Claude artifacts need republishing: tabs
-  FxoxDM2hi34RgQvnJuQZwf and large text W2EPUe9pQ1b8DfUCyWCyLS.
-- Build with `bash scripts/build.sh`. It runs prerender.js (Playwright bakes JS
-  output into `<!--pre:...-->` markers), then build_pages.py, then wraps the
-  result into index.html and large-text.html.
-- Every string in the JS appears twice in the source: once in the JS and once
-  in the baked output. Always rebuild after an edit.
-- The Sources `<ol>` is numbered by position. Append new sources at the end and
-  keep `<summary>Sources (N)` in step. Currently 218.
+- All edits on branch `new-additions`, pushed. Base commit on main: `9cb3119`.
+  Branch point for this work: `e00d304`. HEAD at this rewrite: `cf92631`.
+- **`main` is untouched at `9cb31197a837` and must stay that way.** The live
+  GitHub Pages site still shows the old version. Do not merge or publish without
+  the user's explicit approval.
+- After a merge, two Claude artifacts need republishing: tabs
+  `FxoxDM2hi34RgQvnJuQZwf`, large text `W2EPUe9pQ1b8DfUCyWCyLS`.
+- Build with `bash scripts/build.sh` — prerender.js (Playwright bakes JS output
+  into the `<!--pre:…-->` markers), then build_pages.py, then wraps into
+  index.html and large-text.html. **Currently protocol.html only; see open defect
+  2.**
+- Every string in the JS appears twice: once in the JS, once in the baked output.
+- The Sources `<ol>` is **numbered by position**, so deleting an entry renumbers
+  every later citation — including 59 source numbers inside the calculator
+  JavaScript. **Append new sources at the end; never delete one.** This is why
+  removed items become cards rather than deletions.
 - Parked items keep their original source numbers.
 - Restore a parked item with
   `git apply -R --3way notes/parked/<item>-removal.patch`, then rebuild. The
-  cranberry patch applies cleanly; silver and charcoal leave conflicts to fix
-  by hand, as `notes/parked/README.md` explains.
+  cranberry patch applies cleanly; silver and charcoal leave conflicts to fix by
+  hand, per `notes/parked/README.md`.
+
+### Reading the file
+
+- The page uses **curly apostrophes** and `<i>` tags around species names inside
+  findings. A flattened terminal read strips them, which has caused four
+  transcription mismatches. Read the raw bytes before matching.
+- **Three `<ol>` elements exist.** The sources list is the one with the most
+  `<li>`, not the first — a naive regex matches a 6-item steplist.
+- A base64 JPEG sits on one line. Filter with `awk 'length($0) < 3000'`.
+- `</li>\n    </ol>` is **not** unique. Anchor on the last entry's text.
 
 ### Research card format
 
 ```html
-<li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Plain-language finding. <a class="src" href="URL" target="_blank" rel="noopener">Source N</a></span></li>
+<li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Plain-language finding. <a class="src" href="URL" target="_blank" rel="noopener">Source N</a></span></li>
 ```
 
-Germ topics, with how many cards use each now: Parasites 55, Bacteria 21,
-Viruses 16, Biofilm 13, Fungi 9. Other topics also in use, so do not assume the
-list is only these five: Blood sugar, Safety, Inflammation, Liver, Joint pain,
-Cholesterol, Blood pressure, Menopause, Endotoxin, Period pain, Nausea, Memory,
-Hormones, Cough, Colds, Benefit.
+Chip tiers: `chip ok` → Human, `chip near` → Animal, `chip none` → Lab or "No
+human study". Other labels in use: "Case reports", "No human study".
 
-Verified against `src/protocol.html` on 2026-12-18: 23 items in the ITEMS array
-(line 1354), chips 59 `ok` / 67 `near` / 57 `none`, Sources (218).
+Germ topics: Parasites, Bacteria, Viruses, Biofilm, Fungi. Non-germ topics also
+in use, so do not assume the list is only those five: Blood sugar, Safety,
+Inflammation, Liver, Joint pain, Cholesterol, Blood pressure, Menopause,
+Endotoxin, Period pain, Nausea, Memory, Hormones, Cough, Colds, Benefit,
+Die-off, Approved use.
 
-All 23 item ids as the ITEMS array spells them, for grep: turmeric, pepper,
-cayenne, ginger, clove, cinnamon, sage, thyme, fennel, lecithin, coconut,
-blackseed, olive, peppermint, garlic, berberine, oregano, propolis, papaya,
-pomegranate, sboulardii, plantarum, pumpkin.
+### The "researched, removed" / "researched, not added" card pattern
 
-## Open questions for the user
+House style for anything taken out or considered and declined. Keeps the sources
+cited, avoids renumbering, and allows recovery in one edit.
 
-- Add the wormwood note card, yes or no?
-- Did "without thyme" mean without **sage**? Thyme carries no thujone; sage
-  does. If sage comes off, wormwood would have the thujone budget to itself.
-- Their body weight, to fix the weight-based thujone cap exactly.
-- Build the core and optional lists from the evidence tiers?
-- Store availability is still unverified for peppermint oil, olive leaf
-  extract, fennel and Ceylon cinnamon.
-- Fixes noted in the Claude Docs verification report are not done:
-  https://claude.ai/artifact/XCwMvao83m9v5UbLC8Adu7
-- The berberine product mismatch was left as is, by the user's choice.
+```html
+<div class="rcard">
+  <h3>NAME (researched, not added)</h3>
+  <p class="note">Not in the protocol. REASON. <span class="cite">Sources A, B</span></p>
+  <ul class="rlist"> … findings … </ul>
+</div>
+```
+
+The user on why these stay: *"I like that we keep it researched just in case we
+bring it back."*
