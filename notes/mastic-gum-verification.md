@@ -74,6 +74,80 @@ vitro.
 **That is an animal-and-lab story, which is exactly what this page already has
 nine items' worth of.** It adds no new kind of evidence.
 
+## The other four targets — checked separately, 2026-12-20
+
+**The first version of this file checked bacteria only. The user caught it.** The
+standing rule is to search all five separately, and skipping four of them is
+exactly the shortcut the rule exists to prevent. Done properly, the picture is
+worse, not better.
+
+| Target | Human | Animal | Lab | Where |
+|---|---|---|---|---|
+| **Bacteria** | contested (above) | mice, ~30-fold | yes | **gut** |
+| **Parasites** | **0** | **0** | 1 | **urogenital, not gut** |
+| **Fungi** | **0** | **0** | several | dish only |
+| **Viruses** | **0** | unverified | yes | **respiratory and skin, not gut** |
+| **Biofilms** | yes | **0** | yes | **mouth, not gut** |
+
+**Parasites — nothing for the gut.** The only study found is in a dish, against
+***Trichomonas vaginalis***: mastic at 5 mg/mL killed 44% of trophozoites at 24 h
+rising to 100% by 96 h, with 15 mg/mL reaching 100% at 24 h. ***T. vaginalis* is a
+urogenital parasite.** **No study at any level against a gut parasite.**
+
+**Fungi — dish only, and far weaker than the drugs.** Mastic inhibits *Candida
+albicans*, *C. parapsilosis*, *Torulopsis glabrata* and *Trichophyton* spp. in
+culture. But the MICs put it in perspective: **total mastic gum 0.73 mg/mL against
+*C. albicans*, 0.56 against *C. tropicalis*, 0.32 against *C. glabrata* — against
+5-flucytosine and amphotericin B at 0.001 and 0.0005 mg/mL.** **Roughly 300 to 700
+times weaker than the antifungal drugs, in a dish.** No human or animal study.
+
+**Viruses — real activity, wrong viruses, and one result masked by toxicity.**
+Screened against HSV-2, coxsackievirus B3 and adenovirus 5, **only a methanol stem
+extract was active**, against HSV-2 (selectivity index 51), with the activity
+traced to two isolated compounds, dammaradienone and dammaradienol — **not the
+resin itself.** A separate evaluation found **no anti-HIV activity and some
+anti-HSV activity "which was masked by potent cytotoxicity."** The strongest result
+is *Chios mastic gum inhibits influenza A virus replication and viral
+pathogenicity* (*J Gen Virol* 2021), which blocks early-stage replication in cell
+culture. **Influenza is respiratory and HSV is skin and mucosa. Nothing for a gut
+virus.** *(A commercial seller's page claims mouse survival data for the influenza
+work; not verified and not used.)*
+
+**Biofilms — human evidence, but it is dental plaque from chewing gum.** A
+state-of-the-art review screened 246 papers, included 14, and found mastic gum
+**"inhibited plaque accumulation, constituting a beneficial adjuvant in caries
+prevention,"** with no notable toxic or side effects reported. The underlying
+trial is a **2003 pilot in 20 dental students**, two double-blind randomised arms,
+measuring salivary bacteria against placebo gum and de novo plaque over 7 days.
+**Nothing on gut biofilms.** *This is the same route pattern the audit found for
+propolis and cranberry: the human biofilm evidence on this page is always dental.*
+
+## A safety finding that changes the picture independently
+
+**Mastic extracts "showed strong inhibitory activity against CYP3A4."**
+
+CYP3A4 is the liver enzyme that metabolises a large share of prescription
+medicines. **This is a drug-interaction mechanism, not a side effect** — and the
+page already carries exactly this kind of warning for berberine ("berberine can
+change how your body handles many medicines, so ask a pharmacist first").
+
+**Had mastic gum been added on the strength of the 92.2% figure, it would have
+gone in without this caution.** That is the clearest argument in this file for why
+the five-target rule exists: **the interaction turned up in the antiviral
+literature, which the bacteria-only check never touched.**
+
+## What mastic gum does have, in people
+
+**Real human evidence, for endpoints that are not germs.** A randomised trial in
+**133 subjects over 50**, given **5 g of mastic powder daily**, found decreases in
+**total cholesterol, LDL, the total-cholesterol-to-HDL ratio, lipoprotein(a),
+apolipoprotein A-1, apolipoprotein B, SGOT, SGPT and gamma-GT**, with glucose
+falling in males on the lower dose. **The EMA has approved mastic for mild
+dyspeptic disorders and for inflammations of the skin.**
+
+**So it belongs in the same category as turmeric and black seed on this page:
+genuine human evidence, pointing somewhere other than where the page points.**
+
 ## Verdict — do not add
 
 **Against the standard the user set — a positive, effective result on its own
