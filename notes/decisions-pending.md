@@ -411,19 +411,31 @@ the *Giardia* mouse data is genuine and someone will ask.
 
 ---
 
+> **Standard applied, recorded 2026-12-20.** Verdicts here are decided on
+> **whether a candidate produced a positive, effective result on its own terms** —
+> against an untreated or placebo control — **not on whether it matched a
+> pharmaceutical.** A plant measured against a purified, dose-optimised drug is a
+> stacked comparison. Drug figures are still recorded, as rule 3 requires. **Two
+> rows below were re-stated on this basis (mastic gum, myrrh); both verdicts
+> stand, and myrrh's is stronger stated correctly.** The remaining rejections
+> already rested on absolute grounds — wormwood on **1.6% egg reduction in goats
+> and no difference between treated and untreated lambs**, echinacea on
+> **Cochrane's finding that only two of six treatment trials were significant**,
+> elderberry and *Pelargonium* on **target mismatch (respiratory, not gut)**.
+
 ## Revised candidate ranking after this pass
 
 | Candidate | Verdict | Reason |
 |---|---|---|
 | **Cranberry** | **Put back** (user's decision) | Largest human evidence base; fix the twice-daily dose and PAC problem |
 | ***L. reuteri*** | **Swap in for *L. plantarum*** | Largest single-strain RCT base; displaces an item whose own strain failed its trial |
-| **Mastic gum** | **Add, with caveats printed** | Two RCTs, but one non-significant and both adjunct-only |
+| **Mastic gum** | **Add, with caveats printed** | **92.2% vs 63.3% eradication in 360 patients** — a large positive. Caveats: a second, non-significant pilot, and **both trials added it to antibiotics**, so nothing shows it works alone |
 | **Broccoli sprouts** | **Consider** | Real human trial; suppression only, reverts in two months |
 | **Purslane** | **Watch** | Best new parasite candidate, but animal-only and an extract |
 | **Asafoetida** | **Note, not add** | Good animal data; **the buyable product is 5–35% resin** |
 | **Long pepper** | **Note, not add** | **Duplicates the piperine problem; adds no new mechanism** |
 | **Wormwood** | **Note, not add** | Zero human studies; failed in goats and lambs |
-| **Myrrh** | **Reject** | 9–15.6% against praziquantel's 73.7–76.3% |
+| **Myrrh** | **Reject** | **Near-zero cure on its own terms:** 15.6% then **8.9%** on re-treatment, **9%** in children, and **0% against a 0% control** at moderate infection — in one arm **untreated controls did better (33% vs 12%)**. The >90% claims came from an uncontrolled trial by the originators |
 | **More probiotic strains** | **No** | Mixtures are not generally better than single strains |
 
 **Still unsearched from the target end: fungi, viruses, biofilms.**
