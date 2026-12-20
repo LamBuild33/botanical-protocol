@@ -293,10 +293,41 @@ them; edit `protocol-v2.html` and run `scripts-v2/build.sh`.**
     quaternaries; D/E agar likewise). **Those compounds are not in this protocol**,
     so including it would imply a risk that is not present. Recorded here instead.
 
-- **NEXT: the oil card** (olive or coconut, the slurry carrier) - last group 5 item.
-  **Expect little or nothing citable; if so, say that plainly on the card rather
-  than reaching for a weak source.** Note Source 39 (Force 2000, emulsified oregano
-  oil in vivo) involves an oil carrier and may be the nearest on-point material.
+- **Oil card added and lecithin card updated (2026-12-20). Group 5 is now complete.**
+  New sources **244-247**; label 243 -> 247.
+
+  **The find of the day: Source 244 tests this page's own trio.** Wagner et al.
+  (2024), J Med Food - randomized controlled cross-over, **12 healthy adults**,
+  200 mg curcuminoids as a **curcuminoid / soy lecithin / olive oil 1:1:8** soft
+  capsule against the plain extract. **Total curcuminoid AUC 1.8-fold (205.60 vs
+  112.50 ng/mL*h, P = .0001); Cmax 47.54 vs 21.16; median Tmax 1.0 vs 6.0 h.**
+  **This is better human evidence for the carrier role than black pepper has.**
+  Caveats stated on both cards: **manufactured capsule at a fixed ratio, and the
+  drink is nowhere near 1:1:8**; lecithin was one of three parts, so it does not
+  isolate lecithin.
+  **Added to the lecithin card too** - it is the stronger case for why lecithin is
+  in the drink, better than the dish-only synergy work.
+
+  **Olive vs coconut: the lab evidence conflicts, and the card says so.**
+  - **Source 245** (Caco-2 excipient emulsions): corn / olive / MCT - **olive most
+    effective**, best protection from metabolism in the cells.
+  - **Source 246** (Pickering emulsions, in vitro digestion): **near-opposite
+    order** - sunflower 78.01%, **coconut 64.56%**, corn 54.58%, **olive 52.51%**.
+  - **Verdict on the card: no firm reason to prefer either.** Do not let one of
+    these be cited alone.
+
+  **>>> NOTE ERROR FOUND AND CORRECTED <<<** `olive-oil-audit.md` calls Manohar 2001
+  **"a study the page already cites"** and **"the page's own oregano study."**
+  **It is not cited on the page.** The oregano card's Fungi finding cites **Source
+  42** (carvacrol in rats). Manohar appeared **only in notes files**. The claim was
+  about to go on the card verbatim and would have been false.
+  **The underlying fact is true and now verified at source** (PMID 11855736,
+  Mol Cell Biochem 2001;228:111-17, added as **Source 247**): n=6 per group, mice
+  infected at 5x LD50, origanum oil 8.6 mg/kg in 0.1 ml olive oil (vehicle) for 30
+  days gave 80% survivability; **mice fed olive oil alone died within 10 days.**
+  **Framed on the card as the carrier doing nothing on its own, which is what a
+  carrier should do** - not as "olive oil failed", which would misread a placebo arm.
+  **Correct the claim in `olive-oil-audit.md` on the next pass.**
 
 - **THEN: re-evaluate sage** — it has animal gut-worm evidence (80% adult worms) but
   **no card in the research section**; only a Menopause card under benefits.
