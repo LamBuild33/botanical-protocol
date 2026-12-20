@@ -109,3 +109,14 @@ the Source 21 orphan, and consistent italics across the research findings.
   inherited: it is the dose where the lead question bites.
 - **Group labels are the user's call.** Proposed above are plain descriptions
   rather than verdicts.
+- **The ingredient photo will be replaced, and cayenne will not be in the new
+  one.** *(User, 2026-12-20.)* Until then its **alt text correctly still names
+  cayenne**, because alt text describes the image rather than the protocol. **When
+  the photo is swapped, the alt text must be rewritten to match it** — and checked
+  against the lineup at that time, since *L. plantarum* and anything else removed
+  will also need to come out of it. **Easy to miss: the alt text is the only place
+  a removed item can linger without showing up in a source or chip count.**
+- **Removals keep their cards.** *(User confirmed 2026-12-20.)* The
+  "researched, removed" pattern is the house style for anything taken out, so it
+  can be put back. It also happens to be what protects the positional source
+  numbering, so the two reasons agree.
