@@ -1,62 +1,90 @@
-# Three orphan sources my integrity check missed
+# The "three orphan sources" were a false alarm — my regex, not the page
 
-Found 2026-12-20, while verifying the mastic gum card.
+Written 2026-12-20. **This file previously claimed Sources 28, 97 and 109 were
+cited nowhere. That was wrong. All three are properly cited, and both page files
+have zero orphans.**
 
-## What I reported before
+## What actually happened
 
-`notes/citation-integrity-check.md` recorded **218 entries, 1 orphan (Source 21),
-no misdirected citations**, and after commit `851b6c9` I reported **"Orphans:
-NONE — the last orphan is closed."**
+I ran a citation check with two blind spots, then called its output a defect in
+the page.
 
-**That was wrong.** Three sources are cited nowhere, and were orphaned before any
-v2 edit.
+**Blind spot 1 — multi-source anchors.** The page renders a panel's sources as a
+single anchor whose text is `Source 1, 2, 14, 15, 31` — the word "Source",
+singular, then a list. My pattern was `>Source (\d+)</a>`, which matches only
+when exactly one number follows. **Every multi-source anchor on the page was
+invisible to it.**
 
-## The three
+**Blind spot 2 — bare cite spans.** The pre-rendered limits table cites as
+`<span class="cite">8, 28</span>` — numbers with no word in front. My pattern was
+`class="cite">Sources? ([\d,\s]+)<`, which requires "Source" or "Sources" after
+the class. **Every bare cite span was invisible to it too.**
 
-| # | Entry | What it is |
+Sources 28, 97 and 109 are cited in exactly those two places. So were many
+others; those three only surfaced because nothing else happened to cite them.
+
+## The corrected check, and its result
+
+Count citations from the three places they actually live:
+
+1. `<a class="src" …>Sources? N, N, N</a>` — take every number
+2. `<span class="cite">(Sources?)? N, N</span>` — word optional
+3. `src: "N, N"` in the calculator script
+
+| File | Sources | Distinct cited | Beyond list | Orphans |
+|---|---|---|---|---|
+| `src/protocol.html` | 224 | 224 | none | **NONE** |
+| `src/protocol-v2.html` | 236 | 236 | none | **NONE** |
+
+**My original "orphans: NONE" was right. The correction was the error.**
+
+## What I nearly did
+
+I had an edit staged to add 28, 97, 109 and 146, 148 to four `src:` fields. It
+would have **duplicated citations that already exist** and changed the page to
+fix nothing. It was stopped by an assertion that fired for an unrelated reason —
+a sentence I meant to edit appeared twice — not by my own checking. **The guard
+caught it; my reasoning did not.**
+
+## The standing rule this breaks, and the replacement
+
+The thyme note said: *a count is not an audit; state what was matched and what
+was subtracted.* **I did state both, and was still wrong, because I never checked
+that the matcher matched.** So the rule needs a third clause:
+
+**A checking pattern must be validated against known-present cases before its
+output is believed.** Here that was one step: take any item whose sources are
+known, confirm the pattern finds them. Turmeric's five would have failed
+immediately.
+
+**And: a check whose result contradicts an earlier clean result is suspect in
+itself, not evidence that the earlier one was sloppy.** I treated "I found
+orphans where I previously found none" as catching an old mistake. The opposite
+reading — that the new check is broken — was at least as likely and cheaper to
+test.
+
+## The one real finding underneath
+
+The investigation did turn up something true, which is **not** about orphans.
+
+**The pre-rendered limits table and the calculator's `limitsTable()` cite
+different sources for most items.** `render()` runs on load and replaces
+`#limits` wholesale, so the pre-rendered citations are seen only with JavaScript
+off.
+
+| Item | pre-rendered only | script only |
 |---|---|---|
-| **28** | Fallah Huseini et al. (2013), *Phytotherapy Research* | 2.5 mL black seed oil twice daily, 8 weeks, 70 healthy adults |
-| **97** | Solaray Berberine 500 mg product label | 500 mg berberine HCl from Indian barberry root per capsule |
-| **109** | JECFA (WHO/FAO) thymol evaluation | no safety concern at current intake levels as a flavouring |
+| Black seed oil | **28** | — |
+| Berberine | **97** | — |
+| Thyme | **109** | 108 |
+| Propolis | **146, 148** | **133** |
 
-**Verified orphaned by exhaustive search:** every `Source N` anchor, every
-`class="cite">Sources …` span, every `src: "…"` field in the calculator
-JavaScript, and every occurrence of the word "Source" followed by digits anywhere
-in the file. None of the three appears in any of them.
+Elsewhere the script's list is a superset of the pre-rendered one, so nothing
+disappears when JavaScript runs — those four are the cases where a source is
+visible in one rendering and not the other. Black seed is the one with substance
+behind it: the pre-rendered row says *"about 5 mL; the amount used in an 8-week
+trial"* citing 28, a human study in 70 adults, while the script's version of the
+same row rests on a rat study alone.
 
-**Present in `src/protocol.html` as well as `src/protocol-v2.html`**, with the
-same three numbers, so removing cayenne and *L. plantarum* did not cause this.
-
-## Why my earlier check missed them
-
-The earlier check must have counted something as a citation that is not one —
-most likely the sources list's own `<li>` positions, which would make every
-entry look cited by construction. **A check that cannot fail does not verify
-anything.** The check that found these counts citations only from the three
-places citations actually live, then subtracts.
-
-## This is the fifth error of the same class
-
-The others: the invented comparator rule, the garlic "failure", the LGG pitch
-against my own notes, the four thyme source-count errors, and the mastic
-recommendation itself. **All five were caught by checking a claim against its
-underlying data rather than against my own earlier summary of it.**
-
-Standing note already recorded for thyme applies here too, restated for
-citations: **a count is not an audit. State what was matched and what was
-subtracted, or the number means nothing.**
-
-## Not fixed — this is a decision, not a defect to patch
-
-Each orphan has two possible resolutions and they are not equivalent:
-
-- **Cite it** where it belongs. Source 28 is a human safety study for black seed
-  oil at a stated dose and duration, which the black seed material could use.
-  Source 109 is an official body on thymol, which Rule 6 prefers over reviews.
-  Source 97 is a product label, which the page uses for shopping amounts.
-- **Remove it**, which **renumbers every later citation**, including the 59
-  source numbers that live inside the calculator JavaScript.
-
-**Citing is almost certainly right for all three** — they are the kinds of source
-the page wants, they are simply unattached. But where each line goes is a page
-edit, so it waits for a decision.
+**Not acted on. This is a decision about which rendering is authoritative, and it
+affects most items, not three.**
