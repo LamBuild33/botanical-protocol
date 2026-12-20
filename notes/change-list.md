@@ -127,9 +127,13 @@ page has no line for it.**
 
 ## 1.10 Structural checks
 
-- **Two separate "Thyme" headers** exist in the source — "Thyme" and "Thyme
-  (thymol)". **Unconfirmed whether that is a duplicate.** Check before anything
-  else is edited.
+- ~~**Two separate "Thyme" headers** — unconfirmed whether that is a
+  duplicate.~~ **Checked 2026-12-20. Not a duplicate; no change needed.**
+  **"Thyme (thymol)"** carries the five-target germ cards; **"Thyme"** carries the
+  **Cough / Human** card (Source 108, thyme syrup vs bromhexine). **The page
+  deliberately separates thyme's germ evidence from its non-germ human
+  evidence** — the same treatment it gives turmeric and ginger, whose good human
+  evidence is inflammation and nausea. **Correct as built.**
 - **The oil item has no research cards at all.** Correct, if it is a carrier — but
   then the page should say that is what it is.
 - **Source 159** (garlic outperforming pomegranate) is carried honestly and
@@ -257,7 +261,14 @@ in the cup and the gut** — which happens to be where this protocol wants it.
 ## 3.2 Thyme versus oregano — the side-by-side
 
 **They are two routes to the same pair of molecules: thymol and carvacrol.** That
-is the whole question. The useful finding is that **their evidence is a mirror
+is the whole question.
+
+> **Corrected 2026-12-20.** Earlier notes said the page *"presents them as separate
+> items without noting the overlap."* **Not quite: the page does acknowledge it** —
+> the **Ajwain (researched, not added)** card says *"Its main compound, thymol,
+> already comes from the thyme and oregano oil."* **So the overlap is stated on the
+> page, as a reason to exclude a third thymol item.** What is true is narrower:
+> **it is not noted on the thyme or oregano cards themselves.** The useful finding is that **their evidence is a mirror
 image of each other.**
 
 | | Thyme | Oregano oil |
@@ -265,7 +276,7 @@ image of each other.**
 | **Form on the page** | **Ground leaf, ¾ tsp** | **Oil** |
 | **Consistency of material** | **Poor.** *T. vulgaris* chemotypes run from **75.46% thymol** to one dentistry sample at **carvone 61% with barely any thymol** | Better — oil, more consistent carvacrol |
 | **Human evidence** | **None alone.** Two trials, both **combinations** (with ivy and marshmallow) | **The page's only Human parasite chip** — but **open-label, uncontrolled, 13 completers, and it cleared largely non-pathogenic commensals** |
-| **Animal, oral, gut** | **Two studies. Tier A.** Attia 2015: **79.4% fewer adult worms in the intestine** at 500 mg/kg oral; plus **thymol by mouth against lethal *Salmonella*** | **Tier C.** Antibacterial animal work **injected, alongside an antibiotic**; three fungal studies, one swallowed and systemic |
+| **Animal, oral, gut** | **Three studies. Tier A.** *Trichinella* **79.4% adult worms** (S110); ***Cryptosporidium* in rats, before or after infection** (S111, Kara 2023); ***Salmonella*, **70% alive at day 9 against none untreated** (S112) | **Tier C.** Antibacterial animal work **injected, alongside an antibiotic**; three fungal studies, one swallowed and systemic |
 | **Synergy role** | **The protocol's other potentiator** — 32-fold MIC reduction with fluconazole and amphotericin B; synergy with imipenem, vancomycin, and with **piperine** (black pepper, also on the page) | Carvacrol synergised with eugenol on pre-established biofilms |
 | **Best honest framing** | Mechanism and potentiation | Its **norovirus card**, whose authors proposed carvacrol as a **food and surface sanitiser** — the most honest item on the page's virus row |
 

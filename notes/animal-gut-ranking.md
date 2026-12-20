@@ -110,13 +110,25 @@ omits: the series is **not ordered by dose** — 250 mg/kg beat the 500 mg/kg ar
 63.18% — and **21 of about 91 mice, roughly 23%, died during oral
 administration**. See `verification-peppermint-oliveleaf.md`.)*
 
-### 7. Thyme — two oral gut studies
+### 7. Thyme — **three** oral gut studies, all already on the page
 
-**Mice, *Trichinella*, 500 mg/kg ethanol extract by mouth: 79.4% fewer adult
-worms in the intestine** (6.4 ± 1.5 against 31.0 ± 1.6 in controls); **71.3%
-fewer muscle larvae at 1,000 mg/kg.** Plus **Source 112 — thymol by mouth
-protected mice from lethal *Salmonella***. *Each dose tested once, no
-dose-response arm. See `thyme-attia-2015.md`.*
+> **Corrected 2026-12-20.** An earlier version of this file said thyme's animal
+> gut evidence *"rests on Source 112 alone."* **That was wrong.** The page cards
+> **three** oral gut animal studies for thyme, and the audit had listed none of
+> them. See `thyme-source-count-correction.md`.
+
+- ***Trichinella*, mice** (Source 110 = Attia 2015): **79.4% fewer adult worms in
+  the intestine** (6.4 ± 1.5 against 31.0 ± 1.6 in controls), **71.3% fewer muscle
+  larvae** at 1,000 mg/kg. *Each dose tested once, no dose-response arm.*
+- ***Cryptosporidium*, rats** (Source 111 = **Kara et al. 2023**, *Veterinary
+  Research Communications*): **oral thyme extract sharply cut the parasite,
+  whether given before or after infection.** **This study appears nowhere in any
+  of my earlier files.** *No figures on the card; primary not yet read.*
+- ***Salmonella*, mice** (Source 112): **thymol by mouth gave 70% alive at day 9
+  against none untreated.** **A large positive against a zero control.**
+
+**On three oral gut studies — one of them prophylactic and therapeutic — thyme's
+position is stronger than this file first gave it.**
 
 ### 8. Clove — and one find the page should not lose
 

@@ -7,6 +7,16 @@ Written 2026-12-20. Closes the lead opened in
 "Effect of myrrh and thyme on *Trichinella spiralis* enteral and parenteral
 phases with inducible nitric oxide expression in mice."** PMC4708024.
 
+> **CORRECTION, 2026-12-20 — this was never a new lead. The page already carded
+> it.** A structural check of `src/protocol.html` found **Source 110 is this exact
+> paper**, cited at the same PMC URL, with the card reading: *"Thyme extract by
+> mouth cut Trichinella worms in mice: 79% fewer adult worms in the gut and 71%
+> fewer larvae in muscle. The drug albendazole did better (94% and 91%)."* It is
+> also in the page's source list by name. **Every figure on that card matches what
+> this read verified.** The gap was in **my per-target audit of thyme**, which
+> never listed the study, not in the page. **The page was already doing the honest
+> thing I believed I was reconstructing.** See `thyme-source-count-correction.md`.
+
 ---
 
 ## The attribution, now settled
