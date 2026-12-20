@@ -329,26 +329,62 @@ them; edit `protocol-v2.html` and run `scripts-v2/build.sh`.**
   carrier should do** - not as "olive oil failed", which would misread a placebo arm.
   **Correct the claim in `olive-oil-audit.md` on the next pass.**
 
-- **THEN: re-evaluate sage** — it has animal gut-worm evidence (80% adult worms) but
-  **no card in the research section**; only a Menopause card under benefits.
-- ***L. reuteri*** — verify, then write a "researched, not added" card stating it
-  was set aside because five other items already aim at *H. pylori*. The user:
-  *"LGG but we can keep reuteri as a note."*
-- **Turmeric weight-based dosing** — does it keep it, or inherit something
-  simpler? This is the dose where the lead-contamination question bites.
-- **Berberine bioavailability caution line** — injected animal work versus
-  under-1% oral bioavailability. No card to attach it to yet.
-- **Ingredient photo alt text** — rewrite when the photo is replaced. It is the
-  only place a removed item can linger without showing in a source or chip count.
-  Cayenne is still in the current photo; the user knows and accepts this.
-- **Wormwood note card — yes or no?** Audit complete in the 2026-12-18 handoff.
-  Still unanswered.
-- Did *"without thyme"* mean without **sage**? Thyme carries no thujone; sage
-  does.
-- The user's body weight, to fix the weight-based thujone cap exactly.
-- Store availability unverified: peppermint oil, olive leaf extract, fennel,
-  Ceylon cinnamon.
-- Berberine product mismatch left as is, by the user's choice.
+- **Sage re-evaluated and carded (2026-12-20).** New sources **248-252**; label
+  247 -> 252. Card placed in **"Animal evidence only"**, per the user's choice.
+  Fills the blank the per-target audit flagged on 2026-12-18.
+
+  **The route split is the whole story, and the card leads with it.** Sage is the
+  only item whose human evidence is **entirely outside the gut**.
+  | Target | Chip used | Why |
+  |---|---|---|
+  | Parasites | **Animal** | 4 swallowed animal studies; only the Trichinella one is carded so far |
+  | Bacteria | **"Human, in the mouth"** | 1% sage mouthwash, a rinse, not swallowed |
+  | Viruses | **"Human, on the skin"** | cold-sore cream; review gives no n or comparison arm |
+  | Fungi | **Lab** | strongest vs skin fungi, **4-8x weaker vs Candida** |
+  | Biofilm | **Lab** | 72%/74% vs S. mutans, but chlorhexidine 92%/95% at far less |
+
+  **New chip-label pattern introduced: `chip ok` with the route appended**
+  ("Human, in the mouth" / "Human, on the skin"). **Reuse this wherever human
+  evidence is off-route rather than a bare "Human" chip.**
+
+  **Verified at source, all five.** Trichinella figures confirmed (80%/60%; ALB
+  97.3%/74.19%; half-ALB+sage 91.9%/81.4%) and the **mouse-count inconsistency is
+  real and now stated on the card**. One correction to the audit: the extract is
+  **80% ethanol**, not just "ethanolic".
+
+  **Dose gap stated on the card:** 80% ethanol leaf extract at 250 mg/kg vs **1/8
+  tsp of ground leaf**. The scaling note's ~1.4 g human equivalent is of *extract*,
+  so the true gap is wider than the 2x it looks. Same class as pumpkin seed and
+  berberine.
+
+  **Known tension, flagged to the user:** the card sits under "Animal evidence only"
+  yet carries two Human chips. The card's opening note explains it. **If this reads
+  wrong, the fix is the group heading, not the card.**
+
+  **Deliberately left off, with reasons:**
+  - **Three further parasite animal studies** (two malaria, one Syphacia/
+    Aspiculuris/Hymenolepis). **Only reachable via researchgate or unverified
+    links; not carded rather than cite what I could not open.** Card once verified.
+  - **The thujone finding** - the audit's three lines suggesting **thujone sets
+    sage's safety cap but does nothing antimicrobial** (activity attributed to
+    manool, safficinolide, sageone; Source 250's oils were 1,8-cineole 39.5-50.3%
+    and camphor 8.8-25.0%, thujone minor). **Kept off the card by the user's
+    choice: it bears on whether sage stays, not on what the card says.**
+
+- **OPEN, user's decision: the thujone question.** If thujone buys none of sage's
+  germ activity, sage pays a 2-week cap and a weight-based limit for nothing on the
+  five targets. Two readings in `per-target-audit.md` (line ~1855): drop it, or
+  move to a low-thujone species - but *S. lavandulifolia* is a **different species**
+  and **none of the S. officinalis evidence transfers** under rule 4.
+
+- **OPEN, blocks the wormwood decision: the EMA thujone figure conflicts in the
+  record.** Wormwood section says **3 mg/person/day**; page Source 5 says **6.0
+  mg/person/day, 2 weeks max**. The calculator puts 1/8 tsp sage at **0.87 mg
+  (range 0.12-2.5)** - against 3 mg the top of that range is most of the budget;
+  against 6 mg it is not. **Settle before answering wormwood.**
+
+- **OPEN, correction owed:** `olive-oil-audit.md` wrongly calls Manohar 2001 a
+  study "the page already cites". Fix on the next pass; it is now Source 247.
 
 ## Open research ends
 
