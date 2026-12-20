@@ -98,17 +98,44 @@ inferring 23 reasons.**
 
 ## The claim this work does and does not support
 
+> **Correction, 2026-12-20.** The tiers in this file were **never** sorted on
+> beating a comparator — the test was human evidence, swallowed route, gut target,
+> and **that test stands unchanged.** Comparator names in the tables above
+> (*matched nystatin*, *head-to-head vs rifaximin*, *level with chlorhexidine*)
+> are rule-3 descriptions of what each study was, and they are favourable, not
+> disqualifying. **But the paragraph below did carry the flaw, and the correction
+> changes the conclusion, not just its wording.**
+
 **It does support:** several botanicals have better human evidence than several
 items on this page, and the page could be strengthened by swapping some in.
 
-**It does not support:** that any of them, or any combination, clears parasites,
-bacteria, fungi, viruses or biofilms from a human gut when swallowed. **Across five
-targets and several hundred studies, no botanical has shown that.** The nearest
-approaches are **berberine for SIBO** (non-inferior to rifaximin in 46 people,
-not significantly better) and **papaya seeds for *Ascaris*** (64% egg reduction
-against albendazole's 79%).
+**It also supports — and the first version of this file understated it —
+positive, effective results in human guts, by mouth, for four items:**
 
-**The ceiling is the category, not the item list.**
+- **Pumpkin seeds: 9 of 12 people passed whole tapeworms.** Worms out, counted.
+- **Papaya seeds: 64% reduction in *Ascaris* eggs**, across two trials,
+  stool-measured. **A 64% fall in egg output is an effective result.** The earlier
+  framing — *"against albendazole's 79%"* — turned a positive into a shortfall by
+  measuring it against a purified, dose-optimised drug.
+- **Berberine: non-inferior to rifaximin for SIBO.** Rifaximin is **the standard
+  antibiotic** for that condition. **Matching it is a strong positive**, and
+  calling that *"not significantly better"* framed a tie as a near-miss.
+- ***S. boulardii*: matched nystatin on stool *Candida*** in 91 vs 90 preterm
+  neonates — again, **matching an antifungal drug is a result, not a failure.**
+
+**What it does not support** is the stronger claim: **not one of these shows
+eradication** — organisms gone and confirmed gone — and **none has been shown to
+clear viruses or biofilms from a human gut at all.** The base is also thin: few
+trials, small, some uncontrolled, several with the dose or preparation mismatched
+to what the page actually recommends.
+
+**So the honest statement is narrower than the one this file first made.** Not
+*"no botanical has shown that"* — several have shown real, measurable effects in
+human guts. **Rather: the effects are partial rather than curative, the trials are
+few and small, and nothing on or off this page has demonstrated eradication.**
+
+**The ceiling is still the category rather than the item list — but it is a
+ceiling on certainty and completeness, not a floor of zero.**
 
 ---
 
