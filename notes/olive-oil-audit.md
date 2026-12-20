@@ -20,7 +20,13 @@ does not mean same material.**
 
 ---
 
-## The finding that decides this: olive oil was the control arm in a study the page already cites
+## The finding that decides this: olive oil was the control arm in an oregano study
+
+> **Corrected 2026-12-20.** This section originally called Manohar 2001 *"a study
+> the page already cites"* and *"the page's own oregano study"*. **It was not cited
+> on the page at all.** The oregano card's Fungi finding cites Source 42, a
+> different study. v2 now cites Manohar as **Source 247** on the oil card. The
+> study's own findings below are verified and unchanged (PMID 11855736).
 
 **Manohar et al., *Mol Cell Biochem* 2001;228:111–17 — origanum oil against
 *Candida albicans*.** This is the oregano antifungal animal study.
@@ -34,8 +40,9 @@ oil alone."**
 **The mice given olive oil alone were the comparison group that oregano beat.**
 
 This is the strongest single piece of evidence in this audit, and it runs against
-adding the item: **in one of the page's own cited studies, olive oil by mouth was
-what failure looked like.** Not a weak positive — the baseline.
+adding the item: **in a published oregano study, olive oil by mouth was the
+baseline that the active had to beat.** Not a weak positive — the comparison arm.
+*(Read correctly, this is what a carrier should do: nothing on its own.)*
 
 ---
 

@@ -403,8 +403,11 @@ the only extract effective against both *Cryptosporidium* and *Giardia* in vivo.
 - **Route pattern across all five targets:** parasites → topical or injected;
   bacteria → adjunct only; fungi → mouth or skin; viruses → respiratory;
   biofilms → dental plaque. **Every human biofilm result on this page is dental.**
-- **Olive oil** served as the negative control in Manohar 2001, the page's own
-  oregano study. Verdict: do not add.
+- **Olive oil** served as the vehicle/negative control in Manohar 2001 (verified,
+  PMID 11855736). **It was NOT "the page's own oregano study" - the page never
+  cited it until v2 added it as Source 247 on the oil card.** The oregano card's
+  Fungi finding is Source 42, a different study. Verdict: do not add olive oil as
+  an item.
 - The page mentions lead, heavy metals, contamination and adulteration **zero
   times** outside the turmeric note added in `f8a7dab`. A page-wide gap.
 - **Garlic's 40% → 43%** is 12/30 versus 13/30 — one person in thirty. Not a
