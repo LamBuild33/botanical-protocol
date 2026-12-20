@@ -266,9 +266,38 @@ them; edit `protocol-v2.html` and run `scripts-v2/build.sh`.**
   string verified present exactly twice, no stale wording anywhere). **This is the
   first proof the v2 build path propagates calculator edits correctly.**
 
-- **THEN: remaining group 5 cards** - sunflower lecithin, then the oil. One at a
-  time. Lecithin's on-point evidence is the eugenol/carvacrol synergy vs *E. coli*;
-  the oil may have nothing citable and that is a finding worth stating.
+- **Lecithin card added (2026-12-20).** New sources **242, 243**; label 241 -> 243.
+  Card has **no germ chips**; both findings are topic **Synergy**, chip **Lab**.
+
+  **The synergy case is real but does not survive the dose check.** Earlier notes
+  (change-list 3.1) called the keep-for-synergy reasoning **"supported"** - that was
+  judged on **direction only**. Under the mechanism framing the **amount** must also
+  be right, and it is not, by roughly three orders of magnitude.
+  - **Zhang et al. 2017, AEM (Source 242):** three <i>E. coli</i> strains, constant
+    eugenol 0.043-0.050% wt/wt. Synergy at lecithin **0.5-1 mg/100 ml**. **Raising
+    lecithin to 10 mg/100 ml diminished the effect back to eugenol-only levels.**
+  - **Li 2011, UT master's thesis (Source 243):** 0.0025% w/v lecithin cut D-values
+    13.3 -> 6.3 min (eugenol) and 17.4 -> 9.7 min (carvacrol) in K12, same direction
+    in Cider and ATCC 43889. **Above 0.005% w/v, D-values rose again.** Flagged on
+    the page as a thesis, not a peer-reviewed paper.
+  - **The drink:** 1 tbsp (approx 4-9 g) in approx 237 ml = **approx 1,700-3,800
+    mg/100 ml** - about a thousand times the top of the window and hundreds of times
+    past the point where the benefit had already gone. **Our arithmetic, labelled as
+    such on the page.** Tablespoon weight varies with granules vs powder; no
+    plausible tablespoon lands near the window.
+  - **Not a reason to change the tablespoon or drop lecithin:** the tablespoon is
+    there to emulsify the oils, which it does. **The synergy was never why that
+    amount was chosen** - the card now says so.
+  - **Counterweight checked and left off the page:** lecithin is a standard
+    neutraliser in microbiology media (CDC: Letheen contains lecithin to neutralise
+    quaternaries; D/E agar likewise). **Those compounds are not in this protocol**,
+    so including it would imply a risk that is not present. Recorded here instead.
+
+- **NEXT: the oil card** (olive or coconut, the slurry carrier) - last group 5 item.
+  **Expect little or nothing citable; if so, say that plainly on the card rather
+  than reaching for a weak source.** Note Source 39 (Force 2000, emulsified oregano
+  oil in vivo) involves an oil carrier and may be the nearest on-point material.
+
 - **THEN: re-evaluate sage** — it has animal gut-worm evidence (80% adult worms) but
   **no card in the research section**; only a Menopause card under benefits.
 - ***L. reuteri*** — verify, then write a "researched, not added" card stating it
