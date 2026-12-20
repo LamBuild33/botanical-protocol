@@ -136,6 +136,8 @@ button.reset:hover { border-color: var(--accent); }
 .rgrid { display: grid; gap: 12px; }
 .rcard { border: 1px solid var(--line); border-radius: 8px; background: var(--bg); padding: 12px 14px; display: grid; gap: 8px; }
 .rcard h3 { margin: 0; font-family: var(--f-display); font-size: 1.05rem; }
+.rgroup { margin: 14px 0 -2px; font-family: var(--f-display); font-size: 1.2rem; color: var(--accent); }
+.rgrid > .rgroup:first-child { margin-top: 0; }
 .rlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .rlist li { display: grid; grid-template-columns: 5.2rem 4.6rem minmax(0, 1fr); gap: 4px 8px; align-items: start; font-size: 0.9rem; }
 .rlist .topic { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; padding-top: 3px; }
@@ -467,9 +469,11 @@ input[type=number], select, button.reset { font-size: 1.1rem; min-height: 52px; 
     <div class="rintro">
       <p><strong>Some items have human trials, such as S. boulardii for diarrhea from antibiotics. Most findings are lab or animal work, and no study has tested this whole routine, so it isn't shown to treat infections in people.</strong> Lab results often use far stronger amounts than reach the body after swallowing. <span class="cite">Source 114</span></p>
       <p><strong>On biofilms:</strong> gut biofilms are real and documented. In 1,426 patients at two European endoscopy centres, visible biofilms in the lower small intestine and right colon were found in 57% of people with irritable bowel syndrome and 34% of those with ulcerative colitis, against 6% of healthy controls. But that work finds them; it does not show that anything removes them, and every biofilm finding below is lab work. <span class="cite">Source 224</span></p>
+      <p><strong>The items are grouped by where their strongest evidence comes from:</strong> studies in people where the germ lives in the gut; animal studies only; studies by another route, such as the mouth, the skin or an injection; and studies in people of something other than germs. Items that were researched and left out are at the end.</p>
       <p class="legend"><span class="chip ok">Human</span> tested in people &nbsp; <span class="chip near">Animal</span> tested in animals &nbsp; <span class="chip none">Lab</span> tested on germs or cells in a dish</p>
     </div>
     <div class="rgrid">
+      <h3 class="rgroup">Human evidence in the gut</h3>
       <div class="rcard">
         <h3>Berberine</h3>
         <ul class="rlist">
@@ -483,27 +487,45 @@ input[type=number], select, button.reset { font-size: 1.1rem; min-height: 52px; 
         </ul>
       </div>
       <div class="rcard">
-        <h3>Oregano oil (carvacrol)</h3>
+        <h3>Cranberry juice</h3>
+        <p class="note">Back in the protocol, as two 240 mL (8 oz) servings a day for up to 8 weeks — the amount the trial actually used. The earlier single afternoon cup was half that. Its evidence is for the urinary tract, <i>H. pylori</i> and dental plaque, not for gut parasites, and all three run through one mechanism: it stops bacteria sticking rather than killing them. Needs a caution for kidney stones and the blood thinner warfarin. <span class="cite">Sources 98, 105, 106</span></p>
         <ul class="rlist">
-          <li><span class="topic">Parasites</span><span class="chip ok">Human</span><span class="finding">Small 2000 study of 14 adults with gut parasites, with no comparison group. Parasites cleared in some after 6 weeks of emulsified oregano oil. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/10815019/" target="_blank" rel="noopener">Source 39</a></span></li>
-          <li><span class="topic">Viruses</span><span class="chip none">Lab</span><span class="finding">Oregano oil and carvacrol inactivated a norovirus stand-in (murine norovirus) in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/24779581/" target="_blank" rel="noopener">Source 40</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip none">Lab</span><span class="finding">Killed <i>Staph aureus</i> and <i>Staph epidermidis</i> in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/17374894/" target="_blank" rel="noopener">Source 41</a></span></li>
-          <li><span class="topic">Fungi</span><span class="chip near">Animal</span><span class="finding">Carvacrol reduced <i>Candida</i> yeast in lab tests and in infected rats. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/15720571/" target="_blank" rel="noopener">Source 42</a></span></li>
-          <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">Oregano oil and carvacrol broke down <i>Staph</i> biofilms in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/17374894/" target="_blank" rel="noopener">Source 41</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Cochrane review of 50 trials (8,857 people): cranberry products cut urinary tract infections by about 30%. They helped women with repeat infections, children, and people after bladder procedures, but not pregnant women or nursing home residents. <a class="src" href="https://www.cochrane.org/CD001321/" target="_blank" rel="noopener">Source 99</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">522 adults with <i>H. pylori</i>: juice standardised to 44 mg proanthocyanidins (PACs) per 240 mL, twice a day, cleared it in 20% after 8 weeks against 7% on placebo. The weaker juices did not line up: low-PAC came in at 7.58%, the same as placebo, and medium-PAC at 4.48%, worse than placebo. Capsules did not work. Ordinary juice carries no PAC figure, so a shop bottle cannot be matched to the tested amount. <a class="src" href="https://doi.org/10.1111/jgh.15212" target="_blank" rel="noopener">Source 100</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Mice that drank cranberry juice had fewer <i>E. coli</i> bacteria in the bladder during a urinary tract infection. <a class="src" href="https://www.frontiersin.org/articles/10.3389/fmicb.2017.00542/full" target="_blank" rel="noopener">Source 101</a></span></li>
+          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">45 adults who drank a cranberry beverage for 10 weeks had fewer cold and flu symptoms, but got sick just as often. <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3878739" target="_blank" rel="noopener">Source 102</a></span></li>
+          <li><span class="topic">Viruses</span><span class="chip none">Lab</span><span class="finding">A cranberry extract inactivated flu viruses in lab tests. <a class="src" href="https://www.frontiersin.org/articles/10.3389/fmicb.2018.01826/full" target="_blank" rel="noopener">Source 103</a></span></li>
+          <li><span class="topic">Biofilm</span><span class="chip near">Animal</span><span class="finding">Cranberry compounds (PACs) reduced tooth-decay biofilm in lab tests and cavities in rats. They were applied to the teeth, not swallowed. <a class="src" href="https://doi.org/10.1159/000296306" target="_blank" rel="noopener">Source 104</a></span></li>
         </ul>
       </div>
       <div class="rcard">
-        <h3>Garlic</h3>
+        <h3>S. boulardii (probiotic yeast)</h3>
         <ul class="rlist">
-          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Garlic compounds killed <i>Giardia</i> in lab tests and reduced infection in infected animals. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/30374433/" target="_blank" rel="noopener">Source 43</a></span></li>
-          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">Cochrane review: one trial (146 people). Not enough evidence that garlic prevents or treats colds. <a class="src" href="https://primarycare.cochrane.org/sites/primarycare.cochrane.org/files/public/uploads/pearls/206_Insufficient%20evidence%20for%20garlic%20in%20prevention%20or%20treatment%20of%20the%20common%20cold.pdf" target="_blank" rel="noopener">Source 44</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Garlic alone did not clear <i>H. pylori</i> in a human trial. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/10235193/" target="_blank" rel="noopener">Source 45</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Review of trials: allicin added to standard antibiotics for <i>H. pylori</i>. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/31660038/" target="_blank" rel="noopener">Source 46</a></span></li>
-          <li><span class="topic">Fungi</span><span class="chip ok">Human</span><span class="finding">As a skin cream for athlete's foot, ajoene (a garlic compound) cleared the fungus in 72% (0.6% cream) and 100% (1% cream) of soldiers who finished, vs 94% with the antifungal terbinafine. Only 47 of 70 finished. This was a cream, not garlic eaten. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/11050588/" target="_blank" rel="noopener">Source 47</a></span></li>
-          <li><span class="topic">Biofilm</span><span class="chip ok">Human</span><span class="finding">Small pilot trial in cystic fibrosis: garlic capsules showed no clear benefit against <i>Pseudomonas</i>. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/20306535/" target="_blank" rel="noopener">Source 48</a></span></li>
-          <li><span class="topic">Biofilm</span><span class="chip near">Animal</span><span class="finding">Garlic extract blocked bacterial signaling and helped mice clear <i>Pseudomonas</i> lung infections faster. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/16339933/" target="_blank" rel="noopener">Source 49</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Review of 21 trials (4,780 people): cut diarrhea from antibiotics from 17% to 8% in adults and from 21% to 9% in children. <a class="src" href="https://doi.org/10.1111/apt.13344" target="_blank" rel="noopener">Source 114</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Review of 6 trials (1,404 people): added to <i>H. pylori</i> treatment, it slightly raised cure rates (87% vs 83%) and cut side effects (22% vs 39%). <a class="src" href="https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2024.1344702/pdf" target="_blank" rel="noopener">Source 115</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Hamsters given live <i>S. boulardii</i> by mouth were protected from gut damage by <i>C. difficile</i>, including outbreak strains. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/27514478/" target="_blank" rel="noopener">Source 117</a></span></li>
+          <li><span class="topic">Parasites</span><span class="chip ok">Human</span><span class="finding">65 adults with <i>Giardia</i>: the drug metronidazole plus <i>S. boulardii</i> left no cysts afterward, against 17% with the drug alone. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/16798698/" target="_blank" rel="noopener">Source 116</a></span></li>
+          <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">A fatty acid made by <i>S. boulardii</i> (capric acid) stopped <i>Candida</i> yeast from forming biofilms in lab tests. <a class="src" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2919387/" target="_blank" rel="noopener">Source 118</a></span></li>
         </ul>
       </div>
+      <div class="rcard">
+        <h3>Papaya seeds</h3>
+        <ul class="rlist">
+          <li><span class="topic">Parasites</span><span class="chip ok">Human</span><span class="finding">60 Nigerian children: one dose of about 4 g dried papaya seeds cleared parasites from the stool in 77%, against 17% without the seeds, checked 7 days later. <a class="src" href="https://journals.sagepub.com/doi/10.1089/jmf.2005.065" target="_blank" rel="noopener">Source 134</a></span></li>
+          <li><span class="topic">Parasites</span><span class="chip ok">Human</span><span class="finding">Kenyan schoolchildren ate porridge with 10 g of ground papaya seeds once a day for about 8 weeks: roundworm (<i>Ascaris</i>) eggs fell 64%. Porridge with the drug albendazole cut them by 79%. The 8 weeks was how long the study was funded, not a tested limit. The seeds were ground with maize and millet and boiled into porridge, so raw ground seed in a smoothie is a different preparation and may deliver more of the active compound rather than less. <a class="src" href="https://bmccomplementmedtherapies.biomedcentral.com/articles/10.1186/s12906-018-2379-2" target="_blank" rel="noopener">Source 135</a></span></li>
+          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Rats with a tapeworm given papaya seeds by mouth had 91% to 94% fewer worms. <a class="src" href="https://skhb.ipb.ac.id/?p=818" target="_blank" rel="noopener">Source 136</a></span></li>
+        </ul>
+      </div>
+      <div class="rcard">
+        <h3>Pumpkin seeds</h3>
+        <ul class="rlist">
+          <li><span class="topic">Parasites</span><span class="chip ok">Human</span><span class="finding">In China, 9 of 12 people with tapeworm who took pumpkin seeds alone passed the whole worm, after about 14 hours on average. A small group. They took 50 to 120 g, soaked, peeled and ground into a paste, on an empty stomach, and the trial regimen also used a laxative to move the worm out. That is 2.5 to 6 times the amount here, in a different form and at a different time of day. <a class="src" href="https://manuscript.isc.ac/Inventory/10/1741841.htm" target="_blank" rel="noopener">Source 139</a></span></li>
+          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Piglets given powdered pumpkin seeds had 97.5% fewer nodular worms, a gut roundworm. <a class="src" href="https://katalog.snk.sk/vufind/Record/2919776/Description" target="_blank" rel="noopener">Source 141</a></span></li>
+          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Mice given pumpkin seed extract by mouth had 38% to 80% fewer gut roundworms, rising with the dose. <a class="src" href="https://mdpi.com/1422-0067/17/9/1456" target="_blank" rel="noopener">Source 142</a></span></li>
+          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">A related pumpkin species had no effect on a chicken tapeworm. Species matters: the compound thought to paralyse the worm varies up to tenfold between pumpkin species, and the kind usually sold as pepitas is the lowest. This page does not say which to buy. <a class="src" href="https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-cucurbita-pepo-l-semen_en.pdf" target="_blank" rel="noopener">Source 140</a></span></li>
+        </ul>
+      </div>
+      <h3 class="rgroup">Animal evidence only</h3>
       <div class="rcard">
         <h3>Clove (eugenol)</h3>
         <ul class="rlist">
@@ -512,38 +534,6 @@ input[type=number], select, button.reset { font-size: 1.1rem; min-height: 52px; 
           <li><span class="topic">Bacteria</span><span class="chip none">Lab</span><span class="finding">Clove bud oil killed <i>Staph aureus</i> in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/27617990/" target="_blank" rel="noopener">Source 52</a></span></li>
           <li><span class="topic">Fungi</span><span class="chip near">Animal</span><span class="finding">Clove given by mouth protected mice from oral and gut <i>Candida</i> infections. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/15711533/" target="_blank" rel="noopener">Source 53</a></span></li>
           <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">Eugenol acted against <i>Candida auris</i> biofilms in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/41623123/" target="_blank" rel="noopener">Source 54</a></span></li>
-        </ul>
-      </div>
-      <div class="rcard">
-        <h3>Black seed oil (thymoquinone)</h3>
-        <ul class="rlist">
-          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Black seed oil by mouth reduced schistosome worm infection in mice. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/27630048/" target="_blank" rel="noopener">Source 55</a></span></li>
-          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">Small study in hepatitis C patients in Egypt reported improvements while taking black seed. No placebo group. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/23674855/" target="_blank" rel="noopener">Source 56</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Clinical trial: black seed plus an acid reducer cleared <i>H. pylori</i> in some patients, compared with standard triple therapy. The trial used ground seeds rather than oil, and only the 2 g a day arm came close to triple therapy. Thymoquinone sits in the seed's small volatile fraction, so a teaspoon of pressed oil is a different material and its thymoquinone content is not stated. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/20616418/" target="_blank" rel="noopener">Source 57</a></span></li>
-          <li><span class="topic">Fungi</span><span class="chip none">Lab</span><span class="finding">Black seed and thymoquinone acted against skin fungi in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/25442918/" target="_blank" rel="noopener">Source 58</a></span></li>
-          <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">Thymoquinone blocked bacterial biofilm formation in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/21489272/" target="_blank" rel="noopener">Source 59</a></span></li>
-        </ul>
-      </div>
-      <div class="rcard">
-        <h3>Turmeric (curcumin)</h3>
-        <ul class="rlist">
-          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Review of mouse studies: curcumin reduced malaria parasites in mice. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/35293297/" target="_blank" rel="noopener">Source 60</a></span></li>
-          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Turmeric and ginger extracts reduced <i>Giardia</i> in lab tests and in infected animals, with ginger the more effective of the two. Both were dichloromethane extracts, made with a lab solvent, not ground spice. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26984104/" target="_blank" rel="noopener">Source 61</a></span></li>
-          <li><span class="topic">Viruses</span><span class="chip none">Lab</span><span class="finding">Curcumin blocked the COVID-19 virus in cell cultures. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/34833991/" target="_blank" rel="noopener">Source 62</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">A curcumin-based one-week therapy failed to clear <i>H. pylori</i> in people. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/17493004/" target="_blank" rel="noopener">Source 63</a></span></li>
-          <li><span class="topic">Fungi</span><span class="chip none">Lab</span><span class="finding">Turmeric extract acted against <i>Candida</i> yeast and its biofilms in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/42409910/" target="_blank" rel="noopener">Source 64</a></span></li>
-          <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">Curcumin blocked biofilm formation by urinary-tract bacteria in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/24262582/" target="_blank" rel="noopener">Source 65</a></span></li>
-        </ul>
-      </div>
-      <div class="rcard">
-        <h3>Ginger</h3>
-        <ul class="rlist">
-          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Mice with <i>Giardia</i>: ginger extract cut cyst and trophozoite counts and improved the gut lining, and it beat turmeric in the same study, both in the dish and in the mice. It was a dichloromethane extract, made with a lab solvent, not ground ginger. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26984104/" target="_blank" rel="noopener">Source 61</a></span></li>
-      <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Ginger reduced schistosome worm infection in mice. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/21327992/" target="_blank" rel="noopener">Source 66</a></span></li>
-          <li><span class="topic">Viruses</span><span class="chip none">Lab</span><span class="finding">Fresh ginger (not dried) blocked RSV, a cold-like virus, in human airway cells. Dried ginger, used in this protocol, did not work as well. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/23123794/" target="_blank" rel="noopener">Source 67</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Ginger extract lowered <i>H. pylori</i> levels in infected gerbils. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/20376296/" target="_blank" rel="noopener">Source 68</a></span></li>
-          <li><span class="topic">Fungi</span><span class="chip none">Lab</span><span class="finding">Gingerols blocked <i>Candida</i> growth and biofilms in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/30211127/" target="_blank" rel="noopener">Source 69</a></span></li>
-          <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">Ginger extract blocked <i>Pseudomonas</i> biofilm formation in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/24086697" target="_blank" rel="noopener">Source 70</a></span></li>
         </ul>
       </div>
       <div class="rcard">
@@ -587,56 +577,6 @@ input[type=number], select, button.reset { font-size: 1.1rem; min-height: 52px; 
         </ul>
       </div>
       <div class="rcard">
-        <h3>Cranberry juice</h3>
-        <p class="note">Back in the protocol, as two 240 mL (8 oz) servings a day for up to 8 weeks — the amount the trial actually used. The earlier single afternoon cup was half that. Its evidence is for the urinary tract, <i>H. pylori</i> and dental plaque, not for gut parasites, and all three run through one mechanism: it stops bacteria sticking rather than killing them. Needs a caution for kidney stones and the blood thinner warfarin. <span class="cite">Sources 98, 105, 106</span></p>
-        <ul class="rlist">
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Cochrane review of 50 trials (8,857 people): cranberry products cut urinary tract infections by about 30%. They helped women with repeat infections, children, and people after bladder procedures, but not pregnant women or nursing home residents. <a class="src" href="https://www.cochrane.org/CD001321/" target="_blank" rel="noopener">Source 99</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">522 adults with <i>H. pylori</i>: juice standardised to 44 mg proanthocyanidins (PACs) per 240 mL, twice a day, cleared it in 20% after 8 weeks against 7% on placebo. The weaker juices did not line up: low-PAC came in at 7.58%, the same as placebo, and medium-PAC at 4.48%, worse than placebo. Capsules did not work. Ordinary juice carries no PAC figure, so a shop bottle cannot be matched to the tested amount. <a class="src" href="https://doi.org/10.1111/jgh.15212" target="_blank" rel="noopener">Source 100</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Mice that drank cranberry juice had fewer <i>E. coli</i> bacteria in the bladder during a urinary tract infection. <a class="src" href="https://www.frontiersin.org/articles/10.3389/fmicb.2017.00542/full" target="_blank" rel="noopener">Source 101</a></span></li>
-          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">45 adults who drank a cranberry beverage for 10 weeks had fewer cold and flu symptoms, but got sick just as often. <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3878739" target="_blank" rel="noopener">Source 102</a></span></li>
-          <li><span class="topic">Viruses</span><span class="chip none">Lab</span><span class="finding">A cranberry extract inactivated flu viruses in lab tests. <a class="src" href="https://www.frontiersin.org/articles/10.3389/fmicb.2018.01826/full" target="_blank" rel="noopener">Source 103</a></span></li>
-          <li><span class="topic">Biofilm</span><span class="chip near">Animal</span><span class="finding">Cranberry compounds (PACs) reduced tooth-decay biofilm in lab tests and cavities in rats. They were applied to the teeth, not swallowed. <a class="src" href="https://doi.org/10.1159/000296306" target="_blank" rel="noopener">Source 104</a></span></li>
-        </ul>
-      </div>
-      <div class="rcard">
-        <h3>S. boulardii (probiotic yeast)</h3>
-        <ul class="rlist">
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Review of 21 trials (4,780 people): cut diarrhea from antibiotics from 17% to 8% in adults and from 21% to 9% in children. <a class="src" href="https://doi.org/10.1111/apt.13344" target="_blank" rel="noopener">Source 114</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Review of 6 trials (1,404 people): added to <i>H. pylori</i> treatment, it slightly raised cure rates (87% vs 83%) and cut side effects (22% vs 39%). <a class="src" href="https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2024.1344702/pdf" target="_blank" rel="noopener">Source 115</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Hamsters given live <i>S. boulardii</i> by mouth were protected from gut damage by <i>C. difficile</i>, including outbreak strains. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/27514478/" target="_blank" rel="noopener">Source 117</a></span></li>
-          <li><span class="topic">Parasites</span><span class="chip ok">Human</span><span class="finding">65 adults with <i>Giardia</i>: the drug metronidazole plus <i>S. boulardii</i> left no cysts afterward, against 17% with the drug alone. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/16798698/" target="_blank" rel="noopener">Source 116</a></span></li>
-          <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">A fatty acid made by <i>S. boulardii</i> (capric acid) stopped <i>Candida</i> yeast from forming biofilms in lab tests. <a class="src" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2919387/" target="_blank" rel="noopener">Source 118</a></span></li>
-        </ul>
-      </div>
-      <div class="rcard">
-        <h3>Lactobacillus plantarum (researched, removed)</h3>
-        <p class="note">Taken out of the protocol, where it was 1 capsule with lunch for up to 12 weeks. For 299v, the strain this page recommended, the randomised trial was negative and the supporting evidence is observational; its best results come from a different strain (HEAL9) taken with a second strain. <i>S. boulardii</i> now stands alone rather than being replaced. Kept here with its amounts and limits so it can be put back. <span class="cite">Sources 122, 124, 127</span></p>
-        <ul class="rlist">
-          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">272 healthy adults took <i>L. plantarum</i> HEAL9 with a second strain for 12 weeks: fewer caught colds (55% vs 67%), and cold days dropped from 8.6 to 6.2. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/20803023/" target="_blank" rel="noopener">Source 122</a></span></li>
-          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">Cochrane review of 23 trials (6,950 people), including <i>L. plantarum</i>: probiotics meant about 24% fewer people got colds, and colds were about a day shorter. <a class="src" href="https://www.cochrane.org/CD006895/ARI_probiotics-preventing-acute-upper-respiratory-tract-infections" target="_blank" rel="noopener">Source 123</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">High-risk hospital patients taking <i>L. plantarum</i> 299v during antibiotics had far fewer <i>C. difficile</i> infections (0.11% vs 1.21% the year before). This compared two years; it was not a randomized trial. <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4690078/" target="_blank" rel="noopener">Source 124</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">438 children on antibiotics: <i>L. plantarum</i> 299v did not reduce diarrhea (2.8% vs 4.1%). <a class="src" href="https://clinicaltrials.gov/study/NCT01940913" target="_blank" rel="noopener">Source 125</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Mice given <i>L. plantarum</i> (strain ZFM4) by mouth had less <i>H. pylori</i>. It worked better when given before infection than after. <a class="src" href="https://frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2023.1320819/full" target="_blank" rel="noopener">Source 126</a></span></li>
-        </ul>
-      </div>
-      <div class="rcard">
-        <h3>Propolis</h3>
-        <ul class="rlist">
-          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">124 adults in the hospital with COVID-19: adding 400 or 800 mg of green propolis by mouth for 7 days shortened the hospital stay (7 and 6 days, against 12). Patients knew which treatment they got. <a class="src" href="https://doi.org/10.1016/j.biopha.2021.111526" target="_blank" rel="noopener">Source 129</a></span></li>
-          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">295 healthy adults took 400 mg a day of a standardized propolis extract (Promunel) for 12 weeks and had 34% fewer days with cold-like symptoms. Reported by the ingredient's maker; the full study wasn't found. <a class="src" href="https://www.plthealth.com/hubfs/PLT%20Health/Product%20Catalog/Promunel/Promunel%20Sell%20Sheet%202025.pdf?hsLang=en" target="_blank" rel="noopener">Source 146</a></span></li>
-          <li><span class="topic">Viruses</span><span class="chip near">Animal</span><span class="finding">Mice given propolis by mouth after a flu infection lost less weight, lived longer, and had less virus in the lungs, about as well as the flu drug oseltamivir. <a class="src" href="https://read.qxmd.com/read/18610553/anti-influenza-virus-activity-of-propolis-in-vitro-and-its-efficacy-against-influenza-infection-in-mice" target="_blank" rel="noopener">Source 130</a></span></li>
-          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">18 people with <i>H. pylori</i> took propolis drops for 7 days. It did not clear the infection. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/17760728/" target="_blank" rel="noopener">Source 131</a></span></li>
-        </ul>
-      </div>
-      <div class="rcard">
-        <h3>Papaya seeds</h3>
-        <ul class="rlist">
-          <li><span class="topic">Parasites</span><span class="chip ok">Human</span><span class="finding">60 Nigerian children: one dose of about 4 g dried papaya seeds cleared parasites from the stool in 77%, against 17% without the seeds, checked 7 days later. <a class="src" href="https://journals.sagepub.com/doi/10.1089/jmf.2005.065" target="_blank" rel="noopener">Source 134</a></span></li>
-          <li><span class="topic">Parasites</span><span class="chip ok">Human</span><span class="finding">Kenyan schoolchildren ate porridge with 10 g of ground papaya seeds once a day for about 8 weeks: roundworm (<i>Ascaris</i>) eggs fell 64%. Porridge with the drug albendazole cut them by 79%. The 8 weeks was how long the study was funded, not a tested limit. The seeds were ground with maize and millet and boiled into porridge, so raw ground seed in a smoothie is a different preparation and may deliver more of the active compound rather than less. <a class="src" href="https://bmccomplementmedtherapies.biomedcentral.com/articles/10.1186/s12906-018-2379-2" target="_blank" rel="noopener">Source 135</a></span></li>
-          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Rats with a tapeworm given papaya seeds by mouth had 91% to 94% fewer worms. <a class="src" href="https://skhb.ipb.ac.id/?p=818" target="_blank" rel="noopener">Source 136</a></span></li>
-        </ul>
-      </div>
-      <div class="rcard">
         <h3>Peppermint oil</h3>
         <ul class="rlist">
           <li><span class="topic">Parasites</span><span class="chip none">No human study</span><span class="finding">No study in people with parasites was found.</span></li>
@@ -658,13 +598,81 @@ input[type=number], select, button.reset { font-size: 1.1rem; min-height: 52px; 
               <li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Rats with <i>H. pylori</i>: peel extract by mouth, 50 mg per kg twice a day for 8 days. Afterwards 8 of 13 treated rats still tested positive, against 13 of 13 untreated, and on the urease breath-type test 3 of 13 against 13 of 13. Signs of long-running inflammation fell too. The study counted how many rats tested positive, not how many bacteria were left. <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7896906/" target="_blank" rel="noopener">Source 223</a></span></li>
       </ul>
       </div>
+      <h3 class="rgroup">Evidence by another route</h3>
       <div class="rcard">
-        <h3>Pumpkin seeds</h3>
+        <h3>Oregano oil (carvacrol)</h3>
         <ul class="rlist">
-          <li><span class="topic">Parasites</span><span class="chip ok">Human</span><span class="finding">In China, 9 of 12 people with tapeworm who took pumpkin seeds alone passed the whole worm, after about 14 hours on average. A small group. They took 50 to 120 g, soaked, peeled and ground into a paste, on an empty stomach, and the trial regimen also used a laxative to move the worm out. That is 2.5 to 6 times the amount here, in a different form and at a different time of day. <a class="src" href="https://manuscript.isc.ac/Inventory/10/1741841.htm" target="_blank" rel="noopener">Source 139</a></span></li>
-          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Piglets given powdered pumpkin seeds had 97.5% fewer nodular worms, a gut roundworm. <a class="src" href="https://katalog.snk.sk/vufind/Record/2919776/Description" target="_blank" rel="noopener">Source 141</a></span></li>
-          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Mice given pumpkin seed extract by mouth had 38% to 80% fewer gut roundworms, rising with the dose. <a class="src" href="https://mdpi.com/1422-0067/17/9/1456" target="_blank" rel="noopener">Source 142</a></span></li>
-          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">A related pumpkin species had no effect on a chicken tapeworm. Species matters: the compound thought to paralyse the worm varies up to tenfold between pumpkin species, and the kind usually sold as pepitas is the lowest. This page does not say which to buy. <a class="src" href="https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-cucurbita-pepo-l-semen_en.pdf" target="_blank" rel="noopener">Source 140</a></span></li>
+          <li><span class="topic">Parasites</span><span class="chip ok">Human</span><span class="finding">Small 2000 study of 14 adults with gut parasites, with no comparison group. Parasites cleared in some after 6 weeks of emulsified oregano oil. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/10815019/" target="_blank" rel="noopener">Source 39</a></span></li>
+          <li><span class="topic">Viruses</span><span class="chip none">Lab</span><span class="finding">Oregano oil and carvacrol inactivated a norovirus stand-in (murine norovirus) in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/24779581/" target="_blank" rel="noopener">Source 40</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip none">Lab</span><span class="finding">Killed <i>Staph aureus</i> and <i>Staph epidermidis</i> in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/17374894/" target="_blank" rel="noopener">Source 41</a></span></li>
+          <li><span class="topic">Fungi</span><span class="chip near">Animal</span><span class="finding">Carvacrol reduced <i>Candida</i> yeast in lab tests and in infected rats. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/15720571/" target="_blank" rel="noopener">Source 42</a></span></li>
+          <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">Oregano oil and carvacrol broke down <i>Staph</i> biofilms in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/17374894/" target="_blank" rel="noopener">Source 41</a></span></li>
+        </ul>
+      </div>
+      <div class="rcard">
+        <h3>Propolis</h3>
+        <ul class="rlist">
+          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">124 adults in the hospital with COVID-19: adding 400 or 800 mg of green propolis by mouth for 7 days shortened the hospital stay (7 and 6 days, against 12). Patients knew which treatment they got. <a class="src" href="https://doi.org/10.1016/j.biopha.2021.111526" target="_blank" rel="noopener">Source 129</a></span></li>
+          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">295 healthy adults took 400 mg a day of a standardized propolis extract (Promunel) for 12 weeks and had 34% fewer days with cold-like symptoms. Reported by the ingredient's maker; the full study wasn't found. <a class="src" href="https://www.plthealth.com/hubfs/PLT%20Health/Product%20Catalog/Promunel/Promunel%20Sell%20Sheet%202025.pdf?hsLang=en" target="_blank" rel="noopener">Source 146</a></span></li>
+          <li><span class="topic">Viruses</span><span class="chip near">Animal</span><span class="finding">Mice given propolis by mouth after a flu infection lost less weight, lived longer, and had less virus in the lungs, about as well as the flu drug oseltamivir. <a class="src" href="https://read.qxmd.com/read/18610553/anti-influenza-virus-activity-of-propolis-in-vitro-and-its-efficacy-against-influenza-infection-in-mice" target="_blank" rel="noopener">Source 130</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">18 people with <i>H. pylori</i> took propolis drops for 7 days. It did not clear the infection. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/17760728/" target="_blank" rel="noopener">Source 131</a></span></li>
+        </ul>
+      </div>
+      <h3 class="rgroup">Human evidence, but not against germs</h3>
+      <div class="rcard">
+        <h3>Garlic</h3>
+        <ul class="rlist">
+          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Garlic compounds killed <i>Giardia</i> in lab tests and reduced infection in infected animals. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/30374433/" target="_blank" rel="noopener">Source 43</a></span></li>
+          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">Cochrane review: one trial (146 people). Not enough evidence that garlic prevents or treats colds. <a class="src" href="https://primarycare.cochrane.org/sites/primarycare.cochrane.org/files/public/uploads/pearls/206_Insufficient%20evidence%20for%20garlic%20in%20prevention%20or%20treatment%20of%20the%20common%20cold.pdf" target="_blank" rel="noopener">Source 44</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Garlic alone did not clear <i>H. pylori</i> in a human trial. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/10235193/" target="_blank" rel="noopener">Source 45</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Review of trials: allicin added to standard antibiotics for <i>H. pylori</i>. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/31660038/" target="_blank" rel="noopener">Source 46</a></span></li>
+          <li><span class="topic">Fungi</span><span class="chip ok">Human</span><span class="finding">As a skin cream for athlete's foot, ajoene (a garlic compound) cleared the fungus in 72% (0.6% cream) and 100% (1% cream) of soldiers who finished, vs 94% with the antifungal terbinafine. Only 47 of 70 finished. This was a cream, not garlic eaten. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/11050588/" target="_blank" rel="noopener">Source 47</a></span></li>
+          <li><span class="topic">Biofilm</span><span class="chip ok">Human</span><span class="finding">Small pilot trial in cystic fibrosis: garlic capsules showed no clear benefit against <i>Pseudomonas</i>. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/20306535/" target="_blank" rel="noopener">Source 48</a></span></li>
+          <li><span class="topic">Biofilm</span><span class="chip near">Animal</span><span class="finding">Garlic extract blocked bacterial signaling and helped mice clear <i>Pseudomonas</i> lung infections faster. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/16339933/" target="_blank" rel="noopener">Source 49</a></span></li>
+        </ul>
+      </div>
+      <div class="rcard">
+        <h3>Black seed oil (thymoquinone)</h3>
+        <ul class="rlist">
+          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Black seed oil by mouth reduced schistosome worm infection in mice. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/27630048/" target="_blank" rel="noopener">Source 55</a></span></li>
+          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">Small study in hepatitis C patients in Egypt reported improvements while taking black seed. No placebo group. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/23674855/" target="_blank" rel="noopener">Source 56</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">Clinical trial: black seed plus an acid reducer cleared <i>H. pylori</i> in some patients, compared with standard triple therapy. The trial used ground seeds rather than oil, and only the 2 g a day arm came close to triple therapy. Thymoquinone sits in the seed's small volatile fraction, so a teaspoon of pressed oil is a different material and its thymoquinone content is not stated. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/20616418/" target="_blank" rel="noopener">Source 57</a></span></li>
+          <li><span class="topic">Fungi</span><span class="chip none">Lab</span><span class="finding">Black seed and thymoquinone acted against skin fungi in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/25442918/" target="_blank" rel="noopener">Source 58</a></span></li>
+          <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">Thymoquinone blocked bacterial biofilm formation in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/21489272/" target="_blank" rel="noopener">Source 59</a></span></li>
+        </ul>
+      </div>
+      <div class="rcard">
+        <h3>Turmeric (curcumin)</h3>
+        <ul class="rlist">
+          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Review of mouse studies: curcumin reduced malaria parasites in mice. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/35293297/" target="_blank" rel="noopener">Source 60</a></span></li>
+          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Turmeric and ginger extracts reduced <i>Giardia</i> in lab tests and in infected animals, with ginger the more effective of the two. Both were dichloromethane extracts, made with a lab solvent, not ground spice. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26984104/" target="_blank" rel="noopener">Source 61</a></span></li>
+          <li><span class="topic">Viruses</span><span class="chip none">Lab</span><span class="finding">Curcumin blocked the COVID-19 virus in cell cultures. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/34833991/" target="_blank" rel="noopener">Source 62</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">A curcumin-based one-week therapy failed to clear <i>H. pylori</i> in people. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/17493004/" target="_blank" rel="noopener">Source 63</a></span></li>
+          <li><span class="topic">Fungi</span><span class="chip none">Lab</span><span class="finding">Turmeric extract acted against <i>Candida</i> yeast and its biofilms in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/42409910/" target="_blank" rel="noopener">Source 64</a></span></li>
+          <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">Curcumin blocked biofilm formation by urinary-tract bacteria in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/24262582/" target="_blank" rel="noopener">Source 65</a></span></li>
+        </ul>
+      </div>
+      <div class="rcard">
+        <h3>Ginger</h3>
+        <ul class="rlist">
+          <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Mice with <i>Giardia</i>: ginger extract cut cyst and trophozoite counts and improved the gut lining, and it beat turmeric in the same study, both in the dish and in the mice. It was a dichloromethane extract, made with a lab solvent, not ground ginger. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26984104/" target="_blank" rel="noopener">Source 61</a></span></li>
+      <li><span class="topic">Parasites</span><span class="chip near">Animal</span><span class="finding">Ginger reduced schistosome worm infection in mice. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/21327992/" target="_blank" rel="noopener">Source 66</a></span></li>
+          <li><span class="topic">Viruses</span><span class="chip none">Lab</span><span class="finding">Fresh ginger (not dried) blocked RSV, a cold-like virus, in human airway cells. Dried ginger, used in this protocol, did not work as well. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/23123794/" target="_blank" rel="noopener">Source 67</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Ginger extract lowered <i>H. pylori</i> levels in infected gerbils. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/20376296/" target="_blank" rel="noopener">Source 68</a></span></li>
+          <li><span class="topic">Fungi</span><span class="chip none">Lab</span><span class="finding">Gingerols blocked <i>Candida</i> growth and biofilms in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/30211127/" target="_blank" rel="noopener">Source 69</a></span></li>
+          <li><span class="topic">Biofilm</span><span class="chip none">Lab</span><span class="finding">Ginger extract blocked <i>Pseudomonas</i> biofilm formation in lab tests. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/24086697" target="_blank" rel="noopener">Source 70</a></span></li>
+        </ul>
+      </div>
+      <h3 class="rgroup">Researched, not in the protocol</h3>
+      <div class="rcard">
+        <h3>Lactobacillus plantarum (researched, removed)</h3>
+        <p class="note">Taken out of the protocol, where it was 1 capsule with lunch for up to 12 weeks. For 299v, the strain this page recommended, the randomised trial was negative and the supporting evidence is observational; its best results come from a different strain (HEAL9) taken with a second strain. <i>S. boulardii</i> now stands alone rather than being replaced. Kept here with its amounts and limits so it can be put back. <span class="cite">Sources 122, 124, 127</span></p>
+        <ul class="rlist">
+          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">272 healthy adults took <i>L. plantarum</i> HEAL9 with a second strain for 12 weeks: fewer caught colds (55% vs 67%), and cold days dropped from 8.6 to 6.2. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/20803023/" target="_blank" rel="noopener">Source 122</a></span></li>
+          <li><span class="topic">Viruses</span><span class="chip ok">Human</span><span class="finding">Cochrane review of 23 trials (6,950 people), including <i>L. plantarum</i>: probiotics meant about 24% fewer people got colds, and colds were about a day shorter. <a class="src" href="https://www.cochrane.org/CD006895/ARI_probiotics-preventing-acute-upper-respiratory-tract-infections" target="_blank" rel="noopener">Source 123</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">High-risk hospital patients taking <i>L. plantarum</i> 299v during antibiotics had far fewer <i>C. difficile</i> infections (0.11% vs 1.21% the year before). This compared two years; it was not a randomized trial. <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4690078/" target="_blank" rel="noopener">Source 124</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip ok">Human</span><span class="finding">438 children on antibiotics: <i>L. plantarum</i> 299v did not reduce diarrhea (2.8% vs 4.1%). <a class="src" href="https://clinicaltrials.gov/study/NCT01940913" target="_blank" rel="noopener">Source 125</a></span></li>
+          <li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Mice given <i>L. plantarum</i> (strain ZFM4) by mouth had less <i>H. pylori</i>. It worked better when given before infection than after. <a class="src" href="https://frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2023.1320819/full" target="_blank" rel="noopener">Source 126</a></span></li>
         </ul>
       </div>
       <div class="rcard">

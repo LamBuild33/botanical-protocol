@@ -214,11 +214,21 @@ them; edit `protocol-v2.html` and run `scripts-v2/build.sh`.**
 
 ## Pending decisions and tasks
 
-- **Regroup the v2 research section by evidence**, with an intro line explaining
-  the groups. **The group labels are the user's call.** Proposed plain
-  descriptions: *Human evidence in the gut* / *Animal evidence only* / *Evidence
-  by another route* / *There for absorption, not germs* / *Human evidence, but
-  not against germs* / *Lab evidence only*.
+- **v2 research section regrouped by evidence — done (2026-12-20).** User kept the
+  proposed labels: *Human evidence in the gut* (berberine, cranberry, S. boulardii,
+  papaya, pumpkin) / *Animal evidence only* (clove, thyme, olive leaf, Ceylon
+  cinnamon, fennel, peppermint, pomegranate) / *Evidence by another route*
+  (oregano, propolis) / *Human evidence, but not against germs* (garlic, black
+  seed, turmeric, ginger) / *Researched, not in the protocol* (the 7 note cards).
+  **"Lab evidence only" dropped** — user: weak without at least animal evidence.
+  Cranberry stays in group 1, garlic in group 4, by the user's choice. Card text
+  byte-identical; only order, `<h3 class="rgroup">` headings, `.rgroup` CSS and one
+  intro paragraph were added.
+- **NEXT: research cards for group 5, *There for absorption, not germs*** — black
+  pepper, sunflower lecithin, the oil. **One item at a time; sourced findings only.**
+  Add the group heading and the intro line's mention of it when the first card goes in.
+- **THEN: re-evaluate sage** — it has animal gut-worm evidence (80% adult worms) but
+  **no card in the research section**; only a Menopause card under benefits.
 - ***L. reuteri*** — verify, then write a "researched, not added" card stating it
   was set aside because five other items already aim at *H. pylori*. The user:
   *"LGG but we can keep reuteri as a note."*
