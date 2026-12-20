@@ -8,15 +8,28 @@ construction. **This file applies the same test to animal studies.**
 and **did it work?** Injected studies, topical studies, and blood-stage or
 lung-stage targets are excluded or marked.
 
+> **Correction, 2026-12-20.** The first version of this file sorted Tier A on
+> *"comparator beaten or matched."* **That bar was mine; the user never set it,
+> and it was the wrong one.** The standing instruction has always been to record
+> **whether it worked**, the dose and the route, and to mark negatives — and the
+> phase-2 brief asked for **"more positives in animals and human studies."**
+> Measuring a crude plant preparation against a purified pharmaceutical at an
+> optimised dose stacks the deck: **a 79.4% worm reduction is a positive,
+> effective result whether or not albendazole reached 94.2%.** The tiers below
+> are re-cut on **size and reliability of the positive result**. Comparator
+> figures are still recorded, as rule 3 requires — they no longer set the tier.
+
 **Why this matters as a separate cut:** most of the page's items have no human
 gut data at all. For twelve of them, animal work is the only in-vivo evidence
 there is. Ranking it separately shows what the page is actually resting on.
 
 ---
 
-## Tier A — oral, gut target, strong effect, comparator beaten or matched
+## Tier A — oral, gut target, large positive against an untreated control
 
-**Three items, and they are not the three that lead the human ranking.**
+**Eight items. That is most of the page, and it is the honest answer: the page is
+not full of items with nothing behind them — it is full of items with a solid
+animal positive and no human confirmation.** Ordered by effect size.
 
 ### 1. Pomegranate peel — the most animal gut evidence of anything on the page
 
@@ -69,20 +82,65 @@ against **½ tsp of seed in a cup**.
 *Reporting flaw recorded: the Trichinella paper's mouse counts don't add up
 (abstract says 70 in six groups; design describes 10 per subgroup).*
 
+### 4. Garlic — the single largest animal gut result on the page
+
+**Gerbils, *Giardia*: allicin eliminated the organisms entirely**, with electron
+microscopy showing destroyed parasite membranes; hamsters also used. Lab IC50 for
+whole garlic extract against *Giardia*, 0.3 mg/mL.
+
+**Complete elimination is the strongest positive any item here reports.** The
+human non-transfer is a separate and important fact — it is kept below as its own
+finding — **but it does not make the animal result a smaller animal result.**
+
+### 5. Pumpkin seeds — two species, both large
+
+**Piglets: 97.5% fewer nodular worms** (Source 141). **Mice: 38–80% fewer
+roundworms, dose-dependent** (Source 142). *Caveats recorded: Source 142 used
+*C. pepo* hot-water, cold-water and ethanol extracts at **g/kg**, and the same
+paper notes the human reputation belongs to *C. moschata* or *C. maxima*. The
+page cites EMA's own **negative** to make a species-non-transfer point against
+its own item.*
+
+### 6. Olive leaf extract — the pinworm study
+
+**Mice, *Aspiculuris tetraptera*, aqueous leaf extract (13% oleuropein) by oral
+gavage for 7 days, adult worms counted in the gastrointestinal tract: 92.19% at
+1,000 mg/kg, 70.03% at 250 mg/kg.** *(Verified 2026-12-19. Two caveats the page
+omits: the series is **not ordered by dose** — 250 mg/kg beat the 500 mg/kg arm's
+63.18% — and **21 of about 91 mice, roughly 23%, died during oral
+administration**. See `verification-peppermint-oliveleaf.md`.)*
+
+### 7. Thyme — two oral gut studies
+
+**Mice, *Trichinella*, 500 mg/kg ethanol extract by mouth: 79.4% fewer adult
+worms in the intestine** (6.4 ± 1.5 against 31.0 ± 1.6 in controls); **71.3%
+fewer muscle larvae at 1,000 mg/kg.** Plus **Source 112 — thymol by mouth
+protected mice from lethal *Salmonella***. *Each dose tested once, no
+dose-response arm. See `thyme-attia-2015.md`.*
+
+### 8. Clove — and one find the page should not lose
+
+**Mice, *Cryptosporidium*, 33 mg/kg clove oil once daily for 8 days: 74.65%
+oocyst reduction.** Plus **eugenol by mouth against schistosomes**, and —
+**Source 53 — clove by mouth protected mice from oral *and gut* *Candida*.**
+
+**That last one is close to the only swallowed animal evidence against gut fungi
+anywhere in this audit.** One study, already carded, **and it should survive a
+trim.**
+
 ---
 
-## Tier B — oral, gut target, positive but materially caveated
+## Tier B — oral, gut target, positive but smaller or partial
 
 | Item | The result | The caveat |
 |---|---|---|
-| **Pumpkin seeds** | **Piglets 97.5% fewer nodular worms**; mice 38–80% fewer roundworms, dose-dependent | Extracts at **g/kg**; and the page cites its own **negative** on species non-transfer |
-| **Garlic** | **Gerbils: allicin eliminated *Giardia* entirely**, electron microscopy showing destroyed membranes | **See the lesson below — this did not transfer to people** |
-| **Ceylon cinnamon** | 5 animal parasite studies incl. a 2025 pinworm study vs albendazole; mice fed cinnamon oil showed **decreased *Helicobacter*** | **Gut-flora composition, not clearance**; page's own caveat that these were concentrated extracts is correct |
-| **Clove** | Mice *Cryptosporidium*, **33 mg/kg oral, 74.65% oocyst reduction**; eugenol oral for schistosomes; **Source 53 — clove by mouth protected mice from oral *and gut* *Candida*** | **The 74.65% was last place** — see below |
-| **Thyme** *(top of tier, upgraded 2026-12-20)* | **Two** oral gut studies: thymol by mouth against lethal *Salmonella*, **plus Attia 2015 — 79.4% fewer adult worms in the intestine at 500 mg/kg oral** | **Matched no comparator** (albendazole 94.2%). **Sage got the same adult reduction at half the dose** — see `thyme-attia-2015.md` |
+| **Peppermint oil** | ***Anisakis*, rats: no larvae attached to the digestive tract and no lesions, P < 0.001** | Acute, accidental infection — the larvae never establish. Sheep study 46.04% at day 14, **but one of two farms was not significant**, and the route was **into the rumen** |
+| **Ceylon cinnamon** | 5 animal parasite studies incl. a 2025 pinworm study; mice fed cinnamon oil showed **decreased *Helicobacter*** | **Flora composition, not clearance**; page's own caveat that these were concentrated extracts is correct |
+| **Papaya seeds** | Rats | **The one case where animal → human held** |
 | **Black seed oil** | ***Schistosoma mansoni* in mice, orally administered oil** — right form, right route | Blood fluke, not a lumen organism |
 | **Ginger / turmeric** | A **shared** *Giardia* animal paper (Source 61); ginger gerbils for *H. pylori* (Source 68) | Turmeric's other animal work is **malaria — blood stage, not gut**. Source 61 is **credited only on turmeric's card** |
-| **Papaya seeds** | Rats | **The one case where animal → human held** |
+| **Probiotics** | ***S. boulardii*** hamsters (oral, live); ***L. plantarum*** mice (oral) | Real oral gut positives, **dwarfed by each strain's own human data** |
+| **Black pepper** | **1 swallowed parasite positive** | **Negative as antibacterial monotherapy** |
 
 ---
 
@@ -96,12 +154,8 @@ against **½ tsp of seed in a cup**.
 - **Propolis** — ~12 animal parasite studies, **many of them negative**.
 - **Oregano oil** — 3 animal fungal studies, one swallowed and systemic;
   antibacterial animal work **injected, and alongside an antibiotic**.
-- **Black pepper** — one swallowed parasite positive, but **negative as
-  antibacterial monotherapy**.
 - **Cayenne** — one swallowed parasite study weakly reported; **one in-vivo
   antibacterial negative**.
-- **Probiotics** — *S. boulardii* hamsters (oral, live); *L. plantarum* mice
-  (oral). Both real, both dwarfed by their own human data.
 - **Peppermint oil** — **verified 2026-12-19, and the reason for Tier C changed.**
   Of its four animal parasite studies only **one is a clean oral gut result**
   (*Anisakis* in rats, 2014, and anisakiasis is an acute accidental infection in
@@ -133,8 +187,10 @@ against **½ tsp of seed in a cup**.
 | Pomegranate peel | mid (one unverifiable trial) | **1st** |
 | Fennel | **bottom** | **2nd** |
 | Sage | bottom | **3rd** |
+| Garlic | near-null in humans (40%→43%) | **Tier A — complete elimination** |
+| Thyme | none | **Tier A** |
 | Berberine | **2nd** | **Tier C — wrong route** |
-| *S. boulardii* | **1st** | Tier C |
+| *S. boulardii* | **1st** | Tier B |
 
 **An item's rank depends entirely on which evidence you count.** A page that
 shows only one tier of chips cannot convey this, and a reader scanning chips
@@ -177,21 +233,34 @@ mg/kg by 12.3, rat by 6.2 — Reagan-Shaw**), for a 70 kg adult:
 not a demonstrated human dose, and **none of these preparations is what the page
 uses.** Fennel's is ½ tsp of seed; sage's is ground leaf.
 
-### 5. Clove's headline number is a warning, not a win
+### 5. Clove's 74.65% in context — recorded, not used to demote it
 
-74.65% oocyst reduction reads well alone. **In its own study it came last, and
-significantly so (P<0.0001):** zinc 98.3%, *Lactobacillus acidophilus* 95.77%,
-dill seed oil 95.77%, nitazoxanide 91.55%, **clove 74.65%**.
+**Clove's result is a positive and it stays in Tier A.** But rule 3 requires the
+rest of the study to be recorded, and it is informative: **clove came last among
+the treated arms, significantly so (P<0.0001)** — zinc 98.3%, *Lactobacillus
+acidophilus* 95.77%, dill seed oil 95.77%, nitazoxanide 91.55%, **clove 74.65%**.
 
-**Plain zinc and a probiotic both beat it.** The page carries clove *and* a
-probiotic — and this study says the probiotic was the better of the two.
+**The useful point is not that clove is weak — it is that a probiotic and plain
+zinc both cleared more in the same experiment.** The page carries clove *and* a
+probiotic, so **this is a within-page comparison, not a plant-versus-drug one**,
+and it is worth knowing when deciding what each item is there to do.
 
-### 6. One rare find worth keeping
+### 6. The same-model comparisons are the useful ones
 
-**Clove Source 53 — clove by mouth protected mice from oral *and gut* *Candida*.**
-Across 23 items and five targets, **swallowed animal evidence against gut fungi
-is almost absent.** This is it. It is one study and the page already cards it,
-but it should not be lost in a trim.
+**Comparing a plant to a pharmaceutical says little — the drug is purified and
+dose-optimised. Comparing two of this page's own items in the same experiment
+says a lot.** Three such comparisons now exist:
+
+- ***Cryptosporidium* in mice:** a **probiotic (95.77%) cleared more than clove
+  (74.65%)**.
+- ***Cryptosporidium* in mice, separately:** **garlic outperformed pomegranate**,
+  and the page already carries that contradiction honestly (Source 159).
+- ***Trichinella* in mice:** **sage reached 80% adult-worm reduction at 250 mg/kg;
+  thyme reached 79.4% at 500 mg/kg** — the same result at half the dose, in
+  closely comparable designs.
+
+**These are the figures that actually discriminate between items the page already
+carries.**
 
 ---
 
