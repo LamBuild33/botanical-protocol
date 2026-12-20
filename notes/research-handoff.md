@@ -224,9 +224,51 @@ them; edit `protocol-v2.html` and run `scripts-v2/build.sh`.**
   Cranberry stays in group 1, garlic in group 4, by the user's choice. Card text
   byte-identical; only order, `<h3 class="rgroup">` headings, `.rgroup` CSS and one
   intro paragraph were added.
-- **NEXT: research cards for group 5, *There for absorption, not germs*** — black
-  pepper, sunflower lecithin, the oil. **One item at a time; sourced findings only.**
-  Add the group heading and the intro line's mention of it when the first card goes in.
+- **Group 5 *There for absorption, not germs* opened; black pepper card added
+  (2026-12-20).** New sources **237-241**; sources label updated 236 -> 241. New
+  topic label **Absorption** (non-germ, per the Group C "no germ chips" decision).
+  Card carries no germ chips and opens by saying no human study has tested black
+  pepper against any of the five targets.
+
+  **The curcumin finding is the substantive one, and it cuts against the page.**
+  - **Shoba 1998 (Source 237)** is the origin of the 2000% figure: human volunteers,
+    2 g curcumin +/- 20 mg piperine. **Curcumin alone was undetectable or very low,
+    so the percentage divides by near-zero.** The same paper's rat arm: 154%.
+    (Secondary reporting says n=8 and that a co-author held the BioPerine patent;
+    **neither was confirmed in the primary, so neither is on the page.**)
+  - **iScience 2025 (Source 238)** - open-label crossover, nine healthy men,
+    2,400 mg curcumin +/- 20 mg piperine: **no increase in unconjugated or total
+    plasma curcumin.**
+  - **UK COT, COT/2024/07, 9 Dec 2024 (Source 239)** - official statement:
+    the piperine bioavailability claim is "questionable with high uncertainty",
+    very limited scientific evidence; 10 of 15 supplements surveyed contained
+    piperine. **COT is on this handoff's preferred-regulator list**, and the page
+    already cites a different COT statement (ginger) as Source 29.
+  - **Berberine holds up, in rats (Source 240):** piperine raised berberine's
+    relative bioavailability **13.68x**, but **lowered conessine to 0.42x** in the
+    same study. Berberine alone: 0.5% absolute bioavailability.
+  - **The mechanism is real (Source 241):** piperine inhibits human P-glycoprotein
+    and CYP3A4 in Caco-2 cells and human liver microsomes. **Direction sound,
+    magnitude for curcumin unsettled.**
+
+- **NEXT (user approved in principle, not yet done): soften three existing lines
+  that state the curcumin boost as fact.** They conflict with Source 239.
+  1. Turmeric calculator note - "Black pepper raises how much curcumin is absorbed..."
+  2. Limits table, turmeric row - "black pepper boosts absorption, so this limit may
+     need to be lower when they're combined"
+  3. Limits table, pepper row - "normal food amount; boosts turmeric absorption"
+
+  **Source 31 (BfR) says piperine raises curcumin absorption; Source 239 (COT, more
+  recent) says the claim is questionable. Two regulators genuinely disagree - do not
+  silently resolve it.** **Lower the certainty, keep the caution:** COT itself treats
+  possible enhanced absorption as a safety consideration (it doubts the curcumin ADI
+  fits supplements *because* most contain piperine). **Weakening the safety warning
+  because the benefit claim weakened would be backwards.** Each line lives twice (JS
+  + baked output); `scripts-v2/build.sh` now regenerates the baked copy.
+
+- **THEN: remaining group 5 cards** - sunflower lecithin, then the oil. One at a
+  time. Lecithin's on-point evidence is the eugenol/carvacrol synergy vs *E. coli*;
+  the oil may have nothing citable and that is a finding worth stating.
 - **THEN: re-evaluate sage** — it has animal gut-worm evidence (80% adult worms) but
   **no card in the research section**; only a Menopause card under benefits.
 - ***L. reuteri*** — verify, then write a "researched, not added" card stating it
