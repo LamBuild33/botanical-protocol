@@ -79,7 +79,7 @@ against **½ tsp of seed in a cup**.
 | **Garlic** | **Gerbils: allicin eliminated *Giardia* entirely**, electron microscopy showing destroyed membranes | **See the lesson below — this did not transfer to people** |
 | **Ceylon cinnamon** | 5 animal parasite studies incl. a 2025 pinworm study vs albendazole; mice fed cinnamon oil showed **decreased *Helicobacter*** | **Gut-flora composition, not clearance**; page's own caveat that these were concentrated extracts is correct |
 | **Clove** | Mice *Cryptosporidium*, **33 mg/kg oral, 74.65% oocyst reduction**; eugenol oral for schistosomes; **Source 53 — clove by mouth protected mice from oral *and gut* *Candida*** | **The 74.65% was last place** — see below |
-| **Thyme** | **Thymol by mouth protected mice from lethal *Salmonella*** | Page's own caveat — doses far exceed the thymol in ¾ tsp — is accurate |
+| **Thyme** *(top of tier, upgraded 2026-12-20)* | **Two** oral gut studies: thymol by mouth against lethal *Salmonella*, **plus Attia 2015 — 79.4% fewer adult worms in the intestine at 500 mg/kg oral** | **Matched no comparator** (albendazole 94.2%). **Sage got the same adult reduction at half the dose** — see `thyme-attia-2015.md` |
 | **Black seed oil** | ***Schistosoma mansoni* in mice, orally administered oil** — right form, right route | Blood fluke, not a lumen organism |
 | **Ginger / turmeric** | A **shared** *Giardia* animal paper (Source 61); ginger gerbils for *H. pylori* (Source 68) | Turmeric's other animal work is **malaria — blood stage, not gut**. Source 61 is **credited only on turmeric's card** |
 | **Papaya seeds** | Rats | **The one case where animal → human held** |
@@ -207,6 +207,12 @@ but it should not be lost in a trim.
 - **Source 165's in vivo dose, route and percentages are still unverifiable**
   (Vet Parasitol 2026;342:110663, paywalled). Its abstract's claim that peppermint
   oil beat albendazole against invasive and encapsulated larvae is all there is.
+- ~~**Attia 2015 (myrrh and thyme, *Trichinella*) — figures unattributable from
+  the snippet.**~~ **Closed 2026-12-20.** Read in full; **the snippet had conflated
+  the two herbs.** Thyme's figures are **79.4% adults / 71.3% larvae**; the
+  90.9%/79.6% pair is myrrh's, and 90.9% is albendazole's larval figure. **Thyme
+  moves to the top of Tier B**, and **sage beat it per milligram in the closest
+  available comparison.** See `thyme-attia-2015.md`.
 - **Source 61 (turmeric and ginger, *Giardia* in animals) is credited only on
   turmeric's card.** Ginger's card has an equal claim to it.
 - Pomegranate's **Animal bacteria chip is well supported on Mayyas alone** and
