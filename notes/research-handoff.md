@@ -1,7 +1,70 @@
 # Research handoff — Botanical Protocol
 
-Rewritten 2026-12-20. **Read this first.** It supersedes the 2026-12-18 version,
-kept as `notes/research-handoff-2026-12-18.md` for the wormwood audit detail.
+**Read this first, top to bottom.** Restructured 2026-12-23: current state and
+open work are at the top, finished work is in the changelog at the bottom. Before
+this it was append-only, so corrections sat hundreds of lines after the claims
+they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
+`notes/research-handoff-2026-12-18.md`, kept for the wormwood audit detail.
+
+## State as of 2026-12-23 — read this before touching anything
+
+| | |
+|---|---|
+| Working branch | `new-additions`, HEAD `91fb29d` |
+| `origin/main` | `f0317f4` |
+| Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
+| v2 | **live** at `…/botanical-protocol/v2/`, large text only |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **271** |
+| Chips in v2 | ok 70 · near 74 · none 67 |
+
+### The one hard constraint
+**The original live pages must not change.** The user: *"as long as I keep the
+oriignla page untouched you can go ahead."* They have **settled** that the
+original stays exactly as published — activated charcoal and all. This is a
+decision, **not an open defect**: do not offer to "fix" it.
+
+Check it with **`./scripts-v2/check-live-pages.sh`**. Nothing else.
+
+### Traps that have already caught someone
+
+1. **Do not use commit `40491cd` as a frozen-file baseline.** It is the v2 fork
+   point and is *already on the branch*. `git diff 40491cd -- index.html` compares
+   the published state to **your working tree**, which legitimately differs — the
+   branch carries an unpublished December rebuild of those two files. On
+   2026-12-23 that command printed two filenames under the label "(empty = live
+   pages untouched)" twice before anyone read the output. Use the script, which
+   compares two commits and exits non-zero.
+2. **Tabs are keyed to top-level section ids** — `start`, `doses`, `buy`,
+   `instructions`, `cautions`, `more`. A new top-level `<section>` whose id
+   matches none of them is **never hidden** and renders on all six tabs. Nest new
+   sections inside one of those six. Cross-tab `href="#…"` links do not switch
+   tabs; use plain text.
+3. **Check scripts are the likelier suspect**, and the citation formats below are
+   why. Three false alarms on 2026-12-20, one on 2026-12-23.
+4. **Verify against the repo, not against recall.** Both 2026-12-23 errors were
+   confident statements from memory: a baseline commit, and six "missing" safety
+   items of which three were already on the page.
+
+### Open items, in the order I would take them
+
+1. **Dose sweep, continued.** Done: berberine (split 500 mg x2), pumpkin seed
+   (ground, moved to the morning smoothie). **Remaining: sage, lecithin, black
+   pepper, garlic, turmeric, cranberry** (cranberry expected to confirm, not change).
+2. **Sage/thujone** — the two thujone entries below. Blocks the wormwood decision.
+3. **Papaya seed discrepancy.** The page credits a **Kenyan** trial, 10 g/day for
+   ~8 weeks. The trial found is **Nigerian** (Okeniyi, 60 children, 20 mL elixir,
+   7 days). One is wrong. Unresolved against Source 135.
+4. **Soursop note** — decided (exclude: annonacin neurotoxicity, EFSA 2020), not
+   yet written to the page.
+5. **Contamination, page-wide.** Lead and heavy metals appear once, under turmeric.
+6. **Black pepper germ card** — evidence on all five targets exists and is audited;
+   the page is silent, because group 5 carries no germ chips. Needs the heading
+   renamed if that changes.
+7. **Olive leaf + antibiotics** — claim found only on a secondary clinical site.
+   Needs a primary source before it goes on the page.
+8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
+   prose-only while the other eight have bulleted findings. Three sage parasite
+   studies confirmed but not carded.
 
 ## Where the work stands
 
@@ -132,12 +195,12 @@ Forcing them to match would be an error.**
 
 ### Regression baseline — reproduce these before trusting any new check
 
-Verified at commit `cf92631`:
+Verified at commit `91fb29d` (2026-12-23):
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | 236 |
-| Distinct sources cited | **224** | **236** |
+| Sources listed | 224 | **271** |
+| Distinct sources cited | **224** | **271** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
@@ -152,9 +215,7 @@ A check that contradicts any of these is wrong until proven otherwise.
   20/20 brackets, backticks even.
 - Citation integrity, per the formats above.
 - Chip counts before and after.
-- `git diff --stat <base> HEAD -- src/protocol.html index.html large-text.html scripts/`
-  must be **empty** — v2 work must not touch the frozen page.
-- `git ls-remote origin main` must still be `9cb31197a837`.
+- **`./scripts-v2/check-live-pages.sh` must print OK.** Never hand-roll this check.
 - **Write nothing partial.** Assert every anchor is unique *before* writing, and
   compute trailing whitespace from the file rather than hardcoding it. Two
   failures were caught this way and wrote nothing.
@@ -174,7 +235,7 @@ cinnamon, sage, thyme, fennel, lecithin, coconut, blackseed, olive, peppermint,
 garlic, berberine, oregano, propolis, papaya, pomegranate, sboulardii, pumpkin,
 cranberry.
 
-Chips: ok 64, near 71, none 60.
+Chips in v2: ok 70, near 74, none 67. See the state table for the current count.
 
 **Removing an item means editing five zones:** static HTML, `<!--pre:limits-->`,
 `<!--pre:list-->`, `<!--pre:serving-->`, and the calculator `<script>`. The
@@ -199,7 +260,7 @@ pages at a **separate address, large-text only**.
   frozen-files check stays clean.
 - No tabs version is built for v2 (the jump/tabs intermediates are made in
   `build/v2/` but only the large-text one is published).
-- Not live until `new-additions` is merged to `main`, which needs the user's approval.
+- **Now live** (merged 2026-12-21) at `…/botanical-protocol/v2/`.
 
 **The first machine build of v2 corrected two hand-edit misses** that the
 baseline did not cover (it checked limits table and panels only):
@@ -212,7 +273,127 @@ baseline did not cover (it checked limits table and panels only):
 **From now on v2's `<!--pre:…-->` blocks are machine-made — do not hand-edit
 them; edit `protocol-v2.html` and run `scripts-v2/build.sh`.**
 
-## Pending decisions and tasks
+## Open research ends
+
+Source 111 (Kara 2023) primary unread; lactoferrin; the unverified 56%
+broccoli-sprout figure; the other two Ranasinghe RCTs; Okeniyi 2007;
+*P. longum* 1979; nutmeg myristicin; lemongrass; tannins and iron; peppermint rat
+lesions at 10–100 mg/kg/day; whether FDA's ground-cinnamon lead alert bears on
+Ceylon cinnamon; chromium, the other half of lead chromate; and the ginger lead —
+the only extract effective against both *Cryptosporidium* and *Giardia* in vivo.
+
+## Findings worth not rediscovering
+
+- **Garlic** has the strongest animal gut result on the page (complete *Giardia*
+  elimination in gerbils) and the clearest human non-transfer: allicin is
+  undetectable in human blood, urine and stool, and alliinase dies below pH 3.5.
+- **Route pattern across all five targets:** parasites → topical or injected;
+  bacteria → adjunct only; fungi → mouth or skin; viruses → respiratory;
+  biofilms → dental plaque. **Every human biofilm result on this page is dental.**
+- **Olive oil** served as the vehicle/negative control in Manohar 2001 (verified,
+  PMID 11855736). **It was NOT "the page's own oregano study" - the page never
+  cited it until v2 added it as Source 247 on the oil card.** The oregano card's
+  Fungi finding is Source 42, a different study. Verdict: do not add olive oil as
+  an item.
+- The page mentions lead, heavy metals, contamination and adulteration **zero
+  times** outside the turmeric note added in `f8a7dab`. A page-wide gap.
+- **Garlic's 40% → 43%** is 12/30 versus 13/30 — one person in thirty. Not a
+  failure; not yet confirmed either.
+
+## Decisions already locked
+
+Removed from the protocol, kept as note cards, restorable from `notes/parked/`:
+colloidal silver, activated charcoal. **Cranberry has been returned to v2.**
+
+Declined, no note added: bentonite clay, NAC, a caraway note, swapping in ajwain.
+Verified and declined: olive oil, mastic gum (now a card), LGG.
+
+Daily structure stays as it is. No 2-weeks-on, 2-weeks-off cycling.
+
+Note cards on v2: ajwain, eucalyptus oil, onion and coconut, colloidal silver,
+activated charcoal, cayenne, *L. plantarum*, mastic gum.
+
+## Repo mechanics
+
+- All edits on branch `new-additions`, pushed. See the state table at the top for
+  current commits. `main` has been merged to **publish v2 only**; the two live
+  page files were restored afterwards by `f0317f4` and must stay that way.
+- After a merge, two Claude artifacts need republishing: tabs
+  `FxoxDM2hi34RgQvnJuQZwf`, large text `W2EPUe9pQ1b8DfUCyWCyLS`.
+- v2: `bash scripts-v2/build.sh` → `v2/index.html` (large text only).
+- Build with `bash scripts/build.sh` — prerender.js (Playwright bakes JS output
+  into the `<!--pre:…-->` markers), then build_pages.py, then wraps into
+  index.html and large-text.html. **`scripts/` builds the frozen original only and is not run.**
+- Every string in the JS appears twice: once in the JS, once in the baked output.
+- The Sources `<ol>` is **numbered by position**, so deleting an entry renumbers
+  every later citation — including 59 source numbers inside the calculator
+  JavaScript. **Append new sources at the end; never delete one.** This is why
+  removed items become cards rather than deletions.
+- Parked items keep their original source numbers.
+- Restore a parked item with
+  `git apply -R --3way notes/parked/<item>-removal.patch`, then rebuild. The
+  cranberry patch applies cleanly; silver and charcoal leave conflicts to fix by
+  hand, per `notes/parked/README.md`.
+
+### Reading the file
+
+- The page uses **curly apostrophes** and `<i>` tags around species names inside
+  findings. A flattened terminal read strips them, which has caused four
+  transcription mismatches. Read the raw bytes before matching.
+- **Three `<ol>` elements exist.** The sources list is the one with the most
+  `<li>`, not the first — a naive regex matches a 6-item steplist.
+- A base64 JPEG sits on one line. Filter with `awk 'length($0) < 3000'`.
+- `</li>\n    </ol>` is **not** unique. Anchor on the last entry's text.
+
+### Research card format
+
+```html
+<li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Plain-language finding. <a class="src" href="URL" target="_blank" rel="noopener">Source N</a></span></li>
+```
+
+Chip tiers: `chip ok` → Human, `chip near` → Animal, `chip none` → Lab or "No
+human study". Other labels in use: "Case reports", "No human study".
+
+Germ topics: Parasites, Bacteria, Viruses, Biofilm, Fungi. Non-germ topics also
+in use, so do not assume the list is only those five: Blood sugar, Safety,
+Inflammation, Liver, Joint pain, Cholesterol, Blood pressure, Menopause,
+Endotoxin, Period pain, Nausea, Memory, Hormones, Cough, Colds, Benefit,
+Die-off, Approved use.
+
+### The "researched, removed" / "researched, not added" card pattern
+
+House style for anything taken out or considered and declined. Keeps the sources
+cited, avoids renumbering, and allows recovery in one edit.
+
+```html
+<div class="rcard">
+  <h3>NAME (researched, not added)</h3>
+  <p class="note">Not in the protocol. REASON. <span class="cite">Sources A, B</span></p>
+  <ul class="rlist"> … findings … </ul>
+</div>
+```
+
+The user on why these stay: *"I like that we keep it researched just in case we
+bring it back."*
+
+## Still open — the thujone questions
+
+- **OPEN, user's decision: the thujone question.** If thujone buys none of sage's
+  germ activity, sage pays a 2-week cap and a weight-based limit for nothing on the
+  five targets. Two readings in `per-target-audit.md` (line ~1855): drop it, or
+  move to a low-thujone species - but *S. lavandulifolia* is a **different species**
+  and **none of the S. officinalis evidence transfers** under rule 4.
+
+- **OPEN, blocks the wormwood decision: the EMA thujone figure conflicts in the
+  record.** Wormwood section says **3 mg/person/day**; page Source 5 says **6.0
+  mg/person/day, 2 weeks max**. The calculator puts 1/8 tsp sage at **0.87 mg
+  (range 0.12-2.5)** - against 3 mg the top of that range is most of the budget;
+  against 6 mg it is not. **Settle before answering wormwood.**
+
+## Changelog — decisions and page edits, oldest first
+
+Everything here is **done**. It is kept for the reasoning, not as a task list.
+Open work is in the state block at the top of this file.
 
 - **v2 research section regrouped by evidence — done (2026-12-20).** User kept the
   proposed labels: *Human evidence in the gut* (berberine, cranberry, S. boulardii,
@@ -371,128 +552,7 @@ them; edit `protocol-v2.html` and run `scripts-v2/build.sh`.**
     and camphor 8.8-25.0%, thujone minor). **Kept off the card by the user's
     choice: it bears on whether sage stays, not on what the card says.**
 
-- **OPEN, user's decision: the thujone question.** If thujone buys none of sage's
-  germ activity, sage pays a 2-week cap and a weight-based limit for nothing on the
-  five targets. Two readings in `per-target-audit.md` (line ~1855): drop it, or
-  move to a low-thujone species - but *S. lavandulifolia* is a **different species**
-  and **none of the S. officinalis evidence transfers** under rule 4.
-
-- **OPEN, blocks the wormwood decision: the EMA thujone figure conflicts in the
-  record.** Wormwood section says **3 mg/person/day**; page Source 5 says **6.0
-  mg/person/day, 2 weeks max**. The calculator puts 1/8 tsp sage at **0.87 mg
-  (range 0.12-2.5)** - against 3 mg the top of that range is most of the budget;
-  against 6 mg it is not. **Settle before answering wormwood.**
-
-- **OPEN, correction owed:** `olive-oil-audit.md` wrongly calls Manohar 2001 a
-  study "the page already cites". Fix on the next pass; it is now Source 247.
-
-## Open research ends
-
-Source 111 (Kara 2023) primary unread; lactoferrin; the unverified 56%
-broccoli-sprout figure; the other two Ranasinghe RCTs; Okeniyi 2007;
-*P. longum* 1979; nutmeg myristicin; lemongrass; tannins and iron; peppermint rat
-lesions at 10–100 mg/kg/day; whether FDA's ground-cinnamon lead alert bears on
-Ceylon cinnamon; chromium, the other half of lead chromate; and the ginger lead —
-the only extract effective against both *Cryptosporidium* and *Giardia* in vivo.
-
-## Findings worth not rediscovering
-
-- **Garlic** has the strongest animal gut result on the page (complete *Giardia*
-  elimination in gerbils) and the clearest human non-transfer: allicin is
-  undetectable in human blood, urine and stool, and alliinase dies below pH 3.5.
-- **Route pattern across all five targets:** parasites → topical or injected;
-  bacteria → adjunct only; fungi → mouth or skin; viruses → respiratory;
-  biofilms → dental plaque. **Every human biofilm result on this page is dental.**
-- **Olive oil** served as the vehicle/negative control in Manohar 2001 (verified,
-  PMID 11855736). **It was NOT "the page's own oregano study" - the page never
-  cited it until v2 added it as Source 247 on the oil card.** The oregano card's
-  Fungi finding is Source 42, a different study. Verdict: do not add olive oil as
-  an item.
-- The page mentions lead, heavy metals, contamination and adulteration **zero
-  times** outside the turmeric note added in `f8a7dab`. A page-wide gap.
-- **Garlic's 40% → 43%** is 12/30 versus 13/30 — one person in thirty. Not a
-  failure; not yet confirmed either.
-
-## Decisions already locked
-
-Removed from the protocol, kept as note cards, restorable from `notes/parked/`:
-colloidal silver, activated charcoal. **Cranberry has been returned to v2.**
-
-Declined, no note added: bentonite clay, NAC, a caraway note, swapping in ajwain.
-Verified and declined: olive oil, mastic gum (now a card), LGG.
-
-Daily structure stays as it is. No 2-weeks-on, 2-weeks-off cycling.
-
-Note cards on v2: ajwain, eucalyptus oil, onion and coconut, colloidal silver,
-activated charcoal, cayenne, *L. plantarum*, mastic gum.
-
-## Repo mechanics
-
-- All edits on branch `new-additions`, pushed. Base commit on main: `9cb3119`.
-  Branch point for this work: `e00d304`. HEAD at this rewrite: `cf92631`.
-- **`main` is untouched at `9cb31197a837` and must stay that way.** The live
-  GitHub Pages site still shows the old version. Do not merge or publish without
-  the user's explicit approval.
-- After a merge, two Claude artifacts need republishing: tabs
-  `FxoxDM2hi34RgQvnJuQZwf`, large text `W2EPUe9pQ1b8DfUCyWCyLS`.
-- v2: `bash scripts-v2/build.sh` → `v2/index.html` (large text only).
-- Build with `bash scripts/build.sh` — prerender.js (Playwright bakes JS output
-  into the `<!--pre:…-->` markers), then build_pages.py, then wraps into
-  index.html and large-text.html. **Currently protocol.html only; see open defect
-  2.**
-- Every string in the JS appears twice: once in the JS, once in the baked output.
-- The Sources `<ol>` is **numbered by position**, so deleting an entry renumbers
-  every later citation — including 59 source numbers inside the calculator
-  JavaScript. **Append new sources at the end; never delete one.** This is why
-  removed items become cards rather than deletions.
-- Parked items keep their original source numbers.
-- Restore a parked item with
-  `git apply -R --3way notes/parked/<item>-removal.patch`, then rebuild. The
-  cranberry patch applies cleanly; silver and charcoal leave conflicts to fix by
-  hand, per `notes/parked/README.md`.
-
-### Reading the file
-
-- The page uses **curly apostrophes** and `<i>` tags around species names inside
-  findings. A flattened terminal read strips them, which has caused four
-  transcription mismatches. Read the raw bytes before matching.
-- **Three `<ol>` elements exist.** The sources list is the one with the most
-  `<li>`, not the first — a naive regex matches a 6-item steplist.
-- A base64 JPEG sits on one line. Filter with `awk 'length($0) < 3000'`.
-- `</li>\n    </ol>` is **not** unique. Anchor on the last entry's text.
-
-### Research card format
-
-```html
-<li><span class="topic">Bacteria</span><span class="chip near">Animal</span><span class="finding">Plain-language finding. <a class="src" href="URL" target="_blank" rel="noopener">Source N</a></span></li>
-```
-
-Chip tiers: `chip ok` → Human, `chip near` → Animal, `chip none` → Lab or "No
-human study". Other labels in use: "Case reports", "No human study".
-
-Germ topics: Parasites, Bacteria, Viruses, Biofilm, Fungi. Non-germ topics also
-in use, so do not assume the list is only those five: Blood sugar, Safety,
-Inflammation, Liver, Joint pain, Cholesterol, Blood pressure, Menopause,
-Endotoxin, Period pain, Nausea, Memory, Hormones, Cough, Colds, Benefit,
-Die-off, Approved use.
-
-### The "researched, removed" / "researched, not added" card pattern
-
-House style for anything taken out or considered and declined. Keeps the sources
-cited, avoids renumbering, and allows recovery in one edit.
-
-```html
-<div class="rcard">
-  <h3>NAME (researched, not added)</h3>
-  <p class="note">Not in the protocol. REASON. <span class="cite">Sources A, B</span></p>
-  <ul class="rlist"> … findings … </ul>
-</div>
-```
-
-The user on why these stay: *"I like that we keep it researched just in case we
-bring it back."*
-
-## Tolerability section added to v2 (2026-12-23, commit ad55162)
+### Tolerability section added to v2 (2026-12-23, commit ad55162)
 
 New `<section id="tolerability">` on v2, placed between the daily routine and
 Cautions. 15 items, four columns: what people reported / how often / what to do.
@@ -524,7 +584,7 @@ injury at 500 mg/day (Source 262); cinnamon with a statin (Sources 269/270).
 
 Sources 256-271 added. Total now 271.
 
-## Pumpkin seeds: ground into the morning seed smoothie (2026-12-23)
+### Pumpkin seeds: ground into the morning seed smoothie (2026-12-23)
 
 User's own design. Pumpkin seeds move from lunch to the morning smoothie that
 already carries papaya seeds and pomegranate peel, ground rather than whole.
@@ -565,23 +625,8 @@ is the smoothie specifically: bitterness is the warning signal, and a sweet
 smoothie plus peppery papaya seeds masks it. A published case had a man go into
 distributive shock after a squash smoothie.
 
-## FIXED: tolerability section was visible on every tab
-Inserted yesterday as a top-level <section id="tolerability">. Tabs are keyed to
-TOP-LEVEL SECTION IDS (start/doses/buy/instructions/cautions/more), so a section
-whose id matches no tab is never hidden -- it rendered on all six. Now nested
-inside <section class="doses" id="doses">, h2 demoted to h3, and the #cautions
-link changed to plain text since cross-tab anchors do not switch tabs.
-**Rule for future sections: nest inside one of the six tab sections.**
-
-## FIXED: the frozen-file guard was wrong, and said so reassuringly
-`git diff <published> -- index.html large-text.html` compares the published
-commit to the WORKING TREE, which on new-additions always differs -- the branch
-carries the unpublished December rebuild. I printed "(empty = live pages
-untouched)" beneath non-empty output twice. The live pages were in fact fine:
-origin/main is identical to 9cb3119 (restored by f0317f4 after the merge).
-**Use scripts-v2/check-live-pages.sh.** It compares two commits, not the working
-tree, and exits non-zero rather than printing a reassurance.
-
-## SETTLED, not pending: the live-page mismatch
-The user has decided the original page stays frozen as published, charcoal and
-all. This is no longer an open item. v2 is where corrected content lives.
+- **Two bugs fixed (2026-12-23, commit `91fb29d`).** The tolerability section was
+  rendering on all six tabs, and the frozen-file guard was comparing the published
+  commit to the working tree and printing a false all-clear. Both are written up as
+  traps 1 and 2 in the state block at the top. `scripts-v2/check-live-pages.sh`
+  replaces the hand-rolled check.
