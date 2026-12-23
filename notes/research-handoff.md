@@ -491,3 +491,35 @@ cited, avoids renumbering, and allows recovery in one edit.
 
 The user on why these stay: *"I like that we keep it researched just in case we
 bring it back."*
+
+## Tolerability section added to v2 (2026-12-23, commit ad55162)
+
+New `<section id="tolerability">` on v2, placed between the daily routine and
+Cautions. 15 items, four columns: what people reported / how often / what to do.
+Table class is `ltable lttol` — it needs the `lttol` class or the large-text
+stacked view labels column 2 "Suggested", inherited from the amounts table.
+CSS rules for it are in `src/large-text.css` (~line 50).
+
+Framing, per the user's instruction that nausea matters as an adherence signal
+and must not stand in for safety: the lead paragraph states outright that this
+is NOT the safety section, that liver, bleeding and blood sugar give no warning
+feeling, and that "where no figure is given, nobody has published one; that
+means unmeasured, not zero."
+
+### Correction to my earlier "six missing safety items"
+I reported six gaps. Checking the Cautions block, **three were already covered**:
+- S. boulardii central line / immunocompromised — already present, verbatim
+- Fennel Apiaceae and mugwort cross-allergy — already in the Allergies list
+- Peppermint loose-oil-vs-coating — already in "Skip it or ask a doctor first"
+Genuinely new, and now added: clove in the blood-thinner list (eugenol blocks
+human platelet aggregation, Sources 267/268, INR 13.2 case); turmeric liver
+injury at 500 mg/day (Source 262); cinnamon with a statin (Sources 269/270).
+
+### Left off the page deliberately
+- **Olive leaf may inactivate antibiotics** — only source found was a secondary
+  clinical site, not primary. Needs a proper source before it goes on. OPEN.
+- Turmeric GI figures 11.3% vs 4.1%, and diarrhoea 18.5% vs 3.2%, were only
+  available via a commerce site quoting J Ethnopharmacol 2022. Not cited.
+  Replaced with what PMC13570692 and PMC12894154 directly support.
+
+Sources 256-271 added. Total now 271.
