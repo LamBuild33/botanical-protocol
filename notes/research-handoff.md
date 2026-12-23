@@ -25,6 +25,47 @@ decision, **not an open defect**: do not offer to "fix" it.
 
 Check it with **`./scripts-v2/check-live-pages.sh`**. Nothing else.
 
+### What "main" means here — two different things
+
+The user calls v2 **"the new main"**, meaning **the page they personally use**.
+That is not the git branch. Keep these apart:
+
+| Term | What it is |
+|---|---|
+| **v2** | the user's **primary page** — the one they actually read and show people |
+| **`main`** (git branch) | what GitHub Pages serves; holds both the frozen original *and* v2 |
+| **the original** | `index.html` / `large-text.html` — frozen, still served, never edited |
+
+So v2 being "primary" says nothing about the branch, and changes nothing about
+the frozen original.
+
+### No v3 — decided 2026-12-23
+
+The user asked whether new work should go to a v3 now that v2 is their primary
+page. **Answer: no.** Do not propose one.
+
+The reason: the original is frozen *because it is live*. If v2 froze for the same
+reason, v3 would become live and then need freezing too — three pages maintained
+to publish one, each with its own sources list, build script and numbering, all
+drifting apart.
+
+**The protection a v3 would give already exists in the branch:**
+
+- `src/protocol.html` + the two live files → **frozen original**, never changes
+- `src/protocol-v2.html` → `v2/index.html` → **the primary page**, changes only on merge
+- `new-additions` → **the draft**, where edits sit until the user approves
+
+Nothing reaches the live v2 until a merge. The user can present v2 while edits
+are still in flight on the branch. Git already versions every past state of v2, so
+a `v3/` folder would duplicate that by hand.
+
+**A v3 would only be right for a genuinely different protocol** — a short version,
+or one for a different reader. That is a fork. Iteration is not.
+
+**Open, not urgent:** if v2 is permanently the primary page, the `/v2/` address
+will read oddly in a year. Renaming breaks any shared link, so decide before the
+URL is circulated widely. Separate question; do not bundle it with anything else.
+
 ### Traps that have already caught someone
 
 1. **Do not use commit `40491cd` as a frozen-file baseline.** It is the v2 fork
