@@ -523,3 +523,65 @@ injury at 500 mg/day (Source 262); cinnamon with a statin (Sources 269/270).
   Replaced with what PMC13570692 and PMC12894154 directly support.
 
 Sources 256-271 added. Total now 271.
+
+## Pumpkin seeds: ground into the morning seed smoothie (2026-12-23)
+
+User's own design. Pumpkin seeds move from lunch to the morning smoothie that
+already carries papaya seeds and pomegranate peel, ground rather than whole.
+Amount unchanged at 20 g.
+
+Why ground is the real fix, not more grams:
+- Matches Li 2012's form (soaked, peeled, ground to a paste)
+- Cucurbitin is water-soluble and extracted from the de-hulled, de-fatted seed;
+  a whole seed chewed as a snack is not that
+- Puts 20 g inside EMA's "10-30 g of pumpkin seed, AS GROUND SEED". Whole, it
+  matched none of EMA's figures.
+- Timing improves by accident: morning is closer to the trial, and the probiotics
+  stay alone at lunch, still 4 h clear of the herbs. Spacing rule survives.
+
+### Species: advice withdrawn
+I previously recommended naming C. moschata/maxima in the shopping list. **You
+cannot buy either as food.** It is sold as PLANTING seed, 10-25 seeds a packet.
+Kept only as an optional upgrade box: save and dry the seeds from a butternut
+you cook. Shop pepitas are C. pepo (EMA 0.18-0.66%) vs C. moschata (0.4-0.84%).
+Removed "This page does not say which to buy" from the research card -- there is
+nothing buyable to point a reader at.
+
+### Sprouted seeds: researched, deliberately NOT on the page
+Go Raw sprouted pepitas is the user's brand. Germination creates cucurbitacin E,
+absent from the raw seed, peaking 224.7 mg/kg at 4 days at 20 C in darkness
+(Jang 2008). Cucurbitacin B is also a suspected anthelmintic constituent, so it
+is not purely a contaminant. No one has measured CUCURBITIN in sprouted seeds --
+unmeasured, not zero.
+**Judgement: left off the page.** The lab figure (4 days' germination) does not
+transfer to a soak-and-dry commercial process, and the only actionable output --
+taste it, bin it if bitter -- is true of ANY pumpkin seed, because bitterness is
+the cucurbitacin warning generally. Explaining cucurbitin vs cucurbitacin to a
+reader buys nothing. The rule went on the page; the explanation did not.
+
+### New caution added
+"A bitter batch of seeds" + an inline instruction in the smoothie step. Rationale
+is the smoothie specifically: bitterness is the warning signal, and a sweet
+smoothie plus peppery papaya seeds masks it. A published case had a man go into
+distributive shock after a squash smoothie.
+
+## FIXED: tolerability section was visible on every tab
+Inserted yesterday as a top-level <section id="tolerability">. Tabs are keyed to
+TOP-LEVEL SECTION IDS (start/doses/buy/instructions/cautions/more), so a section
+whose id matches no tab is never hidden -- it rendered on all six. Now nested
+inside <section class="doses" id="doses">, h2 demoted to h3, and the #cautions
+link changed to plain text since cross-tab anchors do not switch tabs.
+**Rule for future sections: nest inside one of the six tab sections.**
+
+## FIXED: the frozen-file guard was wrong, and said so reassuringly
+`git diff <published> -- index.html large-text.html` compares the published
+commit to the WORKING TREE, which on new-additions always differs -- the branch
+carries the unpublished December rebuild. I printed "(empty = live pages
+untouched)" beneath non-empty output twice. The live pages were in fact fine:
+origin/main is identical to 9cb3119 (restored by f0317f4 after the merge).
+**Use scripts-v2/check-live-pages.sh.** It compares two commits, not the working
+tree, and exits non-zero rather than printing a reassurance.
+
+## SETTLED, not pending: the live-page mismatch
+The user has decided the original page stays frozen as published, charcoal and
+all. This is no longer an open item. v2 is where corrected content lives.
