@@ -1,0 +1,32 @@
+# Runs the whole check battery automatically on every push to the draft branch.
+#
+# Why this exists: the checks only help if someone remembers to run them, and
+# forgetting is exactly the failure this is meant to catch. GitHub runs them
+# instead, and marks the commit with a green tick or a red cross.
+#
+# It only reads and reports. It never edits the page, never publishes, and never
+# touches main.
+name: Verify the draft page
+
+on:
+  push:
+    branches: [new-additions]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the repository, with its full history
+        uses: actions/checkout@v4
+        with:
+          # The live-pages guard compares two commits, so it needs the whole
+          # history and the origin/main branch, not just the pushed commit.
+          fetch-depth: 0
+
+      - name: Make origin/main available
+        run: git fetch -q origin main:refs/remotes/origin/main || true
+
+      - name: Run every check
+        run: ./scripts-v2/verify.sh
