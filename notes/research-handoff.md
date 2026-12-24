@@ -157,6 +157,7 @@ list.
 | Oregano oil | carvacrol shares thymol's pharmacokinetics, so it may not reach gut germs | **no direct test in a living gut** |
 | Clove | eugenol is grouped with thymol and carvacrol | **no direct test in a living gut** |
 | Ceylon cinnamon | the FDA lead alert's listed brands are "usually cassia rather than Ceylon" | **the FDA names no species**; this is a guess about the market and the page says so |
+| Black pepper | your ½ tsp holds about 46 mg of piperine, set against BfR's 2 mg advice | **BfR's figure is for concentrated piperine taken alone as a supplement.** Nobody has assessed piperine inside ground pepper. Added 2026-12-24 on the user's explicit ruling: *"23x in black pepper is an inference and not fact here."* **The page states both numbers and never states the multiple.** |
 
 Each is written on the page as an inference on purpose. If a direct test turns up,
 the note becomes a finding and gets a chip. Until then it stays prose.
@@ -343,6 +344,40 @@ the note becomes a finding and gets a chip. Until then it stays prose.
    card's opening note, which mentions "a throat spray" among sage's human evidence
    though no throat-spray finding is carded and both spray trials measured no germs.
    See `notes/sage-card-verification.md`. Original entry follows.
+
+16. **NEW 2026-12-24 — compound content for the ten unanchored spices. This is the
+    item that serves the user's actual goal.** The user: *"the main thing was to get
+    to the dosages eventually."*
+    **The page already admits the gap.** "Where these amounts come from" splits the
+    protocol in two: eleven items (berberine, *S. boulardii*, cranberry juice, papaya
+    seeds, black seed oil, propolis, olive leaf extract, pumpkin seeds, thyme, fennel,
+    peppermint oil) are **set at or below an amount used in a study or set by a
+    regulator**. The other ten — **turmeric, clove, sage, black pepper, ginger, Ceylon
+    cinnamon, garlic, lecithin, the oil and oregano oil** — are **ordinary food
+    amounts**, and the page says of them: *"the amount tells you what is in the cup,
+    not a dose shown to do anything."*
+    **Chasing more study doses will not close this.** The blocker is **preparation**:
+    the studies use concentrated extracts and the protocol uses ground spice, and the
+    conversion is unpublished. The chain needs three links and the middle one is
+    usually missing:
+    **study dose → how much active compound that represents → how much of that
+    compound is in a teaspoon of the actual spice.**
+    **The page already completes that chain twice** — thymol content in ¾ tsp of
+    thyme, and coumarin per gram of cassia behind the cinnamon limit. Both work only
+    because the compound content of the spice itself was published.
+    **What to collect, per spice:** the content of the active compound per gram of the
+    ground spice, from a regulator monograph or a food-composition source, not from a
+    study abstract. Curcumin per gram of turmeric powder, eugenol per gram of clove
+    bud, gingerols per gram of ginger, and so on.
+    **The one near-miss worth revisiting first: Source 53.** Clove *powder suspended
+    in water*, swallowed, against gut *Candida* — right material, right route. The
+    paper measured the suspension's dry-matter content and **did not publish it**. That
+    single number is the closest anything on this page has come to anchoring a spice
+    amount. Full text is free but blocked to automated fetching:
+    `https://www.jstage.jst.go.jp/article/jjmm1990/46/1/46_1_27/_pdf`
+    **Do not scale animal mg/kg to a human spoonful without saying so.** Rule 7 and
+    the species-scaling step both apply; the honest output for several of these ten
+    may remain the sentence the page already carries.
 
    **Sage's uncarded studies.** **Sage already HAS a germ card** covering all five
    targets (added 2026-12-20, Sources 248–252) — see the correction note below.
@@ -1716,3 +1751,156 @@ ground pumpkin seeds moved into the morning smoothie, the group-4 heading, and t
 sage, ginger, garlic, pomegranate, black seed, cinnamon, papaya and soursop card work.
 
 **Items 13 and 14 remain parked with the user** and were not touched by the publish.
+
+## Trap 6 — src/protocol-v2.html contains baked blocks that the build rewrites
+
+`scripts-v2/prerender.js` renders the page and **writes four baked blocks back into
+`src/protocol-v2.html`**: `<!--pre:list-->`, `<!--pre:summary-->`, `<!--pre:limits-->`,
+`<!--pre:serving-->`. The source file therefore holds pre-rendered copies of page
+content as well as the real markup.
+
+**Consequence:** an edit that lands inside a baked block is re-emitted by the next
+build — the serving block is generated per item, so a stray `<li>` placed there came
+back **once for every item in the list**. Hit on 2026-12-24 appending Source 312.
+
+**Rule 15 — append sources by the list, never by a neighbouring link.**
+To append a source entry, find `<summary>Sources (N)</summary>`, take the **first
+`</ol>` after it**, and insert immediately before that. Do not anchor on the previous
+entry's URL or on any `</li>`.
+**Before running the build, print the label and the entry count** of that same block and
+confirm they match and that the new text occurs exactly once in the file. After the
+build, print them again for both `src/protocol-v2.html` and `v2/index.html`.
+A build on an unedited tree produces no diff — verified — so an unexpected diff after a
+build means the edit was misplaced, not that the build is unstable. Recover with
+`git checkout -- src/protocol-v2.html v2/index.html`.
+
+
+### Trap 6 — CORRECTED 2026-12-24, same day
+
+**The claim above, that an edit inside a baked block is multiplied by the next build,
+is wrong.** Tested directly: a stray `<li>` planted inside `<!--pre:serving-->`, then a
+build — **the build WIPES it.** `prerender.js` strips each baked region to an empty pair
+of markers before rendering, so anything in there is discarded, not copied.
+
+**What actually happened on 2026-12-24 is still unexplained.** The appended entry did
+appear ~24 times, interleaved with the serving rows, in both files. Re-running the same
+append method on the reverted file puts it in the right place. I could not reproduce the
+failure, and I am not going to invent a mechanism for it.
+
+**Rule 15 still stands on its own merits** — append by locating the sources list, not by
+a neighbouring link — but it is justified by "anchor to structure, not to neighbours",
+not by the baked-block story.
+
+## Failure mode K — counting with a pattern that misses a form
+
+Three dose and safety sources (28, 97, 109) were reported to the user as uncited. They
+are cited, in `<span class="cite">8, 28</span>` form — **bare numbers, no "Source"
+word** — in the limits table. The counting pattern required the word.
+
+Two things made it worse:
+
+1. **The history walk used the same pattern.** Running a broken measure across 45
+   revisions reproduced the same wrong answer 45 times, and consistency was read as
+   corroboration. **A measure repeated is not a measure checked.**
+2. **The checks that passed did not cover it.** `check-citation-targets.py` validates
+   that a citation's link matches the entry it names; bare-number cite spans carry no
+   link, so they were never in scope, and nothing said so.
+
+**The rule:** before reporting that something is absent from the page, **find one
+example of the thing present** and confirm the pattern matches it. For citations, the
+four forms are listed in `notes/uncited-sources.md`.
+
+
+## The working method, from 2026-12-24
+
+Three mistakes in two days — a misplaced source entry, an unclosed tag, and three
+sources wrongly reported as uncited — all got past checks that passed. The common
+shape was **a real measurement of the wrong property**. Two tools now exist so the
+measuring is not reinvented each time.
+
+### `scripts-v2/verify.sh` — the whole battery, one command
+
+Run it **before** an edit for the baseline and **after** the rebuild. It covers chips,
+list structure, all four citation forms, citation targets, thin findings, notes
+vocabulary, source/built agreement, version 1 untouched, notes hygiene. Prints
+`ALL CHECKS PASS` or `SOMETHING FAILED — do not commit`.
+
+**Negative-control tested** against four planted breakages — unclosed entry, flipped
+chip, leaked notes vocabulary, deleted citation. All four caught.
+
+**Never hand-assemble the battery again.** Composing it fresh each turn is what
+produced the two wrong "verified" reports.
+
+### `scripts-v2/gate.py` — prove the edit touched only what it meant to
+
+    python3 scripts-v2/gate.py snapshot          # before editing
+    python3 scripts-v2/gate.py check sources     # after the rebuild
+
+Zones: `cards`, `sources`, `tail`, and the four baked regions. Any zone that changed
+without being named is reported and the gate exits 1.
+
+**Honest limit:** the gate detects zone changes, and it has **not** been proved against
+the 2026-12-24 misplacement, because that failure could not be reproduced. Treat it as
+a net under the edit, not as proof the edit is right.
+
+### What no script covers
+
+The three errors that mattered most this session were caught by the user, not by a
+check: wording that claimed more than the source did, a scope change applied too
+broadly, and a rule that would have narrowed the pass. **Report findings and get
+approval before editing — that rule is doing the work no script can.**
+
+### When reporting a problem, say what would disprove it
+
+"Your commit was wiped" was not checkable and was wrong; "the commit is missing from
+the remote listing" would have been. Before reporting that something is **absent**,
+find one example of it **present** and confirm the pattern matches that example.
+
+### Item 16 — CORRECTION 2026-12-24, before any work started
+
+Item 16 says *"the page already completes that chain twice — thymol content in ¾ tsp of
+thyme, and coumarin per gram of cassia."* **Only the cassia one is true.**
+
+Grepped the page. **Cassia is complete:** "about 3 mg of coumarin per gram", used to
+compute Germany's limit at the user's own weight. That is the working model.
+
+**Thyme is not.** The page states no thymol-per-gram figure anywhere. It asserts the
+comparison twice — *"the doses were far higher than the thymol in ¾ tsp of thyme"* and
+*"it cannot be set against your ¾ tsp of ground thyme"* — **with no number behind
+either**, and elsewhere says outright that *"how much thymol thyme contains varies
+widely from batch to batch."* The nearest figure on the page is a monograph minimum for
+**thyme herb: essential oil at least 1.2%** — oil content, not thymol content, which is
+a different and longer chain.
+
+**So the page has one worked example, not two.** And two of the three thyme sentences
+are comparisons the page cannot currently support with a figure — worth revisiting when
+item 16 reaches thyme.
+
+**Already on the page and usable:** piperine in *Piper nigrum* at **40.09 mg/g
+(range 29.57–54.23)**, in the source entry for the long-pepper comparison. Black pepper
+is the one spice whose per-gram figure is already cited on the page.
+
+### The checks now run by themselves — 2026-12-24
+
+`.github/workflows/verify.yml` runs `scripts-v2/verify.sh` on **every push to
+`new-additions`**, and on any pull request into `main`. GitHub marks the commit with a
+tick or a cross. **It only reads and reports** — it never edits, builds or publishes,
+and it does not run on `main`.
+
+First run: **all 9 checks passed on GitHub** (run 51664406029).
+
+Two details that matter if it ever needs rebuilding:
+- **`fetch-depth: 0` is required.** `check-live-pages.sh` compares the published commit
+  `9cb3119` against `origin/main`, so the runner needs full history, not a shallow
+  clone of the pushed commit.
+- **Nothing beyond Python and shell is needed.** `verify.sh` does not build the page, so
+  the runner needs no Node and no Playwright.
+
+**Honest limit:** `verify.sh` exits 1 on a breakage — proven in a fresh clone with a
+planted broken chip count — and a non-zero exit fails a GitHub job by definition, **but
+a red run has not actually been observed.** The first real failure will be the proof.
+
+**Trap 5 recurred during this setup.** `git ls-tree origin/new-additions` reported the
+workflow file as absent straight after a successful push; `gh api .../contents/...`
+showed it present at 1,027 bytes, and the run had already started. **Local
+remote-tracking refs go stale — ask GitHub, not the local copy.**
