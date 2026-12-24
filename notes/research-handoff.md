@@ -535,6 +535,23 @@ side. Run it with the page checks.
     and an ignored check is worse than none.** This one is read by eye when a card is
     opened, which is when the source is in front of you anyway.
 
+13. **Record how the treatment was given. Never record how the animal was infected.**
+    **The user's instruction, 2026-12-24: "i dont care how it was infected."** Two cards
+    had attached the infection's route to the treatment — olive leaf's *"the mice were
+    infected by injection rather than by eating anything"* and black seed's *"the yeast
+    was injected into the bloodstream"* — and offered it as a reason to discount the
+    finding. **Neither was ever relevant.**
+    - **The defect is mislabelling, not missing data.** Both papers stated a route and it
+      was read onto the wrong thing. **Write "treated by mouth", "treated by injection"**
+      — name the treatment explicitly, so a route found in the methods cannot drift onto
+      the wrong half of the study.
+    - **Do not add a field for the infection route.** An earlier draft of this rule asked
+      for both routes recorded separately. **The user saw the flaw: that makes an
+      irrelevant fact into something that must be collected, and turns a complete finding
+      into one that looks incomplete.**
+    - **A missing treatment route never drops a finding.** Where the paper does not say,
+      print that it does not say, per rule 10's second limb.
+
 ### Working in this environment — two refusals and the three lessons
 
 This session hit two refusals from the environment's safety classifier. Both were
