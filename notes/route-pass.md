@@ -128,3 +128,46 @@ the clarified scope the infection's site is **not** the problem — a body-wide
 variables it extracts**, so there is no single route to print.
 **Sources 99 and 123** are Cochrane reviews of products people take by mouth.
 **Source 283** is a review's comment on another study and has no route of its own.
+
+## UPDATE 2026-12-24 — Source 192 methods read; the other three are shut `[primary]`
+
+**The user supplied the Fatima et al. (2017) Methodology. The other three are
+paywalled or need an institutional login**, so 165, 167 and 204 are closed to us.
+
+### Source 192 — the paper does not state the route
+
+**Chased to the source, and the answer is that there is no answer.** The Methodology
+says only: *"Drug and extracts were administered after the 72 h of the post infection
+for five days."* **No route is given for the extracts anywhere in it.** The only
+route in the Methodology belongs to the infection — *"Each mouse was inoculated
+intraperitoneally with 0.2 mL diluted infected blood"* — which is the same trap the
+olive leaf and black seed cards fell into.
+
+**This is rule 10's second limb, earned rather than assumed:** the card should say
+the paper does not state how the extract was given.
+
+What the full text did add, none of it previously recorded:
+
+- **BALB/c mice, 6–8 weeks, 30–36 g.** Five per group, nine groups, in triplicate.
+- ***P. berghei* NK 65, chloroquine-sensitive**, 10⁶ parasitised red cells per mouse.
+  **A rodent malaria parasite**, as with Source 60.
+- **Three doses, not one: 250, 500 and 750 mg/kg.** The page carries only the 500.
+- **Chloroquine at 5 mg/kg was the comparator** — the page's finding names no drug.
+- **Treatment began 72 hours after infection and ran five days.**
+- Parasitaemia counted against 500 red cells; ANOVA with Tukey's and t-tests.
+
+### Where the route pass now stands
+
+| Outcome | Count | Sources |
+|---|---|---|
+| Swallowed, confirmed at source | 2 | 181, 280 |
+| **Not swallowed, confirmed at source** | **3** | **34 (i.p.), 49 (s.c.), 282 (i.v.)** |
+| Route contradicted inside the paper | 1 | 182 |
+| **Paper read, route simply absent** | 1 | 192 |
+| Full text unreachable — paywall or login | 3 | 165, 167, 204 |
+| No single route exists to print | 1 | 60 (review of 14 studies) |
+| Oral by the nature of the product | 2 | 99, 123 |
+| Not a study | 1 | 283 |
+
+**The research for this pass is finished.** Nothing further can be established without
+institutional access, and three cards will have to say the paper could not be read.
