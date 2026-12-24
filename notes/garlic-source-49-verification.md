@@ -63,3 +63,41 @@ treatment. The amount stays described as missing.
 `https://www.microbiologyresearch.org/content/journal/micro/10.1099/mic.0.27955-0`
 would settle the route and the dose in one read. **This is the second finding in this
 pass blocked that way** (Source 53 was the first).
+
+## UPDATE 2026-12-24 — methods read; the route is settled `[primary]`
+
+The user supplied the Methods section. **The route is subcutaneous injection.** The
+two reviews were right and the 2025 review that said "orally" was wrong — it had
+been reading the abstract, as it admitted.
+
+> "Each mouse was treated with 1·5 % garlic extract (kg body weight)⁻¹. The garlic
+> extract (0·3 ml) was mixed with 0·7 ml 0·9 % NaCl and injected subcutaneously."
+
+- **Control:** 1 ml of 0·9 % saline, also injected subcutaneously. A real placebo arm.
+- **Schedule:** started two days before the bacterial challenge and continued until
+  the animals were sacrificed. Confirms the abstract's prophylactic design.
+- **Infection:** *P. aeruginosa* immobilised in seaweed alginate beads, 2·5×10⁸ c.f.u.
+  ml⁻¹, **0·04 ml instilled into the left lung** through the trachea under anaesthetic.
+- **Animals:** female BALB/c mice, 10–11 weeks.
+- **Group sizes and the bacterial counts are in Results, which was not supplied**, so
+  the size of the effect is still unknown.
+
+### The finding that changes what this card means
+
+**The garlic extract does not kill the bacteria, by design.** The methods state it
+"was prepared, evaluated and found to have **no growth inhibitory effect** on
+*P. aeruginosa*", and the biofilm concentration was chosen as "the concentration
+that inhibits QS the most **without inhibiting growth**".
+
+So this is not an antibacterial result at all. **Garlic disarmed the bacteria's
+signalling and the mouse's own immune cells did the clearing** — which is why the
+abstract reports *more* inflammation early. That is a genuinely different claim from
+"garlic killed *Pseudomonas*", and the card should not let a reader read it the
+other way.
+
+### Where that leaves the card
+
+**Injected under the skin, into the lung, against an organism not on this page's
+list of five, with an extract chosen for not killing anything.** Rule 12's clearest
+case so far. The companion caution (Source 283) about doses beyond human tolerance
+stands and now has company.
