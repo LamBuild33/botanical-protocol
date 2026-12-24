@@ -1904,3 +1904,79 @@ a red run has not actually been observed.** The first real failure will be the p
 workflow file as absent straight after a successful push; `gh api .../contents/...`
 showed it present at 1,027 bytes, and the run had already started. **Local
 remote-tracking refs go stale — ask GitHub, not the local copy.**
+
+## Published 2026-12-24 — merge `f47908f`
+
+Fourth publish. `main`: `bf91039` → **`f47908f`** (merge of `new-additions` at
+`84ddc41`). **Version 1 unchanged**, verified twice before the push — against the
+previous `main` and against the published baseline `9cb3119` — and once after.
+`scripts-v2/check-live-pages.sh` keeps `PUBLISHED=9cb3119`: that constant guards the
+version 1 files, which this publish did not touch.
+
+**What went live:** the absorption rescope (Source 311, thymol misses both ends,
+berberine cuts both ways, eugenol and carvacrol measured); peppermint's menthol
+sentence sourced to EMA (Source 312) with the gut-only wording widened; Source 311's
+missing `</li>` closed; turmeric and clove now state what is in the cup; black pepper
+states its piperine amount with BfR's scope, labelled as an inference; Source 6
+rewritten. Also the new tooling: `verify.sh`, `gate.py`, `check-structure.py`,
+`check-citations-complete.py` and the GitHub workflow.
+
+**Nothing is unpublished as of this merge.**
+
+### Trap 5 recurred three times today
+
+Three separate stale-local-reference incidents in one session: the workflow file
+reported absent right after a successful push, and — worse — **`git log
+origin/main..origin/new-additions` reported 0 unpublished commits when the real
+number was 13**, because the local `origin/new-additions` pointer was an old commit
+that `main` already contained. That answer was about to be given to the user.
+
+**Rule 16 — for anything about what is on the remote, read the tips with
+`git ls-remote` and compute from those SHAs.** Never from `origin/<branch>`, and not
+after a `git fetch` either: the fetch did not refresh it in any of the three cases.
+
+### The two artifacts, updated after the publish — 2026-12-24
+
+Both now carry Sources (312) and today's work.
+
+| Artifact | Slug | Version |
+|---|---|---|
+| Botanical Protocol Tabs | `FxoxDM2hi34RgQvnJuQZwf` | `1798147164-66f8` |
+| Botanical Protocol Large Text | `W2EPUe9pQ1b8DfUCyWCyLS` | `1798147174-3264` |
+
+**Feed the artifacts the FRAGMENT, not the wrapped page.** `build/v2/tabs.html` and
+`build/v2/large.html` begin at `<title>` and have no `<!doctype>`; the artifact server
+supplies its own wrapper. `v2/index.html` is the website's copy, already wrapped by
+`build.sh`.
+
+Uploading the wrapped file first put a **complete document inside another complete
+document** — the server warned that it had added a base-style wrapper, and reading the
+page back showed `<!doctype html><html><head>…<body>` followed by a second
+`<!doctype html><html lang="en">`. Browsers tolerate it, but it is wrong. Re-uploading
+the fragments produced **no warning** and a single clean document, which is how the
+earlier versions were made.
+
+**The artifacts are private to the user** (`read: owner`) — updating them shares
+nothing. Nothing on GitHub changed in this step.
+
+### The automatic checks went red for the first time — 2026-12-24, and it was a real failure
+
+Commit "Item 16 closed…" **failed CI**. Not a false alarm: `check-notes.sh` rejected an
+absence claim about the page written without a check date, and **the commit was pushed
+anyway**.
+
+**How it got through.** The command was shaped
+`bash scripts-v2/check-notes.sh | grep …` **&&** `git add -A && git commit && git push`.
+The check ran, printed FAIL, and the commit went ahead regardless, because the chain
+gated on `grep` succeeding, not on the check passing.
+
+**Rule 17 — gate the commit on the check, not beside it.**
+
+    ./scripts-v2/verify.sh --quiet && git add -A && git commit -m "…" && git push …
+
+`verify.sh` exits non-zero on failure, so the commit cannot happen. Reading check output
+by eye while committing in the same breath is how a failing commit reaches the branch.
+
+**This is also the proof the workflow was missing.** It was recorded on setup that a red
+run had never been observed and "the first real failure will be the proof". It arrived,
+it was correct, and the following commit went green.
