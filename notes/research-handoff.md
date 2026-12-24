@@ -14,8 +14,8 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
-| Sources | `protocol.html` 224 · `protocol-v2.html` **275** |
-| Chips in v2 | ok 71 · near 77 · none 67 |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **279** |
+| Chips in v2 | ok 72 · near 79 · none 68 |
 
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
@@ -111,7 +111,16 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    Needs a primary source before it goes on the page.
 8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
    prose-only while the other eight have bulleted findings.
-10. **The *Cryptosporidium* cluster — new 2026-12-23, and possibly the largest gap
+10. **The *Cryptosporidium* cluster — ginger DONE 2026-12-23; four items left.**
+    Ginger is audited (`notes/ginger-audit.md`); **Ceylon cinnamon, black seed,
+    garlic and pomegranate peel remain.** Four parasite studies found in the ginger
+    pass are uncarded because they **cover other items** and belong to their passes:
+    *Giardia* 2026 (ginger + pomegranate peel + fennel, 300 mg/kg, 36 mice);
+    *Cryptosporidium* ginger/garlic/pomegranate (82 mice, metronidazole comparator);
+    a 100 mg/kg immunosuppressed-mouse study; and a *Schistosoma* study with a
+    ginger-alone 500 mg/kg arm. Original entry follows.
+
+    **The *Cryptosporidium* cluster — new 2026-12-23, and possibly the largest gap
     found this session.** Searching for one sage study surfaced a body of mouse
     *Cryptosporidium parvum* studies — swallowed, gut parasite, drug comparators —
     covering **five items already on the page**, and the audit has none of it:
@@ -353,8 +362,8 @@ findings were added to the sage card:
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | **275** |
-| Distinct sources cited | **224** | **275** |
+| Sources listed | 224 | **279** |
+| Distinct sources cited | **224** | **279** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
@@ -800,6 +809,44 @@ reader buys nothing. The rule went on the page; the explanation did not.
 is the smoothie specifically: bitterness is the warning signal, and a sweet
 smoothie plus peppery papaya seeds masks it. A published case had a man go into
 distributive shock after a squash smoothie.
+
+### Ginger audited against all five targets (2026-12-23)
+
+**First item of the *Cryptosporidium* cluster.** Rule 1 followed — all five targets
+searched separately — and safety checked separately per rule 6. Sources **275 → 279**,
+chips **ok 72, near 79, none 68**, balance unchanged 200/200 and 420/420, 279/279 cited
+with no orphans. Full record: `notes/ginger-audit.md`.
+
+- **Source 276, Abdelgelil 2023** — *Cryptosporidium* in mice, **aqueous ginger 50 mg/kg
+  by gastric tube**: day-20 shedding 0.23 against 23.46 untreated and 0.18 for
+  nitazoxanide; weight held; **untreated survival 50% by day 21.** The closest thing on
+  the page to ginger matching a medicine against a gut parasite.
+- **Source 277 — carded as the counterweight in the same breath.** A second
+  *Cryptosporidium* study where ginger lost to black seed and the drug. **The card
+  states the dose gap: ginger 50 mg/kg against *Nigella* 1.25 g/kg, twenty-five times
+  as much.** The secondary source that first surfaced this omitted the doses entirely.
+- **Source 278 — ginger's only human trial against a virus, and it found nothing.**
+  84 COVID-19 outpatients, 1,000 mg three times daily for a week against placebo, no
+  significant impact. **Two systematic reviews each found this trial and no other.**
+- **Source 279** — **non-fermented** ginger extract showed little or no antibiofilm
+  activity; activity needed fermentation. **The protocol uses plain dried ginger.**
+- **The *Giardia* finding gained its dose:** 10–20 mg/kg/day, with the extract caveat.
+- **The dose finding is unusual for this page.** Animal parasite doses of 10–100 mg/kg
+  scale to roughly 57–570 mg; the page gives about 1 g. **For once the page's amount is
+  at or above the scaled animal dose** — the opposite of sage, wormwood, berberine and
+  pumpkin seed.
+- **Safety: no gap.** The page already carries ginger in the blood-thinner list, the
+  heartburn figures, and a note that the 4 g/day figure is FDA-attributed rather than
+  regulator-confirmed. **One wording point:** the EMA report records powdered ginger at
+  **1 g/day for 7 days** potentiating an anti-platelet effect, and the page's ½ tsp is
+  about 1 g; the page states both facts but does not connect them.
+
+**A tension this pass introduced — user's call.** The card now carries a
+`Viruses · Human` chip while ginger sits under *"Human evidence, but not against
+germs"*. The chip is for a **negative** trial, so nothing supports a germ claim — but a
+reader scanning chips sees "Human" under a germ heading. **Sage's card already has the
+same tension**, resolved there by its opening note. **Ginger's card has no note.**
+Options: qualify the chip, add a note, or leave it. **Not taken.**
 
 ### All card notes audited; cranberry corrected (2026-12-23)
 
