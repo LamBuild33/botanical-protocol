@@ -152,8 +152,11 @@ day 21 — slightly inconsistent on timing.
 **Swallowed, gut parasite, matched the reference drug on four measures. And 50 mg/kg
 is about 285 mg human-equivalent — not in sage's or wormwood's dose-gap class.**
 
-**Ginger is in group 4, "Human evidence, but not against germs". On this, that heading
-is wrong for ginger.** Not acted on — see handoff open item 11. Structural decision.
+**~~Ginger is in group 4… that heading is wrong for ginger.~~ WITHDRAWN — see handoff
+open item 11.** The heading is right. The groups sort by what the **human** evidence
+shows; **garlic sits in group 4 with the strongest animal gut result on the page.**
+Abdelgelil 2023 is animal evidence, so it belongs on ginger's card but moves nothing.
+**Ginger already carries germ chips on all five targets.**
 
 ## The *Cryptosporidium* cluster — five page items, none audited
 

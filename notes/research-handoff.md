@@ -125,13 +125,26 @@ URL is circulated widely. Separate question; do not bundle it with anything else
       therapeutic alternative for the treatment of cryptosporidiosis."
     **Scope this as its own pass, one item at a time, per the standing rule.** Do not
     bolt it onto a sage or ginger edit.
-11. **Ginger's group placement — user's decision, opened 2026-12-23.** Ginger sits in
-    group 4, *"Human evidence, but not against germs"*. **Abdelgelil 2023 is animal
-    evidence against a gut parasite by the swallowed route** — 50 mg/kg aqueous
-    suspension by gastric tube matched nitazoxanide on shedding, gut histology, weight
-    and survival. **At ~285 mg human-equivalent the dose gap is not in sage's or
-    wormwood's class.** If it holds, the group heading is wrong for ginger. **Not
-    acted on — moving an item between evidence groups is structural.**
+11. **~~Ginger's group placement~~ — WITHDRAWN 2026-12-23. I was wrong.** I claimed
+    twice that group 4, *"Human evidence, but not against germs"*, is the wrong
+    heading for ginger given its animal germ evidence. **It is the right heading.**
+    - **The groups sort by what the HUMAN evidence shows, not by whether animal germ
+      evidence exists.** Group 2 is *"Animal evidence only"* — for items with **no**
+      human evidence. Ginger has human evidence (nausea, period pain, joint pain), so
+      it cannot go there.
+    - **Garlic is the precedent and it sits in group 4** alongside ginger, black seed
+      and turmeric — and this file calls garlic *"the strongest animal gut result on
+      the page (complete Giardia elimination in gerbils)"*. **Group 4 already holds
+      items with strong animal germ evidence, by design.**
+    - **Ginger already carries germ chips on all five targets** (Sources 61, 66, 67,
+      68, 69, 70). It was never missing germ evidence on the page.
+    - **Abdelgelil 2023 is animal evidence.** It strengthens ginger's animal germ case
+      and belongs on the card. **It creates no human germ evidence, so it moves
+      nothing.**
+    **Cause: I read the heading as "no germ evidence" when it means "its human evidence
+    is not about germs", and asserted it without checking the group's membership.**
+    Same shape as the "sage has no germ card" error earlier the same day **[meta]**:
+    a structural claim about the page made without reading the page.
 9. **Sage's uncarded studies — LARGELY DONE 2026-12-23.** Three added (Sources
    272–274), one struck, four found unable to carry a germ chip. **What is left:**
    the gingivitis trial in 48 children (real colony count, aggregator-only — retry
