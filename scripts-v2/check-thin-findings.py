@@ -23,7 +23,7 @@ Exit:  0 at or below baseline, 1 above it.
 """
 import re, sys, html
 
-BASELINE = 23        # measured 2026-12-23; lower it as the list is worked down
+BASELINE = 22        # measured 2026-12-23; lower it as the list is worked down
 FILE = sys.argv[1] if len(sys.argv) > 1 else 'src/protocol-v2.html'
 GERM = {'Parasites', 'Bacteria', 'Viruses', 'Biofilm', 'Biofilms', 'Fungi'}
 
@@ -55,6 +55,16 @@ GAP = re.compile(r"""
 # A null result. Direction is the content of a negative, so it is not the same
 # gap as a positive with no size - but a failure still deserves the amount it
 # failed at, so these are reported rather than waved through.
+# A finding can hold two studies. Source 51 held a dish result with figures and a
+# mouse result without, and scanning the whole finding let the dish numbers cover
+# for the animal arm. These are not judged automatically - the script cannot tell
+# which figure belongs to which arm - they are listed for a human to read.
+DISH = re.compile(r"\b(?:in a dish|in dish|dish tests?|lab tests?|cell cultures?|"
+                  r"test[- ]tube|in vitro|micrograms per mL|µg/mL)\b", re.I)
+ANIMAL_WORD = re.compile(r"\b(?:mice|mouse|rats?|gerbils?|hamsters?|pigs?|piglets?|"
+                         r"sheep|goats?|cattle|buffalo|donkeys?|lambs?|chickens?|"
+                         r"calves|in a living animal|in infected animals)\b", re.I)
+
 NULL = re.compile(r"""
       no\s+effect | did\s+not\s+work | did\s+nothing | failed\s+to
     | not\s+significantly | was\s+not\s+(?:significant|big\s+enough)
@@ -86,7 +96,7 @@ total = len(rows)
 germ = [r for r in rows if r[1] in GERM]
 animal = [r for r in germ if r[2] == 'near']
 
-A, B, C, D = [], [], [], []
+A, B, C, D, MIXED = [], [], [], [], []
 for card, topic, cls, label, raw in animal:
     # The citation anchor is stripped first: every finding ends in "Source N",
     # and leaving it in marks all 90 of them as carrying figures.
@@ -94,6 +104,8 @@ for card, topic, cls, label, raw in animal:
     bucket = (A if FIGURE.search(body) else B if GAP.search(body)
               else D if NULL.search(body) else C)
     bucket.append((card, topic, body))
+    if bucket is A and DISH.search(body) and ANIMAL_WORD.search(body):
+        MIXED.append((card, topic, body))
 
 print(f"file: {FILE}")
 print(f"  findings parsed .............. {total}")
@@ -106,10 +118,17 @@ print(f"  A carries figures ............ {len(A)}")
 print(f"  B states its own gap ......... {len(B)}")
 print(f"  D null result, no figures .... {len(D)}")
 print(f"  C neither (the worklist) ..... {len(C)}")
+print(f"  of A: dish AND animal in one . {len(MIXED)}  (figures may cover only one arm)")
 print()
 for n, (card, topic, body) in enumerate(C, 1):
     print(f"  {n:2}. {card} - {topic}")
     print(f"      {body[:150]}")
+if MIXED:
+    print("\n  Mixed findings to read by eye - do the figures cover the animal arm?")
+    for n, (card, topic, body) in enumerate(MIXED, 1):
+        print(f"  {n:2}. {card} - {topic}")
+        print(f"      {body[:130]}")
+
 if BASELINE is None:
     print(f"\nNo baseline recorded. Set BASELINE = {len(C)} once this list is agreed.")
     sys.exit(0)
