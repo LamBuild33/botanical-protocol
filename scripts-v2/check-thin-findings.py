@@ -23,7 +23,7 @@ Exit:  0 at or below baseline, 1 above it.
 """
 import re, sys, html
 
-BASELINE = 22        # measured 2026-12-23; lower it as the list is worked down
+BASELINE = 21        # measured 2026-12-23; lower it as the list is worked down
 FILE = sys.argv[1] if len(sys.argv) > 1 else 'src/protocol-v2.html'
 GERM = {'Parasites', 'Bacteria', 'Viruses', 'Biofilm', 'Biofilms', 'Fungi'}
 
