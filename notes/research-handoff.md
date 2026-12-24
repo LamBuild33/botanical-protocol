@@ -119,7 +119,11 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    carrier-oil dilution), the ginger-chromate lead (only source found is a GitHub data
    repo, needs the Canadian agency survey), a per-item view on black pepper arsenic,
    and aflatoxins, pesticides and microbial contamination, which were never searched.
-   See `notes/contamination-audit.md`.
+   **Oregano oil CLOSED the same day: metals are non-volatile and do not distil over,
+   so the dried-leaf finding does not carry to the oil. Nothing added.**
+   **Scope set by the user the same day: no sourcing on the shopping list, research
+   kept.** Both shopping-list notes reverted; buying advice cut from three mentions to
+   one. See `notes/contamination-audit.md`.
 6. **Black pepper germ card** — evidence on all five targets exists and is audited;
    the page is silent, because group 5 carries no germ chips. **[checked: 2026-12-23]**
    Confirmed against the page: the black pepper card carries Absorption x4 and
@@ -1281,3 +1285,30 @@ orphans unchanged, `<script>` byte-identical, live pages identical to 9cb3119. S
 - **Deliberately left off**: oregano (oil vs leaf, unresolved), ginger chromate (no
   citable source yet), black pepper arsenic (measurement in Source 304, no per-item
   entry). Aflatoxins, pesticides and microbial contamination never searched.
+
+### 2026-12-23 — Contamination scope trimmed to the user's line; oregano oil closed
+
+No sources added or removed; still **304**, chips unchanged, `<script>`
+byte-identical, live pages identical to 9cb3119.
+
+- **The user set the line: no sourcing on the shopping list, keep the research.** Both
+  shopping-list notes reverted — Ceylon cinnamon back to the species note alone (that
+  identifies the plant, it is not sourcing), ground thyme back to bare. The three
+  Cautions entries stay.
+- **Cut a real error, independent of the scope question.** The general entry had opened
+  "this page used to flag lead under turmeric alone…" — **the page narrating its own
+  editorial history to a reader.** Notes content on a reader-facing page, same class as
+  the `[aggregator]` leak earlier the same day.
+- **Buying advice reduced from three mentions to one**, at the close of the general
+  entry. Cinnamon and thyme now carry facts only. The line that settled it: *every
+  tested thyme product was concerning* and *an open FDA alert exists* are properties of
+  an ingredient taken daily, not advice on where to shop.
+- **Lesson: ask before widening a pattern, even one already on the page.** Turmeric
+  already carried sourcing advice in both the shopping list and Cautions before this
+  work, which is why extending it did not feel like a new genre. It was.
+- **Oregano oil closed, nothing added.** Metals are non-volatile and do not distil
+  over; one study checked leaf tissue before and after distillation and found the oils
+  free of them, another found metals leaching into water and alcohol infusions but not
+  accumulating in the distilled oil. **The lone contrary source sells heavy-metal
+  testing** and was discounted on interest, as the GitHub repo and the supplement
+  retailer's annonacin figures were.
