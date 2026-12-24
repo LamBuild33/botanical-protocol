@@ -271,6 +271,10 @@ side. Run it with the page checks.
 5. **A conclusion sits next to the evidence it rests on.** This file was
    restructured for that reason; the `inverted-search-*.md` files never were,
    which is how the wormwood headline survived next to its own refutation.
+   **This applies to the page too.** A research card's `<p class="note">` is a
+   summary of the `<li>` findings beneath it. The sage note went stale the moment
+   the card grew — it still promised throat-spray evidence that was never carded
+   and never could be. **Add a finding to a card, re-read that card's note.**
 6. **Date a snapshot by its content, not by git.** A correction applied today
    bumps a file's git date without making its research current. Three snapshot
    headers were written with today's date and had to be fixed.
@@ -783,6 +787,31 @@ reader buys nothing. The rule went on the page; the explanation did not.
 is the smoothie specifically: bitterness is the warning signal, and a sweet
 smoothie plus peppery papaya seeds masks it. A published case had a man go into
 distributive shock after a squash smoothie.
+
+### Sage card: opening note corrected (2026-12-23)
+
+**The note was making a claim the page's own evidence does not support.** It said
+sage's human evidence is "a mouthwash, a throat spray and a skin cream" — but **no
+throat-spray finding is carded, and both spray trials were verified this session as
+measuring no germ at all** (Hubbert: pain scores, strep-positives excluded; Schapowal:
+symptom score, combination product, industry-sponsored). As written it implied germ
+evidence by a route that has none.
+
+Three changes, no source added, counts unchanged at 275:
+- **Throat spray removed from the list of human evidence**, and replaced with an
+  explicit line: sage has been tested as a throat spray, those trials measured only
+  throat pain, no germ was counted, **so they are not listed as evidence against germs
+  at all.** Says plainly why something a reader may have heard of is absent.
+- **"The only swallowed evidence is in animals" now reads "and it is mixed: one of the
+  animal studies below found sage did not work"** — the card gained a negative
+  (Source 275) and the note had not caught up.
+- **The dose line generalised.** It said "the worm study used a concentrated 80%
+  ethanol extract"; there are now four swallowed animal studies, so it reads
+  "concentrated extracts at 150 to 1,000 mg per kg of body weight".
+
+**Worth noting as a pattern:** the note was accurate when written and went stale as the
+card grew. **A card's opening note is a summary of the list beneath it — failure mode D.**
+Whenever a finding is added to a card, re-read that card's note.
 
 ### Sage card: a negative carded (2026-12-23)
 
