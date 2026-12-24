@@ -157,6 +157,7 @@ list.
 | Oregano oil | carvacrol shares thymol's pharmacokinetics, so it may not reach gut germs | **no direct test in a living gut** |
 | Clove | eugenol is grouped with thymol and carvacrol | **no direct test in a living gut** |
 | Ceylon cinnamon | the FDA lead alert's listed brands are "usually cassia rather than Ceylon" | **the FDA names no species**; this is a guess about the market and the page says so |
+| Black pepper | your ½ tsp holds about 46 mg of piperine, set against BfR's 2 mg advice | **BfR's figure is for concentrated piperine taken alone as a supplement.** Nobody has assessed piperine inside ground pepper. Added 2026-12-24 on the user's explicit ruling: *"23x in black pepper is an inference and not fact here."* **The page states both numbers and never states the multiple.** |
 
 Each is written on the page as an inference on purpose. If a direct test turns up,
 the note becomes a finding and gets a chip. Until then it stays prose.
