@@ -1878,3 +1878,28 @@ item 16 reaches thyme.
 **Already on the page and usable:** piperine in *Piper nigrum* at **40.09 mg/g
 (range 29.57–54.23)**, in the source entry for the long-pepper comparison. Black pepper
 is the one spice whose per-gram figure is already cited on the page.
+
+### The checks now run by themselves — 2026-12-24
+
+`.github/workflows/verify.yml` runs `scripts-v2/verify.sh` on **every push to
+`new-additions`**, and on any pull request into `main`. GitHub marks the commit with a
+tick or a cross. **It only reads and reports** — it never edits, builds or publishes,
+and it does not run on `main`.
+
+First run: **all 9 checks passed on GitHub** (run 51664406029).
+
+Two details that matter if it ever needs rebuilding:
+- **`fetch-depth: 0` is required.** `check-live-pages.sh` compares the published commit
+  `9cb3119` against `origin/main`, so the runner needs full history, not a shallow
+  clone of the pushed commit.
+- **Nothing beyond Python and shell is needed.** `verify.sh` does not build the page, so
+  the runner needs no Node and no Playwright.
+
+**Honest limit:** `verify.sh` exits 1 on a breakage — proven in a fresh clone with a
+planted broken chip count — and a non-zero exit fails a GitHub job by definition, **but
+a red run has not actually been observed.** The first real failure will be the proof.
+
+**Trap 5 recurred during this setup.** `git ls-tree origin/new-additions` reported the
+workflow file as absent straight after a successful push; `gh api .../contents/...`
+showed it present at 1,027 bytes, and the run had already started. **Local
+remote-tracking refs go stale — ask GitHub, not the local copy.**
