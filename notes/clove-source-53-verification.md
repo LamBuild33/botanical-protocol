@@ -73,3 +73,29 @@ eugenol, the effect could be local or could come from other constituents, and no
 absorption was measured here. **The inference stands as written. Left to the user,
 per the standing instruction that those three are not to be upgraded — and the same
 restraint cuts the other way, so the note is not weakened either.**
+
+## UPDATE 2026-12-24 — methods read `[primary]`
+
+The user supplied the Methods section. It confirms the two-route design and adds
+three things the card does not say.
+
+- **The mice were immunosuppressed, and given an antibiotic.** Prednisolone
+  100 mg/kg subcutaneously one day before infection, plus tetracycline at 0·08 % in
+  the drinking water from one day before. **Not healthy animals**, and the same
+  caveat the thyme study carries.
+- **The material is right.** Cloves grown in Indonesia, dried, "milled into fine
+  powder and suspended in distilled water". **Ground clove in water**, as recorded.
+- **The amounts are volumes, and the concentration is still missing.** Each mouse got
+  **50 µl spread on and around the tongue**, or **200 µl injected intragastrically**,
+  at 3, 21, 27, 45, 51 and 69 hours after infection — **six doses over three days**.
+  The dry-matter content of the suspension was measured but its value is not in the
+  Methods, so **there is still no way to convert this to a ¼ tsp of ground clove.**
+- **Mice:** six-week-old female ICR, average 25·5 g. Infected in the mouth by cotton
+  swab, about 1×10⁶ *Candida* cells each.
+- **What was counted:** colony counts from an oral swab, from the stomach, and per
+  gram of faeces; tongue fur scored 0–4. Mann-Whitney for the scores, Student's t for
+  the log counts.
+- **Results were not supplied**, so the counts themselves are still unknown.
+
+**The card's "no amount, no group sizes and no counts" is now too flat** — the doses
+are known as volumes, and what is missing is the strength of the suspension.

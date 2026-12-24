@@ -37,6 +37,18 @@ than rewrite them in place.
   sessions as a live hazard: fetch immediately before any push, and re-read this state
   block rather than trusting a value read earlier in a conversation.
 
+**SECOND UPDATE, later on 2026-12-24 — both commit values above are stale again.**
+
+- **`origin/main` is `e309fd98`.** A second publish went out: the 18 corrected source
+  citations, the thyme rewrite and both clove rewrites. Version 1 was verified
+  unchanged through that merge and `check-live-pages.sh` passed after it.
+- **`origin/new-additions` is `106ea440`, fifteen commits ahead of `main`, six of them
+  touching the page.** Unpublished: the garlic and clove methods, the three route
+  corrections (berberine injected, garlic *Candida* intravenous, garlic *Pseudomonas*),
+  the two infection-route removals, the pomegranate rewrite and its repointed source.
+- **Read the tips with `git ls-remote`, not `git fetch`** — see trap 5. The values
+  above were read that way.
+
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
 oriignla page untouched you can go ahead."* They have **settled** that the
@@ -254,6 +266,15 @@ the note becomes a finding and gets a chip. Until then it stays prose.
     results, and 23 are the worklist.** The script holds **BASELINE = 23** and fails if
     the worklist grows, so a new finding cannot be carded without figures unnoticed.
     **Lower the baseline as the list is worked down.**
+
+    **COUNT UPDATE 2026-12-24: the worklist is 17, and the script holds BASELINE = 17.**
+    Current split: **46 carry figures, 6 state their own gap, 3 are null results, 17 are
+    the worklist.** Six findings left it this session — thyme 111, clove 51, clove 53,
+    garlic 49, berberine 34 and garlic 282 — **three of them by gaining figures and
+    three by stating their gap honestly, which is rule 10 working as intended.**
+    The script also now flags findings holding **both a dish arm and an animal arm**,
+    where figures from one can cover for the other; two are flagged and both read
+    correctly by eye.
     - **Thyme, Source 111 — DONE 2026-12-23.** Kara 2023 opened; see
       `notes/thyme-kara-2023-verification.md`. **Fourth time a dose changed a meaning,**
       and the sharpest: *"sharply cut"* rested on **no percentage existing in the paper
@@ -380,6 +401,69 @@ Practical consequence: an item can have real evidence and still not belong,
 because the route does not reach the gut. That is why mastic gum, propolis's
 dental work and cranberry's urinary work are described for what they are.
 
+**UPDATE 2026-12-24 — the scope changed. The paragraph above is stale on one point:
+the gut is no longer the target.** Kept as written, per the rule to mark records
+stale rather than rewrite them.
+
+**The user's words:** *"the protocol items will all be consumed and ingested and the
+targets are for anywhere in the body"*, then *"i changed the framing for targets all
+over the body just that it will be consumed in pill or powder form for mine"*, and
+*"i dont care how it was infected."*
+
+### What the scope now is
+
+- **The targets — parasites, bacteria, viruses, fungi, biofilms — count anywhere in
+  the body.** Blood, lung, kidney, mouth, skin. **Where the organism lives never
+  disqualifies a finding again.** Every sentence on the page that discounts evidence
+  for being outside the gut is wrong and is being removed.
+- **The protocol's own delivery is swallowed, in pill or powder form.** That is a
+  description of what the user takes. **It is not a filter for judging studies.**
+
+### The correction that matters most, because a session already got it wrong
+
+**On 2026-12-24 this session replaced one blanket dismissal with another** — the page
+used to say "wrong place, so it counts for less", and new cards started saying "not
+swallowed, so it counts for less". **The user caught it.** An injected study still
+shows what the substance does to the organism. What it does not show is whether a
+swallowed capsule delivers enough to the same place.
+
+**Keep three things separate on every card:**
+
+1. **What the substance did to the organism.** Real evidence, wherever the organism was.
+2. **How the study delivered it.** A fact to state, never a verdict.
+3. **Whether a swallowed pill or powder would reach that place.** The open question,
+   and usually unanswered.
+
+### Absorption is now the centre of the page, not a side issue
+
+If targets are body-wide and delivery is a capsule, **absorption is the bridge between
+"this kills the organism" and "this might do something for me."**
+
+**It cuts both ways, and the five absorption card notes are written on the old premise:**
+
+- **Berberine** — under 1% absorbed. Written as a straight advantage. **It is an
+  advantage for gut organisms and an obstacle for anything else.**
+- **Thyme** — thymol absorbed within minutes, little reaching the lower gut. Written as
+  a failure. **For targets outside the gut, that absorption is the delivery route.**
+
+**Neither note should simply be flipped.** The new question — does a swallowed dose
+reach useful levels in blood — is mostly unresearched, and what the page already has
+suggests it often fails: garlic's anti-*Candida* activity in volunteers' blood was gone
+by two hours, and the UK Committee on Toxicity called curcumin's absorption claim
+questionable.
+
+### What this change leaves to do
+
+- **Two group headings** still say "in the gut" — the user's wording to choose.
+- **Remaining gut-only sentences:** sage's malaria finding (*"says little about the
+  five targets on this page"*) and mastic's closing line (*"No study at any level
+  against a gut parasite"*). Sage's fungal finding ends *"not the one in your gut"* —
+  **that one is factually right** (sage really does work better on skin fungi) but
+  pinned to the wrong axis.
+- **Four findings need "the paper does not state the route"**: 192 (read, absent),
+  165, 167 and 204 (paywalled or login-only).
+- **The five absorption notes**, per the above.
+
 ### A standard the user set explicitly
 
 *"I never agreed to that rule about tiers beating a comparator because often it
@@ -436,6 +520,7 @@ side. Run it with the page checks.
 | **G** | **Notes vocabulary or notes content reaching the reader** | `[aggregator]` was published onto a page whose own rule is to spell jargon out. A Cautions entry opened by narrating the page's editorial history — "this page used to flag lead under turmeric alone" — to a reader with no idea what it used to say. | not machine-checkable — rule 9 |
 | **H** | **A finding carded from an abstract, where the amount lives in the methods** | Thyme's *"sharply cut Cryptosporidium"* — the paper publishes no percentage anywhere. Pomegranate beat the drug **at twenty times its dose**; ginger lost **at a twenty-fifth** of black seed's; black seed's worm result **missed the intestine**, the one compartment this page is about. | check: `scripts-v2/check-thin-findings.py` |
 | **I** | **A citation naming the wrong entry after the list was renumbered** | 18 card citations named an entry **two places past the paper their own link pointed at**. Garlic's dose-gap caution printed *Source 285*, which is a pomegranate paper. Cause: **two papers were entered in the list a second time** (159/280 and 275/288), and each mid-list insertion pushed every later entry down one. | check: `scripts-v2/check-citation-targets.py` |
+| **J** | **A citation that is internally consistent and still points at the wrong document** | Source 285's link went to a ResearchGate page for **a different paper** — a pomegranate cancer review — while the card described a rat thrush study. **No check can catch this:** the finding and the entry pointed at the same URL, so they agreed with each other and were both wrong. | no check possible — open the link and read it |
 
 ### The rules
 
@@ -534,6 +619,38 @@ side. Run it with the page checks.
     enough to catch them all would flag most of the page. **A noisy check gets ignored,
     and an ignored check is worse than none.** This one is read by eye when a card is
     opened, which is when the source is in front of you anyway.
+
+13. **Record how the treatment was given. Never record how the animal was infected.**
+    **The user's instruction, 2026-12-24: "i dont care how it was infected."** Two cards
+    had attached the infection's route to the treatment — olive leaf's *"the mice were
+    infected by injection rather than by eating anything"* and black seed's *"the yeast
+    was injected into the bloodstream"* — and offered it as a reason to discount the
+    finding. **Neither was ever relevant.**
+    - **The defect is mislabelling, not missing data.** Both papers stated a route and it
+      was read onto the wrong thing. **Write "treated by mouth", "treated by injection"**
+      — name the treatment explicitly, so a route found in the methods cannot drift onto
+      the wrong half of the study.
+    - **Do not add a field for the infection route.** An earlier draft of this rule asked
+      for both routes recorded separately. **The user saw the flaw: that makes an
+      irrelevant fact into something that must be collected, and turns a complete finding
+      into one that looks incomplete.**
+    - **A missing treatment route never drops a finding.** Where the paper does not say,
+      print that it does not say, per rule 10's second limb.
+
+14. **Open a source's link and confirm it is the paper the finding describes.** This
+    cannot be automated. `check-citation-targets.py` compares a citation's link with
+    the entry it names; when both point at the wrong paper, both agree and both pass.
+    **The only test is a human opening the link.**
+    - **Source 285's own entry admitted it**: "reached only through a summary page that
+      lists other papers alongside it". **It was carded anyway.** Rule 1 already forbids
+      carding from an aggregator; the warning was written down and then ignored.
+    - **The backlog, counted 2026-12-24.** Three sources sit on aggregator domains and
+      are cited: **210, 216** and 285 before it was repointed. **Eight entries say in
+      their own words that they were not read in full and are cited anyway: 165, 167,
+      192, 202, 204, 218, 285, 290.**
+    - **An entry that admits it was not read in full is a card waiting to be wrong.**
+      Treat that sentence as a work item, not a disclaimer. 285 was the first one
+      opened, and the paper turned out to contradict itself twice.
 
 ### Working in this environment — two refusals and the three lessons
 
