@@ -1,3 +1,12 @@
+<!-- SNAPSHOT: 2026-12-18 -->
+> **Research snapshot, 2026-12-18.** This file records what was found in a past
+> pass. **It does not describe the page as it stands now.** Any claim here
+> about what the page does or does not contain must be re-checked against
+> `src/protocol-v2.html` before it is used or repeated. Three such claims
+> were repeated from these files on 2026-12-23 and all three were wrong.
+> (Dated by content, not by git: corrections applied on 2026-12-23/24 touched
+> this file without making its research current.)
+
 # Per-target evidence audit of the 23 items on the page
 
 Follows the procedure in `notes/research-handoff.md`. One item per section.
@@ -49,7 +58,7 @@ Animal, swallowed:
 - Broiler chickens, mixed *Eimeria*, earlier study reporting reduced oocyst
   counts and lesion scores with fennel seed essential oil. Numbers not
   verified. Not counted.
-  https://researchgate.net/publication/371307208_EVALUATION_OF_ANTICOCCIDIAL_ACTIVITY_OF_ESSENTIAL_OIL_OF_FOENICULUM_VULGARE_FENNEL_SEEDS_IN_BROILER_CHICKS
+  https://researchgate.net/publication/371307208_EVALUATION_OF_ANTICOCCIDIAL_ACTIVITY_OF_ESSENTIAL_OIL_OF_FOENICULUM_VULGARE_FENNEL_SEEDS_IN_BROILER_CHICKS [aggregator]
 
 Animal, injected (not swallowed):
 
@@ -92,7 +101,7 @@ Lab:
   lowered *S. aureus* toxin expression (alpha-toxin, enterotoxins, TSST-1).
   https://www.remedypublications.com/open-access/fennel-foeniculum-vulgare-mill-a-common-spice-with-unique-medicinal-properties-874.pdf
 - Essential oil, MIC vs *E. coli* 0.0781%; activity called moderate overall.
-  https://www.researchgate.net/publication/323258470_In_Vitro_Test_Of_Antimicrobial_Activity_Of_Foeniculum_Vulgare_MillFennel_Essential_Oil
+  https://www.researchgate.net/publication/323258470_In_Vitro_Test_Of_Antimicrobial_Activity_Of_Foeniculum_Vulgare_MillFennel_Essential_Oil [aggregator]
 - Fennel essential oil vs MRSA, *P. aeruginosa*, *E. coli*: MIC 0.313–1.25
   mg/mL; fennel honey far weaker (87–190 mg/mL). Antibiotics beat both.
   https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11596660/
@@ -124,7 +133,7 @@ Lab:
   https://www.scielo.br/j/bjb/a/nphvn3NQHZYpxcGW5Qy9kyv/?lang=en
 - Fennel essential oil vs three *C. albicans* strains (lab, human lung,
   ATCC 10231).
-  https://www.researchgate.net/publication/289655817_Antifungal_properties_of_Foeniculum_vulgare_Carum_carvi_and_Eucalyptus_sp_essential_oils_against_Candida_albicans_strains
+  https://www.researchgate.net/publication/289655817_Antifungal_properties_of_Foeniculum_vulgare_Carum_carvi_and_Eucalyptus_sp_essential_oils_against_Candida_albicans_strains [aggregator]
 - Fennel extract vs *C. albicans* and *Aspergillus* species including
   *A. flavus*.
 - Pomegranate / *Acacia nilotica* / cumin / fennel vs *C. albicans*, in vitro.
@@ -136,7 +145,7 @@ Lab:
   (RNA virus); reported potent. Orhan 2012.
 - Ethanolic extract: 21.95% inhibition of herpes simplex and 13.14% of
   Coxsackievirus B4. Called moderate. Suleiman & Helal 2022.
-  https://www.researchgate.net/publication/356971117_Chemical_constituents_and_potential_pleiotropic_activities_of_Foeniculum_vulgare_Fennel_ethanolic_extract_in_vitro_approach
+  https://www.researchgate.net/publication/356971117_Chemical_constituents_and_potential_pleiotropic_activities_of_Foeniculum_vulgare_Fennel_ethanolic_extract_in_vitro_approach [aggregator]
 - Crude seed extract vs influenza virus, noted in review.
 - Bird flu H5N1, Dorra 2019 (already in `notes/saved-research.md`).
   https://journals.ekb.eg/article_29464.html
@@ -262,7 +271,7 @@ Human, swallowed — **new, the page currently claims nothing for parasites**:
   review reports 79.8% and calls it similar to metronidazole. **Context:** other
   trials put metronidazole at about 90% and mebendazole at 86% in children, so
   "similar to metronidazole" is generous.
-  https://www.researchgate.net/publication/290814525_Efficacy_of_various_drugs_for_treatment_of_Giardia_lamblia_infection_in_children
+  https://www.researchgate.net/publication/290814525_Efficacy_of_various_drugs_for_treatment_of_Giardia_lamblia_infection_in_children [aggregator]
 
 Animal. A 2025 review tabulates these; several are negative.
 https://pmc.ncbi.nlm.nih.gov/articles/PMC12539513/
@@ -302,7 +311,7 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC12539513/
 - *Giardia*, mice, propolis vs metronidazole in acute infection: therapeutic
   efficacy 51% vs 55%; the two combined beat either alone. Abdel-Fattah & Nada
   2007.
-  https://www.researchgate.net/publication/5918009_Effect_of_propolis_versus_metronidazole_and_their_combined_use_in_treatment_of_acute_experimental_giardiasis
+  https://www.researchgate.net/publication/5918009_Effect_of_propolis_versus_metronidazole_and_their_combined_use_in_treatment_of_acute_experimental_giardiasis [aggregator]
 
 ### Bacteria
 
@@ -396,7 +405,7 @@ New:
   https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10998313/
 - Gingivitis, randomized controlled trial, 60 patients: 20% propolis mouthwash
   vs chlorhexidine, plaque index and four plaque organisms measured.
-  https://www.researchgate.net/publication/361762230_Evaluation_of_clinical_and_antimicrobial_efficacy_of_propolis_mouthwash_in_treatment_of_gingivitis_A_randomized_controlled_clinical_trial
+  https://www.researchgate.net/publication/361762230_Evaluation_of_clinical_and_antimicrobial_efficacy_of_propolis_mouthwash_in_treatment_of_gingivitis_A_randomized_controlled_clinical_trial [aggregator]
 - Typified propolis, randomized double-blind placebo-controlled trial, salivary
   mutans streptococci and lactobacilli.
 - Dental varnish, randomized double-blind, 75 children aged 36–71 months. 2.5%
@@ -432,7 +441,7 @@ characterisation paper describes ESIT12 as a micronised European brown poplar
 propolis powder standardised to a minimum of 12% total polyphenols. PLT Health,
 whose sell sheet the page cites, is the distributor, not the maker.
 https://www.fytexia.com/en/health-areas/immunity-antioxidant-homeostasis/immune-respiratory-health-promunel/
-https://www.researchgate.net/publication/323900340_Chemical_Composition_and_Antioxidant_Activity_of_Propolis_Prepared_in_Different_Forms_and_in_Different_Solvents_Useful_for_Finished_Products
+https://www.researchgate.net/publication/323900340_Chemical_Composition_and_Antioxidant_Activity_of_Propolis_Prepared_in_Different_Forms_and_in_Different_Solvents_Useful_for_Finished_Products [aggregator]
 
 **Why that matters.** Poplar-type is exactly the one type the 2026 *Populus*
 review said the clinical data are limited to. So Promunel sits inside the type
@@ -573,7 +582,7 @@ dish — one study killed all isolates at 50 µg/mL, another put the MIC at
 0.0625 mg/mL, another saw inhibition at 10 µg/mL — but a review of *C. annuum*
 constituents records that **other authors reported capsaicin has no in vivo
 efficacy in treating *H. pylori***. Strong in the dish, nothing in the body.
-https://www.researchgate.net/publication/6793111_New_Constituents_of_Sweet_Capsicum_annuum_L_Fruits_and_Evaluation_of_Their_Biological_Activity
+https://www.researchgate.net/publication/6793111_New_Constituents_of_Sweet_Capsicum_annuum_L_Fruits_and_Evaluation_of_Their_Biological_Activity [aggregator]
 https://microbiologyjournal.org/in-vitro-anti-helicobacter-pylori-activity-of-capsaicin/
 
 Animal, injected, and **not an antibacterial result**:
@@ -763,7 +772,7 @@ mice. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4944089/
   proliferation and **significantly improved the therapeutic effect of
   rifampicin — but piperine alone did not reduce *M. tuberculosis* colony
   counts.** An adjuvant effect, not an antibacterial one.
-  https://www.researchgate.net/publication/262196360_Protective_efficacy_of_piperine_against_Mycobacterium_tuberculosis
+  https://www.researchgate.net/publication/262196360_Protective_efficacy_of_piperine_against_Mycobacterium_tuberculosis [aggregator]
 - Piperine's antitubercular activity in a dish was reported as **MIC above
   3000 µg/mL**, which is essentially inactive, while it does inhibit the
   Rv1258c efflux pump at concentrations as low as 2 mg/L. The activity is in
@@ -1387,7 +1396,7 @@ patients by design.** The Mintoil randomised trial explicitly excluded people
 with small intestinal bacterial overgrowth, lactose intolerance and coeliac
 disease because their symptoms mimic IBS. So the strong human evidence was
 generated in people specifically screened to *not* have a bacterial overgrowth.
-https://www.researchgate.net/publication/6402827_Peppermint_oil_MintoilR_in_the_treatment_of_irritable_bowel_syndrome_A_prospective_double_blind_placebo-controlled_randomized_trial
+https://www.researchgate.net/publication/6402827_Peppermint_oil_MintoilR_in_the_treatment_of_irritable_bowel_syndrome_A_prospective_double_blind_placebo-controlled_randomized_trial [aggregator]
 
 Not counted: a rat SIBO model treated with a probiotic containing coconut oil
 and **traces** of a peppermint-lemon-patchouli essential oil blend. Traces, in
@@ -1759,7 +1768,7 @@ https://www.mdpi.com/2304-6767/14/9/604
 - Thymol and carvacrol against herpes simplex virus 1: **IC50 of 7 µM, with
   HSV-1 90% inactivated within one hour**. The authors propose them as
   candidates for **topical** application to reduce transmission.
-  https://www.researchgate.net/publication/230666047_Inhibition_of_Herpes_Simplex_Virus_Type_1_by_Thymol-Related_Monoterpenoids
+  https://www.researchgate.net/publication/230666047_Inhibition_of_Herpes_Simplex_Virus_Type_1_by_Thymol-Related_Monoterpenoids [aggregator]
 - Aqueous *T. vulgaris* extracts inhibited HSV-1, HSV-2 **and an
   acyclovir-resistant HSV-1 strain** in RC-37 cells by plaque reduction
   (Nolkemper et al.).
@@ -1831,10 +1840,21 @@ the protocol.
 ## Sage — audit complete 2026-12-18
 
 *Salvia officinalis* L., dried leaf. Page item id `sage`, "In the cup", 1/8 tsp
-(1/4 tsp maximum, weight-based), **Short-term tag, 2 weeks maximum**, sources
+(1/4 tsp maximum, **NOT weight-based** — corrected 2026-12-23; the page's sage
+row reads "2 weeks at most", and its output panel says "Not weight-based".
+Compare the clove row, which does read "changes with your weight"), **Short-term
+tag, 2 weeks maximum**, sources
 4/5, research cards at Sources 88–90.
 
 Audited after the user added it back on 2026-12-18, having skipped it earlier.
+
+**>>> STALE AS OF 2026-12-20 — READ THIS FIRST. <<<** The paragraph below was
+written before the sage germ card existed. **v2 now carries a sage germ card with
+all five targets chipped** (Parasites/Animal, Bacteria/"Human, in the mouth",
+Viruses/"Human, on the skin", Fungi/Lab, Biofilm/Lab), Sources 248–252, added
+2026-12-20. **Do not repeat the "no germ card" claim — it was repeated on
+2026-12-23 from this paragraph without checking the page, and was wrong.** What
+remains uncarded is listed in `research-handoff.md` open item 9.
 
 **The page carries no germ research card for sage at all.** Its three cards are
 Menopause / Human ×2 and Memory / Animal. For an item on a protocol aimed at
@@ -1873,21 +1893,37 @@ reminder that sage chemotype varies as much as thyme's.
 So on the evidence found, **sage's thujone cost buys none of its germ
 activity.** Two readings follow, and the choice is the user's:
 
-1. If thujone is the reason for the 2-week cap, the weight-based limit and a
-   shared budget with wormwood, and thujone is not delivering the antimicrobial
-   effect, then sage is paying a safety price for nothing on the five targets.
+1. If thujone is the reason for the 2-week cap and a shared budget with wormwood,
+   and thujone is not delivering the antimicrobial effect, then sage is paying a
+   safety price for nothing on the five targets.
+   **[CORRECTED 2026-12-23: "the weight-based limit" was struck from this
+   sentence. Sage has no weight-based limit — the EMA figure is 6 mg per *person*
+   per day, and the page says "Not weight-based". The per-kg figure in the record
+   (10 ug/kg/day, safety factor 500) is from a review and never went on the page.
+   So sage's thujone cost was overstated here: it pays the 2-week cap, not two
+   separate costs.]**
+   **RESOLVED by the user 2026-12-23: sage's non-thujone evidence justifies the
+   cap. Sage stays as a protocol item.**
 2. Or: a **low-thujone sage** would keep the manool, safficinolide and sageone
    and drop the cost. *Salvia lavandulifolia* (Spanish sage) is the recognised
    low-thujone species — but it is a **different species**, so none of the
    *S. officinalis* evidence above transfers to it under handoff rule 4.
 
-### A discrepancy to resolve before deciding on wormwood
+### A discrepancy to resolve before deciding on wormwood — RESOLVED 2026-12-23
+
+**Settled: 6.0 mg is current; 3 mg is wormwood's pre-2012 limit, superseded.**
+The current EU wormwood monograph says "The daily exposure has to be below
+6.0 mg" and gives no 3 mg figure. Sage's old limit was 5 mg, raised to 6.0 mg.
+Full chain and primary sources: `notes/thujone-limit-verification.md`.
+**The page is correct as published; no page edit needed.** The text below is
+kept for the reasoning only.
 
 The two items share a thujone budget, and the record currently holds **two
 different EMA figures**:
 
 - The handoff's wormwood section: **3 mg thujone per person per day** (EU limit
-  for wormwood herb).
+  for wormwood herb). **[SUPERSEDED — this was wormwood's pre-2012 limit. The
+  current monograph says 6.0 mg and gives no 3 mg figure.]**
 - The page's sage source 5: **6.0 mg thujone per person per day, 2 weeks
   maximum** (EMA public statement on *Salvia officinalis* aetheroleum).
 
@@ -1917,28 +1953,65 @@ question.
   Peppermint (Source 165) reportedly beat albendazole on muscle larvae. These
   three can be read side by side.
 
-- **Mice, malaria (*Plasmodium berghei*).** Methanol leaf extract **by mouth**
-  in curative, suppressive and prophylactic models at 250, 500 and 1,000 mg/kg:
-  parasite suppression of **37.13%, 57.18% and 66.80%**, against 74.38% for the
-  positive control. Dose-dependent, and the best dose still below the drug.
-  https://www.researchgate.net/publication/257875643_Wild_sage_Salvia_officinalis_as_a_potential_anti-malarial_drug
+- **>>> STRUCK 2026-12-23 — THIS WAS NEVER A MOUSE STUDY. <<<** The link below is
+  Akkawi et al., *Malaria Journal* 2012;11(Suppl 1):P3 — a **conference poster**
+  running a **β-hematin test-tube assay**. No mice, no infection, no route. The
+  figures recorded here (37.13/57.18/66.80 vs 74.38) belong to the **next entry**,
+  Mokogwu 2024. The ResearchGate page for the poster displays the Mokogwu abstract
+  alongside it, which is where they were lifted from. **Do not count this as one of
+  sage's swallowed animal studies — the real count is three, not four.** Full write-up:
+  `notes/sage-card-verification.md`. Original text, kept for the record: *"Mice,
+  malaria (Plasmodium berghei). Methanol leaf extract by mouth in curative,
+  suppressive and prophylactic models at 250, 500 and 1,000 mg/kg: parasite
+  suppression of 37.13%, 57.18% and 66.80%, against 74.38% for the positive control."*
+  https://www.researchgate.net/publication/257875643_Wild_sage_Salvia_officinalis_as_a_potential_anti-malarial_drug [aggregator]
 - **Mice, malaria, second study** reporting in vivo antiplasmodial activity
   **together with liver function profiles** — relevant given the thujone
   question. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11837798/
 - **Mice, *Syphacia obvelata*, *Aspiculuris tetraptera* and *Hymenolepis
-  nana*.** Ethanol extracts reduced parasite eggs per gram of faeces;
-  niosome-encapsulated sage extract was the most stable and effective
-  preparation. Amirmohammadi et al. 2014.
+  nana*.** Ethanol extracts reduced parasite eggs per gram of faeces.
+  Amirmohammadi et al., *Asian Pac J Trop Dis* 2014;4(Suppl 1):S250–S254.
+  **[verified at the publisher 2026-12-23: four groups — sage ethanol extract
+  150 mg/kg, *A. abrotanum* ethanol extract 150 mg/kg, mebendazole 10 mg/kg,
+  distilled water. Sage was tested alone. The abstract reports ONE combined figure
+  across the three parasites, not a result per arm.]**
+  **[CORRECTED: the claim that "niosome-encapsulated sage extract was the most
+  stable and effective preparation" does not appear in the publisher's abstract,
+  which describes a plain ethanol extract in distilled water. Treat as
+  mis-attributed until someone reads the full text.]** **Now carded as Source 273.**
 - Lab: *Leishmania major* promastigotes and amastigotes, methanolic leaf
   extract (Nikmehr et al.).
 
 ### Bacteria — human evidence, all in the mouth or throat
 
+**>>> VERIFIED AT SOURCE 2026-12-23. Three of these cannot carry a germ chip. <<<**
+The page's chips encode what was measured in whom. **These three measured no
+organism at all** and so support no Bacteria chip under the mechanism framing:
+- **The periodontitis gel** (Cureus 2024;16(4):e58582, 14 patients): "Microbial
+  measures: None" — bleeding, pocket depth and attachment level only.
+- **The 15% throat spray** (Hubbert): every endpoint is a pain score; patients
+  positive for group A streptococcus were **excluded**; authors are affiliated with
+  the maker.
+- **The echinacea/sage spray** (Schapowal, 154 patients): symptom score, a
+  **combination** product, a **non-inferiority** design, sponsored by A. Vogel AG.
+  Reported per-protocol n is 133 in one place and 143 in another.
+
+**A fourth is unusable for a different reason:** the Pak J Med Health Sci 2023
+mouthwash comparison calls itself an "in-vivo preclinical experimental study" in
+its Methods and an "in-vitro experiment" in its Conclusion, its two tables give
+different group means, and its Discussion claims better efficacy than the standard
+rinse when its own statistics show no difference (p = 0.125). **You cannot assign a
+chip to a paper that cannot say whether it was done in people or in a dish.**
+
+**So the only trial here with a real colony count is the mouthwash one, already
+carded as Source 249** — and a meta-analysis that includes it is now carded against
+it as Source 274. See `notes/sage-card-verification.md`.
+
 - **Sage mouthwash against *Streptococcus mutans* in dental plaque**,
   randomised clinical trial in 11–14 year-olds, plaque sampled at baseline and
   after 21 days: **sage mouthwash significantly reduced the colony count
   (P = 0.001)**. A genuine colony-count outcome, not just symptoms.
-  https://www.researchgate.net/publication/282742321_The_antibacterial_effect_of_sage_extract_Salvia_officinalis_mouthwash_against_Streptococcus_mutans_in_dental_plaque_A_randomized_clinical_trial
+  https://www.researchgate.net/publication/282742321_The_antibacterial_effect_of_sage_extract_Salvia_officinalis_mouthwash_against_Streptococcus_mutans_in_dental_plaque_A_randomized_clinical_trial [aggregator]
 - **Sage gel in periodontitis**, split-mouth randomised controlled trial,
   14 patients, applied after root surface debridement against untreated control
   sites: significantly improved clinical periodontal parameters. An adjunct to
@@ -2132,7 +2205,7 @@ Second human study, a **combination**: Chedid et al., *Glob Adv Health Med*
 **23 of 67 (34%)** on rifaximin, **P = 0.24 — not statistically significant**.
 The paper's "at least as effective" is a non-inferiority reading of an
 underpowered, self-selected comparison.
-https://www.semanticscholar.org/paper/Herbal-Therapy-Is-Equivalent-to-Rifaximin-for-the-Chedid-Dhalla/a87933c021e8c6579c94cc002e48cf0cf47e23c2
+https://www.semanticscholar.org/paper/Herbal-Therapy-Is-Equivalent-to-Rifaximin-for-the-Chedid-Dhalla/a87933c021e8c6579c94cc002e48cf0cf47e23c2 [aggregator]
 
 **But this study is unusually relevant to this protocol.** Only one of the two
 herbal arms contained oregano: **Candibactin-AR, which combines thyme oil and
@@ -2183,7 +2256,7 @@ Three animal studies, one of them **swallowed and systemic**:
 - **Vaginal candidiasis in immunosuppressed rats**, prophylaxis and treatment:
   **carvacrol eradicated the vaginal fungal burden**, while eugenol cut colony
   counts 98.9% at 10 days.
-  https://www.researchgate.net/publication/8258262_Evaluation_of_carvacrol_and_eugenol_as_prophylaxis_and_treatment_of_vaginal_candidiasis_in_an_immunosuppressed_rat_model
+  https://www.researchgate.net/publication/8258262_Evaluation_of_carvacrol_and_eugenol_as_prophylaxis_and_treatment_of_vaginal_candidiasis_in_an_immunosuppressed_rat_model [aggregator]
 
 Lab: fungicidal rather than merely fungistatic against *C. albicans* at
 0.05–0.2% v/v, with comparable values for *C. glabrata*, *C. krusei* and

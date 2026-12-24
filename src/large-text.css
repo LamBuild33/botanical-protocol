@@ -46,8 +46,11 @@ input[type=number], select, button.reset { font-size: 1.1rem; min-height: 52px; 
   .lt3 td:first-child { grid-column: 1 / -1; }
   .lt3 td:nth-child(2)::before { content: "Suggested"; }
   .lt3 td:nth-child(3)::before { content: "Maximum"; }
-  .ltable:not(.lt3) td:nth-child(2)::before { content: "Suggested"; }
+  .ltable:not(.lt3):not(.lttol) td:nth-child(2)::before { content: "Suggested"; }
   .ltable.lthow td:nth-child(2)::before { content: "How long"; }
+  .ltable.lttol td:nth-child(2)::before { content: "What people reported"; }
+  .ltable.lttol td:nth-child(3)::before { content: "How often"; }
+  .ltable.lttol td:nth-child(4)::before { content: "What to do"; }
   .ltable tr.grp { display: block; padding: 16px 0 0; border-bottom: 0; }
   .ltable tr.grp th { display: block; padding: 0 0 6px; }
   .ltable td:nth-child(n+2)::before { display: block; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }

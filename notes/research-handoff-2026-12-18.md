@@ -1,3 +1,12 @@
+<!-- SNAPSHOT: 2026-12-18 -->
+> **Research snapshot, 2026-12-18.** This file records what was found in a past
+> pass. **It does not describe the page as it stands now.** Any claim here
+> about what the page does or does not contain must be re-checked against
+> `src/protocol-v2.html` before it is used or repeated. Three such claims
+> were repeated from these files on 2026-12-23 and all three were wrong.
+> (Dated by content, not by git: corrections applied on 2026-12-23/24 touched
+> this file without making its research current.)
+
 # Research handoff — deep audit of items against the five targets
 
 Written 2026-12-18. Read this first if you are picking up the research work.
@@ -147,7 +156,11 @@ Side-effect results not yet read. https://pubmed.ncbi.nlm.nih.gov/17240130/
 
 Safety:
 
-- EU limit for wormwood herb: 3 mg thujone per person per day.
+- **CORRECTED 2026-12-23 — this figure is superseded.** It read "EU limit for
+  wormwood herb: 3 mg thujone per person per day", citing the link below, which
+  **says 6 mg**. 3 mg was wormwood's pre-2012 case-by-case limit; the current
+  monograph says "The daily exposure has to be below 6.0 mg." See
+  `notes/thujone-limit-verification.md`.
   https://www.ema.europa.eu/en/documents/scientific-guideline/public-statement-use-herbal-medicinal-products-containing-thujone-revision-1_en.pdf
 - Stricter per-weight figure in one review: 10 µg/kg body weight per day, with a
   safety factor of 500. About 0.7 mg/day at 70 kg (that is our arithmetic, not

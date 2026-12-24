@@ -1,3 +1,12 @@
+<!-- SNAPSHOT: 2026-12-19 -->
+> **Research snapshot, 2026-12-19.** This file records what was found in a past
+> pass. **It does not describe the page as it stands now.** Any claim here
+> about what the page does or does not contain must be re-checked against
+> `src/protocol-v2.html` before it is used or repeated. Three such claims
+> were repeated from these files on 2026-12-23 and all three were wrong.
+> (Dated by content, not by git: corrections applied on 2026-12-23/24 touched
+> this file without making its research current.)
+
 # Inverted search — parasites
 
 Started 2026-12-18. A different question from `per-target-audit.md`: that file
@@ -153,7 +162,7 @@ Separately, and more strikingly, a *Piper longum* **formulation** (reported as
 preparation described as "very famous in folk medicine for the treatment of
 helminthiasis and chronic dysentery") produced **dose-dependent parasitic
 clearance of 62%, 79% and 98% at 225, 450 and 900 mg/kg.**
-https://pdfs.semanticscholar.org/bf7b/de4278d1f25b7c422fa4f54832d7e9a8b571.pdf
+https://pdfs.semanticscholar.org/bf7b/de4278d1f25b7c422fa4f54832d7e9a8b571.pdf [aggregator]
 
 **Caveats:** mouse models; the 98% figure is for a **multi-ingredient Ayurvedic
 formulation, not the plain spice** (rule 5, and the stronger result is the less
@@ -430,11 +439,12 @@ people assume.
    a regulated neurotoxin source.
 3. **Thujone, and a discrepancy the page hasn't resolved.** Adding wormwood would
    put a **second thujone source** into a protocol that already contains sage, so
-   the page's thujone calculator would have to cover both. **And the handoff still
-   records an unresolved conflict: 3 mg/day for wormwood against the page's
-   Source 5 figure of 6.0 mg/day from the EMA sage statement.** That open question
-   should be settled before any second thujone source is even considered — the
-   per-target audit flagged it as directly blocking this decision.
+   the page's thujone calculator would have to cover both. **The 3 mg vs 6.0 mg conflict recorded
+   here is RESOLVED (2026-12-23): 6.0 mg is current, 3 mg is wormwood's pre-2012
+   limit, superseded** — see `notes/thujone-limit-verification.md`. So the budget
+   no longer blocks this decision. **It does not argue for wormwood either:** the
+   blocker is now the dose gap, about **10–30x** between the studied dose and what
+   a commercial product delivers. See `notes/wormwood-evidence-recheck.md`.
 
 **One thing worth recording whatever is decided:** the handoff notes that earlier
 sessions skipped wormwood for safety, **but that reason is not written anywhere in
