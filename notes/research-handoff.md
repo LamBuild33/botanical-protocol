@@ -380,6 +380,69 @@ Practical consequence: an item can have real evidence and still not belong,
 because the route does not reach the gut. That is why mastic gum, propolis's
 dental work and cranberry's urinary work are described for what they are.
 
+**UPDATE 2026-12-24 — the scope changed. The paragraph above is stale on one point:
+the gut is no longer the target.** Kept as written, per the rule to mark records
+stale rather than rewrite them.
+
+**The user's words:** *"the protocol items will all be consumed and ingested and the
+targets are for anywhere in the body"*, then *"i changed the framing for targets all
+over the body just that it will be consumed in pill or powder form for mine"*, and
+*"i dont care how it was infected."*
+
+### What the scope now is
+
+- **The targets — parasites, bacteria, viruses, fungi, biofilms — count anywhere in
+  the body.** Blood, lung, kidney, mouth, skin. **Where the organism lives never
+  disqualifies a finding again.** Every sentence on the page that discounts evidence
+  for being outside the gut is wrong and is being removed.
+- **The protocol's own delivery is swallowed, in pill or powder form.** That is a
+  description of what the user takes. **It is not a filter for judging studies.**
+
+### The correction that matters most, because a session already got it wrong
+
+**On 2026-12-24 this session replaced one blanket dismissal with another** — the page
+used to say "wrong place, so it counts for less", and new cards started saying "not
+swallowed, so it counts for less". **The user caught it.** An injected study still
+shows what the substance does to the organism. What it does not show is whether a
+swallowed capsule delivers enough to the same place.
+
+**Keep three things separate on every card:**
+
+1. **What the substance did to the organism.** Real evidence, wherever the organism was.
+2. **How the study delivered it.** A fact to state, never a verdict.
+3. **Whether a swallowed pill or powder would reach that place.** The open question,
+   and usually unanswered.
+
+### Absorption is now the centre of the page, not a side issue
+
+If targets are body-wide and delivery is a capsule, **absorption is the bridge between
+"this kills the organism" and "this might do something for me."**
+
+**It cuts both ways, and the five absorption card notes are written on the old premise:**
+
+- **Berberine** — under 1% absorbed. Written as a straight advantage. **It is an
+  advantage for gut organisms and an obstacle for anything else.**
+- **Thyme** — thymol absorbed within minutes, little reaching the lower gut. Written as
+  a failure. **For targets outside the gut, that absorption is the delivery route.**
+
+**Neither note should simply be flipped.** The new question — does a swallowed dose
+reach useful levels in blood — is mostly unresearched, and what the page already has
+suggests it often fails: garlic's anti-*Candida* activity in volunteers' blood was gone
+by two hours, and the UK Committee on Toxicity called curcumin's absorption claim
+questionable.
+
+### What this change leaves to do
+
+- **Two group headings** still say "in the gut" — the user's wording to choose.
+- **Remaining gut-only sentences:** sage's malaria finding (*"says little about the
+  five targets on this page"*) and mastic's closing line (*"No study at any level
+  against a gut parasite"*). Sage's fungal finding ends *"not the one in your gut"* —
+  **that one is factually right** (sage really does work better on skin fungi) but
+  pinned to the wrong axis.
+- **Four findings need "the paper does not state the route"**: 192 (read, absent),
+  165, 167 and 204 (paywalled or login-only).
+- **The five absorption notes**, per the above.
+
 ### A standard the user set explicitly
 
 *"I never agreed to that rule about tiers beating a comparator because often it
