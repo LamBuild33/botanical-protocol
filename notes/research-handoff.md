@@ -17,6 +17,26 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | Sources | `protocol.html` 224 · `protocol-v2.html` **310** |
 | Chips in v2 | ok 77 · near 90 · none 74 |
 
+**UPDATE 2026-12-23 — the two commit rows above are stale; v2 has been published.**
+Kept as written rather than edited, per the user's rule to mark records stale rather
+than rewrite them in place.
+
+- **`origin/main` is now `cbacfbf`** (pushed 2026-12-24 06:39 UTC), which merged
+  `new-additions` at **`b7fd90d`** into `f0317f4`. The branch row's advice holds: read
+  `git log` rather than trusting any hash written here.
+- **The publish touched three files: `src/protocol-v2.html`, `v2/index.html` and
+  `src/large-text.css`.** No version-1 file, no script and no image was in the commit,
+  and `./scripts-v2/check-live-pages.sh` printed OK afterwards. Live `v2/index.html` is
+  byte-identical to the build verified from `src/protocol-v2.html` before the merge.
+- **Expect `src/protocol.html` to differ from `9cb3119` — that is correct, not a
+  regression.** It gained sources 219–224 after that build, as the changelog records.
+  The frozen thing is the two built live pages, which the guard script compares. Do not
+  widen the guard to the source file without reading that entry first.
+- **Another session performed this merge.** It was already on `origin/main` when a
+  second session went to run it, minutes after the user approved. Treat concurrent
+  sessions as a live hazard: fetch immediately before any push, and re-read this state
+  block rather than trusting a value read earlier in a conversation.
+
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
 oriignla page untouched you can go ahead."* They have **settled** that the
@@ -1477,3 +1497,24 @@ byte-identical, pre-render blocks 4 → 4, live pages identical to 9cb3119. See
   append. A second attempt to diagnose the refusal by writing the same content
   elsewhere was also refused, and rightly. Item 15 now carries an appended UPDATE with
   its original text untouched.
+
+### 2026-12-23 — v2 published to `main` (commit `cbacfbf`)
+
+The second merge of `main`, and the first that carried page content rather than the
+build path. **Version 1 was unchanged by it**, verified three ways: the commit's own
+file list, a diff of the version-1 paths across the merge, and the guard script.
+
+**Why it went out before open item 12 was finished.** The live v2 page was missing
+safety material that the draft had carried since 2026-12-23: clove in the blood-thinner
+entry (eugenol and the INR 13.2 case), turmeric liver injury at 500 mg/day, cinnamon
+with a statin, the open FDA ground-cinnamon lead alert, the spice-wide heavy-metals
+entry, and the bitter-seed caution. Holding those back to finish a precision pass on
+research-card wording was the worse trade. **The thin Animal findings of item 12 went
+live as they stand** — they were already live in their shorter form, so publishing did
+not worsen that gap, and the per-card fixes can follow in a second update.
+
+Also carried: the tolerability section, split berberine (500 mg morning and evening),
+ground pumpkin seeds moved into the morning smoothie, the group-4 heading, and the
+sage, ginger, garlic, pomegranate, black seed, cinnamon, papaya and soursop card work.
+
+**Items 13 and 14 remain parked with the user** and were not touched by the publish.
