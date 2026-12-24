@@ -238,6 +238,28 @@ the note becomes a finding and gets a chip. Until then it stays prose.
     reopening each source anyway. **Not a correction: these findings are thin, not
     wrong.**
 
+    **UPDATE 2026-12-23 — the count is now measured, not remembered.** Every number
+    this item has carried (35, "about 32", 30) was counted by hand and none agreed.
+    `scripts-v2/check-thin-findings.py` sorts the Animal-chip germ findings into four
+    buckets and prints what it matched and what it subtracted. As of thyme's rewrite:
+    **72 Animal germ findings — 42 carry figures, 4 state their own gap, 3 are null
+    results, and 23 are the worklist.** The script holds **BASELINE = 23** and fails if
+    the worklist grows, so a new finding cannot be carded without figures unnoticed.
+    **Lower the baseline as the list is worked down.**
+    - **Thyme, Source 111 — DONE 2026-12-23.** Kara 2023 opened; see
+      `notes/thyme-kara-2023-verification.md`. **Fourth time a dose changed a meaning,**
+      and the sharpest: *"sharply cut"* rested on **no percentage existing in the paper
+      at all.** What it measured was how many rats stopped shedding — **half of those
+      treated (14 of 28)**, 5 of 21 in the stronger prevention groups, none untreated.
+      Three omissions also carded: the rats were **immunosuppressed throughout**, **no
+      comparator drug** was given, and *"before infection"* was **a single dose two
+      hours ahead**.
+    - **A null result is not the same gap**, which is why the script keeps bucket D
+      separate rather than waving it through: a failure still deserves the amount it
+      failed at. Ceylon cinnamon's *Ascaris* pig study is the case that matters —
+      it is **the page's one direct test of this protocol's premise**, and it has no
+      figures because the result was null.
+
     **Previously: the *Cryptosporidium* cluster — ginger DONE 2026-12-23.**
     Ginger is audited (`notes/ginger-audit.md`); **Ceylon cinnamon, black seed,
     garlic and pomegranate peel remain.** Four parasite studies found in the ginger
@@ -404,6 +426,7 @@ side. Run it with the page checks.
 | **E** | **Two true records fused into one false one** | Open item 3 described the papaya evidence as one study with a contradiction in it. There are two studies, Nigerian and Kenyan, and the page carried both correctly. The "contradiction" was the seam. | not machine-checkable — rule 7 |
 | **F** | **Stating what a document says without opening it** | Told the user the FDA cinnamon alert covered "mostly cassia rather than Ceylon". **The alert names no species at all.** Also claimed ginger's group placement was wrong, twice, reasoning from an assumption about how the groups sort instead of reading them. | not machine-checkable — rule 8 |
 | **G** | **Notes vocabulary or notes content reaching the reader** | `[aggregator]` was published onto a page whose own rule is to spell jargon out. A Cautions entry opened by narrating the page's editorial history — "this page used to flag lead under turmeric alone" — to a reader with no idea what it used to say. | not machine-checkable — rule 9 |
+| **H** | **A finding carded from an abstract, where the amount lives in the methods** | Thyme's *"sharply cut Cryptosporidium"* — the paper publishes no percentage anywhere. Pomegranate beat the drug **at twenty times its dose**; ginger lost **at a twenty-fifth** of black seed's; black seed's worm result **missed the intestine**, the one compartment this page is about. | check: `scripts-v2/check-thin-findings.py` |
 
 ### The rules
 
@@ -455,6 +478,21 @@ side. Run it with the page checks.
    **Before publishing, grep the built page for `[aggregator]`, `[unverified]`,
    `[primary]`, `[secondary]`, `[checked:` and `[meta]`.** That grep has been part
    of every page verification since.
+
+10. **Do not card a finding from an abstract alone.** An abstract is written to
+    report **direction** — it worked, it beat the comparison. The **amount**, the
+    **comparator** and the **state of the animals** live in the methods, so a
+    finding written from an abstract is reliably shaped like a win and reliably
+    missing the number that sets its size. **Four findings changed meaning on
+    2026-12-23** when the dose was finally fetched, and not one of them was wrong
+    before — they were thin, which looks identical on the page.
+    **Open the methods and record the amount, the comparator and the animals'
+    state — or print on the card which of those the paper withholds.** Figures
+    **or** a stated gap; never silence. The soursop, sage and papaya cards already
+    do the second limb well.
+    **This bites this page harder than most**, because the framing is mechanism
+    over efficacy: a claim is right only if substance, amount, route and organism
+    are all right, and the amount is exactly the field an abstract drops.
 
 ### Working in this environment — two refusals and the three lessons
 
