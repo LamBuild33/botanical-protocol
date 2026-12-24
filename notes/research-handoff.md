@@ -14,8 +14,8 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
-| Sources | `protocol.html` 224 · `protocol-v2.html` **279** |
-| Chips in v2 | ok 72 · near 79 · none 68 |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **285** |
+| Chips in v2 | ok 73 · near 84 · none 68 |
 
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
@@ -111,7 +111,20 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    Needs a primary source before it goes on the page.
 8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
    prose-only while the other eight have bulleted findings.
-10. **The *Cryptosporidium* cluster — ginger DONE 2026-12-23; four items left.**
+10. **The *Cryptosporidium* cluster — ginger and garlic DONE 2026-12-23; three left:
+    Ceylon cinnamon, black seed, pomegranate peel.** See `notes/garlic-audit.md`.
+12. **Thin animal findings — new 2026-12-23, a pass of its own.** Of 144 germ findings,
+    **35 Animal-chip findings state neither an amount nor a size of effect** — things
+    like *"sharply cut Cryptosporidium"*, *"cleared all tapeworms"*, *"did better than
+    albendazole"*. **Lab findings without figures are fine** (the chip limits them) and
+    **Human ones are mostly negatives**, where direction is the content. The Animal ones
+    are the problem, on a page whose framing is that the amount must be right.
+    **The page already has the right pattern** at colloidal silver, eucalyptus oil and
+    mastic gum. **Do it per card as each item is audited** — getting the dose means
+    reopening each source anyway. **Not a correction: these findings are thin, not
+    wrong.**
+
+    **Previously: the *Cryptosporidium* cluster — ginger DONE 2026-12-23.**
     Ginger is audited (`notes/ginger-audit.md`); **Ceylon cinnamon, black seed,
     garlic and pomegranate peel remain.** Four parasite studies found in the ginger
     pass are uncarded because they **cover other items** and belong to their passes:
@@ -143,7 +156,10 @@ URL is circulated widely. Separate question; do not bundle it with anything else
       it cannot go there.
     - **Garlic is the precedent and it sits in group 4** alongside ginger, black seed
       and turmeric — and this file calls garlic *"the strongest animal gut result on
-      the page (complete Giardia elimination in gerbils)"*. **Group 4 already holds
+      the page (complete Giardia elimination in gerbils)"* **— that description was itself
+      corrected on 2026-12-23 (see Findings worth not rediscovering), but the argument
+      here does not depend on it: garlic still has strong animal germ evidence, now in
+      *Cryptosporidium* rather than the gerbil study.** **Group 4 already holds
       items with strong animal germ evidence, by design.**
     - **Ginger already carries germ chips on all five targets** (Sources 61, 66, 67,
       68, 69, 70). It was never missing germ evidence on the page.
@@ -362,8 +378,8 @@ findings were added to the sage card:
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | **279** |
-| Distinct sources cited | **224** | **279** |
+| Sources listed | 224 | **285** |
+| Distinct sources cited | **224** | **285** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
@@ -447,9 +463,36 @@ the only extract effective against both *Cryptosporidium* and *Giardia* in vivo.
 
 ## Findings worth not rediscovering
 
-- **Garlic** has the strongest animal gut result on the page (complete *Giardia*
-  elimination in gerbils) and the clearest human non-transfer: allicin is
-  undetectable in human blood, urine and stool, and alliinase dies below pH 3.5.
+- **Garlic — BOTH HALVES OF THIS CORRECTED 2026-12-23. Do not quote the old version.**
+  It read: *"the strongest animal gut result on the page (complete Giardia elimination
+  in gerbils) and the clearest human non-transfer: allicin is undetectable in human
+  blood, urine and stool, and alliinase dies below pH 3.5."*
+  - **The gerbil result is an isolated compound, not garlic** — it used ALC (allicin).
+    **Rule 5 applies.** And its dose-response is incoherent: **70 mg/kg cured 5 of 6
+    gerbils, 770 mg/kg cured 3 of 6, 1,155 mg/kg cured 5 of 6, and 1,515 mg/kg cured
+    none**, against metronidazole curing 3 of 6 at 36 mg/kg. **The highest dose cured
+    nothing.** "Complete elimination" is the paper's phrase, not a summary of its
+    numbers.
+  - **The non-transfer inference does not hold, on three counts.** (1) *Undetectable
+    is not unabsorbed*: allicin is metabolised to allyl mercaptan with a half-life
+    under a minute in whole blood; measured via metabolites, bioavailability "did not
+    vary with alliinase activity". (2) *Systemic absorption is the wrong test for a
+    gut target* — a compound acting in the gut lumen and never reaching blood is doing
+    what this protocol wants. (3) **The page already solves the pH problem**: the
+    method crushes the clove and rests it 10 minutes, so allicin forms *outside* the
+    body before meeting stomach acid, and the water is kept warm not hot to avoid
+    heat inactivation. **The pH-3.5 objection bites on supplements relying on
+    conversion in vivo, not on pre-crushed raw garlic.**
+  - **What survives:** in rodents alliin is absorbed intact without converting to
+    allicin, and diallyl sulfides, ajoenes and vinyldithiins have not been detected in
+    human blood, urine or stool. **So the picture is mixed, not a clean non-transfer.**
+  - **Garlic's real animal gut evidence is in *Cryptosporidium*, and it is uncarded:**
+    crude juice 50 mg/kg eradicated oocysts in the arm dosed **before** infection
+    (therapeutic arms only reduced them); 91.66% reduction against **azithromycin's
+    33.33%** at a quarter of the dose; and garlic was the best of three plants in the
+    82-mouse ginger/garlic/pomegranate study. See `notes/garlic-audit.md`.
+  - **Untraced human lead:** garlic was reportedly tried on **20 AIDS patients** for
+    *Cryptosporidium*. That would be human evidence against a gut parasite.
 - **Route pattern across all five targets:** parasites → topical or injected;
   bacteria → adjunct only; fungi → mouth or skin; viruses → respiratory;
   biofilms → dental plaque. **Every human biofilm result on this page is dental.**
