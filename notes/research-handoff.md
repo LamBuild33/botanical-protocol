@@ -788,6 +788,35 @@ is the smoothie specifically: bitterness is the warning signal, and a sweet
 smoothie plus peppery papaya seeds masks it. A published case had a man go into
 distributive shock after a squash smoothie.
 
+### All card notes audited; cranberry corrected (2026-12-23)
+
+Ran after the sage note was found promising throat-spray germ evidence. **Every other
+card checked for the same drift.** Full record: `notes/card-note-audit.md`.
+
+**Scope is smaller than feared: 27 cards carry findings with no note at all and so
+cannot drift. The drift surface is 14 cards, not 43.**
+
+- **Cranberry corrected.** Its note said the evidence is "for the urinary tract,
+  <i>H. pylori</i> and dental plaque… all three run through one mechanism". The card
+  also carries **two respiratory findings, one of them Human** — 45 adults with fewer
+  cold symptoms who **got sick just as often**. Incomplete rather than false, but the
+  omitted finding held the strongest-looking chip on the card. Fixed the same way as
+  sage: named, with why it sits outside the anti-adhesion story. No source change;
+  counts unchanged at 275.
+- **Eucalyptus oil — a second drift surface, recorded not fixed.** Its note compares
+  *Giardia* evidence against **pomegranate peel, fennel and Ceylon cinnamon**. Correct
+  today, but it is the only **cross-card** claim on the page, and two of those three
+  are in the *Cryptosporidium* cluster. **If item 10 is worked, re-read this note.**
+- **Twelve others verified correct**, including black pepper, lecithin and the oil card
+  (all claim no germ evidence and all carry zero germ chips).
+- **Cayenne looked like drift and is not** — its note *explains* the absence of germ
+  chips, which is what a "researched, removed" note is for. **Do not "fix" it.**
+
+**Method near-miss worth keeping:** the first extraction showed asafoetida, long pepper
+and ajwain with identical chips. Those first two are **prose-only** (open item 8 says
+so), so the window ran past them into ajwain's card. **This repo's own notes caught my
+extraction bug.** Bound a card by the next `<h3>`, not a character window.
+
 ### Sage card: opening note corrected (2026-12-23)
 
 **The note was making a claim the page's own evidence does not support.** It said
