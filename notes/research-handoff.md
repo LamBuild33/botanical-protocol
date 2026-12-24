@@ -135,10 +135,16 @@ URL is circulated widely. Separate question; do not bundle it with anything else
 10. **The *Cryptosporidium* cluster — CLOSED 2026-12-23.** All five done: ginger,
     garlic, pomegranate peel, black seed, Ceylon cinnamon. See `notes/garlic-audit.md`,
     `notes/pomegranate-audit.md`, `notes/black-seed-audit.md`, `notes/cinnamon-audit.md`.
-13. **Ceylon cinnamon's group placement — flagged, not moved (2026-12-23).** It now
-    carries three Human germ chips. Its group may no longer match. NOT moved: the
-    ginger error this session was exactly this misjudgement, twice. Goes with the
-    group-4 heading question, which is the user's wording to choose.
+13. **Group headings — group 4 SETTLED 2026-12-23, two others still wrong.** The user
+    delegated the wording. Group 4 is now **"Tried in people, but not shown to work in
+    the gut"**, which is accurate for all four members. **Still wrong: group 2 "Animal
+    evidence only" is false for 3 of 8** (Ceylon cinnamon, pomegranate peel and sage
+    all carry Human germ chips). **Card moves not made** — renaming a heading is not
+    the same authority as moving cards, and the ginger error this session was exactly
+    this misjudgement, twice. Candidates if moves are approved: **sage → "Evidence by
+    another route"** (its human evidence is mouth and skin only), **Ceylon cinnamon →
+    possibly group 1**, since its adjunct *H. pylori* positive has the same shape as
+    berberine's, though neither cinnamon trial names the species.
 14. **A page-level line on antifungal route — proposed, awaiting the user
     (2026-12-23).** Five for five: sage, ginger, pomegranate, black seed and Ceylon
     cinnamon all have antifungal evidence and not one of them is in the gut. One page
@@ -1312,3 +1318,33 @@ byte-identical, live pages identical to 9cb3119.
   accumulating in the distilled oil. **The lone contrary source sells heavy-metal
   testing** and was discounted on interest, as the GitHub repo and the supplement
   retailer's annonacin figures were.
+
+### 2026-12-23 — Group 4 heading settled (user delegated the wording)
+
+No sources changed; still 304, chips unchanged, `<script>` byte-identical, six group
+headings, live pages identical to 9cb3119.
+
+**"Human evidence, but not against germs" → "Tried in people, but not shown to work in
+the gut".**
+
+The old heading was false for **4 of 4** members. Reading the actual Human findings
+showed why, and it is a sharper distinction than "not against germs":
+
+- **Group 1's** human germ findings are **positives in the gut** — berberine cut stool
+  volume and raised *H. pylori* cure rates, cranberry cleared it 20% vs 7%,
+  *S. boulardii* left no *Giardia* cysts, papaya cleared parasites, pumpkin seeds
+  passed whole worms.
+- **Group 4's** are **negative or off-route** — garlic alone "did not clear
+  *H. pylori*" and a pooled review "came out against it"; turmeric "failed to clear
+  *H. pylori* in people"; ginger's only human antiviral trial "found nothing"; black
+  seed's was equivocal with no placebo group. Garlic's one clear human success was an
+  athlete's-foot **cream**, on skin.
+
+So the human evidence **is** against germs. It just did not work. The new wording says
+that, and holds for all four including garlic's skin success.
+
+**Correction to something I told the user last turn:** I said item 6 (black pepper) was
+blocked behind the group-4 heading. **It is not — item 6 is blocked behind group 5,
+"There for absorption, not germs."** Renaming group 4 does not release it. Item 6 still
+needs a decision on group 5's wording before black pepper's audited germ evidence can
+be carded.
