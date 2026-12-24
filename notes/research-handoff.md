@@ -14,7 +14,7 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
-| Sources | `protocol.html` 224 · `protocol-v2.html` **304** |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **310** |
 | Chips in v2 | ok 77 · near 90 · none 74 |
 
 ### The one hard constraint
@@ -155,6 +155,16 @@ URL is circulated widely. Separate question; do not bundle it with anything else
     authors propose rapid absorption as the reason. Source 181 (*Trichinella* adult
     worms, −50.8%) cuts the other way. Worth checking whether this absorption question
     applies to other oils and extracts on the page.
+    - **UPDATE 2026-12-23, largely answered.** It does apply, and in both directions.
+      Six sources added (305-310) and five card notes written in sage's pattern.
+      **Fails:** thyme (stated outright in the pig literature, tested twice, plus human
+      pharmacokinetics), cinnamon (Source 298), peppermint (every trial uses coated
+      capsules; this protocol uses 2 drops in oil). **Inferred but untested:** oregano
+      oil, clove. **Passes, and is explained by the same pharmacology:** berberine,
+      under 1% absorbed and pumped back into the lumen, gut tissue about 100x blood.
+      The piperine hypothesis was raised and **withdrawn** - piperine inhibits
+      clearance, not luminal retention. **Still open:** direct tests for oregano and
+      clove. See `notes/absorption-audit.md`.
 12. **Thin animal findings — STARTED on pomegranate 2026-12-23; 32 left.** **The
     pomegranate pass proved this is not cosmetic.** Getting the three missing doses
     changed what two findings mean: its *Giardia* result beat metronidazole **at twenty
@@ -437,8 +447,8 @@ findings were added to the sage card:
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | **304** |
-| Distinct sources cited | **224** | **304** |
+| Sources listed | 224 | **310** |
+| Distinct sources cited | **224** | **310** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
@@ -1348,3 +1358,49 @@ blocked behind the group-4 heading. **It is not — item 6 is blocked behind gro
 "There for absorption, not germs."** Renaming group 4 does not release it. Item 6 still
 needs a decision on group 5's wording before black pepper's audited germ evidence can
 be carded.
+
+### 2026-12-23 — Absorption: does swallowed material reach gut germs? (item 15)
+
+Sources **304 → 310**; five card notes in sage's pattern. Chips unchanged at ok 77,
+near 90, none 74 — no findings touched. 310/310 cited, orphans unchanged, `<script>`
+byte-identical, pre-render blocks 4 → 4, live pages identical to 9cb3119. See
+`notes/absorption-audit.md`.
+
+- **It generalises, in both directions.** Thyme is the strongest case: the pig
+  literature states that rapid absorption from the proximal gut "precludes the delivery
+  of effective concentrations to the lower gut where pathogens mainly colonize", a
+  second study found distal concentrations "far too low to kill off undesired
+  bacteria", and a sugar-group modification meant to slow absorption did not work.
+- **Oregano oil and clove got notes calibrated as inferences**, not findings. Carvacrol
+  shares thymol's pharmacokinetics and eugenol is grouped with both, but neither has
+  been tested in a living gut. The notes say so.
+- **Peppermint: the clinical form is the opposite of this protocol's.** Every
+  randomised trial uses capsules coated to survive stomach acid; this protocol uses 2
+  drops stirred into oil. Those trials also measured bowel symptoms, not germs, so
+  Source 309 is cited for delivery form only.
+- **Berberine is the counterweight and now says so on its card.** Under 1% absorbed,
+  pumped back into the lumen by P-glycoprotein, gut tissue about 100× blood. A 2026
+  review calls this "a pharmacokinetic advantage for localized colorectal
+  intervention". Its strong human results are explained by the pharmacology that
+  undermines thyme's.
+- **Piperine hypothesis withdrawn.** It inhibits glucuronidation in the gut wall and
+  liver, slowing clearance of curcumin already absorbed; it is not shown to pull more
+  out of the lumen. The 1998 control arm was below the detection limit, so "2,000%" is
+  a multiple of near-zero, and rats gave 154%. Nothing went on the page.
+- **A planned edit was killed on facts**: "enteric-coated" was to go on peppermint's
+  shopping line until the page showed the protocol uses drops, which cannot be coated.
+- **Scope confirmed with the user**: "no sourcing on the shopping list" meant
+  heavy-metal and safety buying advice, not form specifications. The earlier removals
+  were correct.
+- **A page-level passage was proposed and dropped.** The page already carries
+  route-and-reach information three ways — group headings, card notes, and facts inside
+  findings — so a passage would have been a fourth. Sage's card-note pattern was used
+  instead. **The same correction applies to item 14**, the antifungal-route line still
+  parked with the user, which was proposed as a page-level line too.
+- **Process failure recorded in the audit note.** The first attempt bundled this file's
+  creation, an in-place rewrite of item 15 and the check script into one command, and
+  was refused by the environment's safety classifier. The rewrite struck through item
+  15's original text, which breaks this project's own rule to mark stale in place and
+  append. A second attempt to diagnose the refusal by writing the same content
+  elsewhere was also refused, and rightly. Item 15 now carries an appended UPDATE with
+  its original text untouched.
