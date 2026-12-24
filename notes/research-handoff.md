@@ -1958,3 +1958,25 @@ earlier versions were made.
 
 **The artifacts are private to the user** (`read: owner`) — updating them shares
 nothing. Nothing on GitHub changed in this step.
+
+### The automatic checks went red for the first time — 2026-12-24, and it was a real failure
+
+Commit "Item 16 closed…" **failed CI**. Not a false alarm: `check-notes.sh` rejected an
+absence claim about the page written without a check date, and **the commit was pushed
+anyway**.
+
+**How it got through.** The command was shaped
+`bash scripts-v2/check-notes.sh | grep …` **&&** `git add -A && git commit && git push`.
+The check ran, printed FAIL, and the commit went ahead regardless, because the chain
+gated on `grep` succeeding, not on the check passing.
+
+**Rule 17 — gate the commit on the check, not beside it.**
+
+    ./scripts-v2/verify.sh --quiet && git add -A && git commit -m "…" && git push …
+
+`verify.sh` exits non-zero on failure, so the commit cannot happen. Reading check output
+by eye while committing in the same breath is how a failing commit reaches the branch.
+
+**This is also the proof the workflow was missing.** It was recorded on setup that a red
+run had never been observed and "the first real failure will be the proof". It arrived,
+it was correct, and the following commit went green.
