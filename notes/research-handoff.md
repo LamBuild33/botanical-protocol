@@ -14,8 +14,8 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
-| Sources | `protocol.html` 224 · `protocol-v2.html` **291** |
-| Chips in v2 | ok 73 · near 88 · none 70 |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **298** |
+| Chips in v2 | ok 76 · near 89 · none 72 |
 
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
@@ -111,9 +111,23 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    Needs a primary source before it goes on the page.
 8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
    prose-only while the other eight have bulleted findings.
-10. **The *Cryptosporidium* cluster — ginger, garlic, pomegranate peel and black seed
-    DONE 2026-12-23; Ceylon cinnamon is the only one left.** See `notes/garlic-audit.md`
-    and `notes/pomegranate-audit.md`.
+10. **The *Cryptosporidium* cluster — CLOSED 2026-12-23.** All five done: ginger,
+    garlic, pomegranate peel, black seed, Ceylon cinnamon. See `notes/garlic-audit.md`,
+    `notes/pomegranate-audit.md`, `notes/black-seed-audit.md`, `notes/cinnamon-audit.md`.
+13. **Ceylon cinnamon's group placement — flagged, not moved (2026-12-23).** It now
+    carries three Human germ chips. Its group may no longer match. NOT moved: the
+    ginger error this session was exactly this misjudgement, twice. Goes with the
+    group-4 heading question, which is the user's wording to choose.
+14. **A page-level line on antifungal route — proposed, awaiting the user
+    (2026-12-23).** Five for five: sage, ginger, pomegranate, black seed and Ceylon
+    cinnamon all have antifungal evidence and not one of them is in the gut. One page
+    line would replace five per-card caveats and explain why every fungal chip is
+    qualified. Page-level editorial wording is the user's call.
+15. **Swallowed cinnamon may not reach gut organisms (2026-12-23).** Source 298 (pigs,
+    *Ascaris*) and Source 292 (humans, *H. pylori*) both failed by mouth, and 298's
+    authors propose rapid absorption as the reason. Source 181 (*Trichinella* adult
+    worms, −50.8%) cuts the other way. Worth checking whether this absorption question
+    applies to other oils and extracts on the page.
 12. **Thin animal findings — STARTED on pomegranate 2026-12-23; 32 left.** **The
     pomegranate pass proved this is not cosmetic.** Getting the three missing doses
     changed what two findings mean: its *Giardia* result beat metronidazole **at twenty
@@ -387,8 +401,8 @@ findings were added to the sage card:
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | **291** |
-| Distinct sources cited | **224** | **291** |
+| Sources listed | 224 | **298** |
+| Distinct sources cited | **224** | **298** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
@@ -1121,3 +1135,30 @@ Two notes-only corrections. **No page file touched.**
   commit to the working tree and printing a false all-clear. Both are written up as
   traps 1 and 2 in the state block at the top. `scripts-v2/check-live-pages.sh`
   replaces the hand-rolled check.
+### 2026-12-23 — Ceylon cinnamon per-target audit (cluster closed)
+
+Sources **291 → 298**, chips ok 73 → 76, near 88 → 89, none 70 → 72. 298/298 cited,
+no orphans beyond the three that pre-date this edit (28, 97, 109), `<script>` block
+byte-identical, live pages identical to 9cb3119. See `notes/cinnamon-audit.md`.
+
+- Card was **parasites-only with four empty targets**. All four had evidence; two had
+  human evidence.
+- **Source 298 is the most important finding of the cluster.** Cinnamon bark extract
+  was potent against the pig roundworm *Ascaris* in a dish, then failed in infected
+  pigs — fed and as a lower-gut capsule — with the authors proposing it is absorbed
+  too fast to reach a working strength where the worms are. Right species, right
+  route, right organism type. A direct test of what this protocol does, and it failed.
+- **Two human *H. pylori* trials that point opposite ways**, which the citing review
+  I read first had merged: alone it did nothing (292, counts actually rose); added to
+  triple therapy it raised clearance to 73.47% from 53.06% (293). Same shape as
+  garlic. **Neither paper names the cinnamon species** — stated on both findings.
+- **Source 294 is the strongest germ evidence on the card** and the only one naming
+  *C. zeylanicum*: a randomised trial against nystatin in 36 people with thrush,
+  −61% and −33% by colony count. Mouthwash and spray. Harms from 295.
+- Viruses and biofilms lab-only (296 rotavirus via a review's table, said so in words;
+  297 *Candida* biofilm). A norovirus **patent** was found and **not carded** —
+  patents are promotional documents.
+- **Source 179 amended**: its "clearer than ginger" claim now sits beside Source 290,
+  where ginger beat cinnamon on a different parasite. Still no amount (item 12).
+- Three things left to the user: the group-4 heading, cinnamon's own group placement,
+  and whether to add one page-level line about antifungal route.
