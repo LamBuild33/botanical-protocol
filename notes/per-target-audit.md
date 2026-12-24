@@ -1953,22 +1953,59 @@ question.
   Peppermint (Source 165) reportedly beat albendazole on muscle larvae. These
   three can be read side by side.
 
-- **Mice, malaria (*Plasmodium berghei*).** Methanol leaf extract **by mouth**
-  in curative, suppressive and prophylactic models at 250, 500 and 1,000 mg/kg:
-  parasite suppression of **37.13%, 57.18% and 66.80%**, against 74.38% for the
-  positive control. Dose-dependent, and the best dose still below the drug.
+- **>>> STRUCK 2026-12-23 — THIS WAS NEVER A MOUSE STUDY. <<<** The link below is
+  Akkawi et al., *Malaria Journal* 2012;11(Suppl 1):P3 — a **conference poster**
+  running a **β-hematin test-tube assay**. No mice, no infection, no route. The
+  figures recorded here (37.13/57.18/66.80 vs 74.38) belong to the **next entry**,
+  Mokogwu 2024. The ResearchGate page for the poster displays the Mokogwu abstract
+  alongside it, which is where they were lifted from. **Do not count this as one of
+  sage's swallowed animal studies — the real count is three, not four.** Full write-up:
+  `notes/sage-card-verification.md`. Original text, kept for the record: *"Mice,
+  malaria (Plasmodium berghei). Methanol leaf extract by mouth in curative,
+  suppressive and prophylactic models at 250, 500 and 1,000 mg/kg: parasite
+  suppression of 37.13%, 57.18% and 66.80%, against 74.38% for the positive control."*
   https://www.researchgate.net/publication/257875643_Wild_sage_Salvia_officinalis_as_a_potential_anti-malarial_drug [aggregator]
 - **Mice, malaria, second study** reporting in vivo antiplasmodial activity
   **together with liver function profiles** — relevant given the thujone
   question. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11837798/
 - **Mice, *Syphacia obvelata*, *Aspiculuris tetraptera* and *Hymenolepis
-  nana*.** Ethanol extracts reduced parasite eggs per gram of faeces;
-  niosome-encapsulated sage extract was the most stable and effective
-  preparation. Amirmohammadi et al. 2014.
+  nana*.** Ethanol extracts reduced parasite eggs per gram of faeces.
+  Amirmohammadi et al., *Asian Pac J Trop Dis* 2014;4(Suppl 1):S250–S254.
+  **[verified at the publisher 2026-12-23: four groups — sage ethanol extract
+  150 mg/kg, *A. abrotanum* ethanol extract 150 mg/kg, mebendazole 10 mg/kg,
+  distilled water. Sage was tested alone. The abstract reports ONE combined figure
+  across the three parasites, not a result per arm.]**
+  **[CORRECTED: the claim that "niosome-encapsulated sage extract was the most
+  stable and effective preparation" does not appear in the publisher's abstract,
+  which describes a plain ethanol extract in distilled water. Treat as
+  mis-attributed until someone reads the full text.]** **Now carded as Source 273.**
 - Lab: *Leishmania major* promastigotes and amastigotes, methanolic leaf
   extract (Nikmehr et al.).
 
 ### Bacteria — human evidence, all in the mouth or throat
+
+**>>> VERIFIED AT SOURCE 2026-12-23. Three of these cannot carry a germ chip. <<<**
+The page's chips encode what was measured in whom. **These three measured no
+organism at all** and so support no Bacteria chip under the mechanism framing:
+- **The periodontitis gel** (Cureus 2024;16(4):e58582, 14 patients): "Microbial
+  measures: None" — bleeding, pocket depth and attachment level only.
+- **The 15% throat spray** (Hubbert): every endpoint is a pain score; patients
+  positive for group A streptococcus were **excluded**; authors are affiliated with
+  the maker.
+- **The echinacea/sage spray** (Schapowal, 154 patients): symptom score, a
+  **combination** product, a **non-inferiority** design, sponsored by A. Vogel AG.
+  Reported per-protocol n is 133 in one place and 143 in another.
+
+**A fourth is unusable for a different reason:** the Pak J Med Health Sci 2023
+mouthwash comparison calls itself an "in-vivo preclinical experimental study" in
+its Methods and an "in-vitro experiment" in its Conclusion, its two tables give
+different group means, and its Discussion claims better efficacy than the standard
+rinse when its own statistics show no difference (p = 0.125). **You cannot assign a
+chip to a paper that cannot say whether it was done in people or in a dish.**
+
+**So the only trial here with a real colony count is the mouthwash one, already
+carded as Source 249** — and a meta-analysis that includes it is now carded against
+it as Source 274. See `notes/sage-card-verification.md`.
 
 - **Sage mouthwash against *Streptococcus mutans* in dental plaque**,
   randomised clinical trial in 11–14 year-olds, plaque sampled at baseline and

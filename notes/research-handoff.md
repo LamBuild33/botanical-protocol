@@ -14,8 +14,8 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
-| Sources | `protocol.html` 224 · `protocol-v2.html` **271** |
-| Chips in v2 | ok 70 · near 74 · none 67 |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **274** |
+| Chips in v2 | ok 71 · near 76 · none 67 |
 
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
@@ -111,7 +111,16 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    Needs a primary source before it goes on the page.
 8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
    prose-only while the other eight have bulleted findings.
-9. **Sage's uncarded studies.** **Sage already HAS a germ card** covering all five
+9. **Sage's uncarded studies — LARGELY DONE 2026-12-23.** Three added (Sources
+   272–274), one struck, four found unable to carry a germ chip. **What is left:**
+   the gingivitis trial in 48 children (real colony count, aggregator-only — retry
+   for a primary); **Abouelsoued 2020, sage vs *Cryptosporidium parvum*, a gut
+   parasite absent from the audit entirely**; the Amirmohammadi full text; and the
+   card's opening note, which mentions "a throat spray" among sage's human evidence
+   though no throat-spray finding is carded and both spray trials measured no germs.
+   See `notes/sage-card-verification.md`. Original entry follows.
+
+   **Sage's uncarded studies.** **Sage already HAS a germ card** covering all five
    targets (added 2026-12-20, Sources 248–252) — see the correction note below.
    What is missing is **additional studies behind two of its chips**:
    - **Parasites:** the audit found **4 swallowed animal studies**; only the
@@ -301,12 +310,13 @@ Forcing them to match would be an error.**
 
 ### Regression baseline — reproduce these before trusting any new check
 
-Verified at commit `91fb29d` (2026-12-23):
+Verified at commit `91fb29d`, **sources and chips updated 2026-12-23** after three
+findings were added to the sage card:
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | **271** |
-| Distinct sources cited | **224** | **271** |
+| Sources listed | 224 | **274** |
+| Distinct sources cited | **224** | **274** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
@@ -752,6 +762,43 @@ reader buys nothing. The rule went on the page; the explanation did not.
 is the smoothie specifically: bitterness is the warning signal, and a sweet
 smoothie plus peppery papaya seeds masks it. A published case had a man go into
 distributive shock after a squash smoothie.
+
+### Sage card: three findings added, one study struck (2026-12-23)
+
+**First page edit of the session.** `src/protocol-v2.html` edited, `scripts-v2/build.sh`
+run, `v2/index.html` rebuilt. Frozen originals untouched; both guards pass.
+
+Sources **271 → 274**. Chips **ok 70→71, near 74→76, none 67**. Script delimiter
+balance unchanged at 200/200, 420/420, 20/20 — no JavaScript was touched, the
+research cards being static HTML.
+
+All seven of sage's uncarded studies were opened first. **The reserve was much
+thinner than the audit claimed.** Full record: `notes/sage-card-verification.md`.
+
+- **Source 272, Mokogwu 2024** — malaria in mice, Parasites/Animal. Blood parasite,
+  stated on the card as saying little about the five targets.
+- **Source 273, Amirmohammadi 2014** — three gut parasites in mice, sage tested
+  alone at 150 mg/kg against mebendazole. Parasites/Animal.
+- **Source 274, Ghandehari 2025 meta-analysis — added as a COUNTERWEIGHT.** It pools
+  26 RCTs of herbal rinses, finds **no significant effect on plaque *S. mutans***
+  (SMD −0.30, CI −1.25 to 0.65), GRADE low — and **includes the very trial that is
+  Source 249**. The page now shows its own best bacteria result next to the pooled
+  evidence qualifying it.
+- **Struck: the β-hematin poster.** Recorded as a mouse study; it is a conference
+  poster running a test-tube assay, carrying figures lifted from Mokogwu off a
+  ResearchGate page. **Sage's swallowed animal parasite studies: three, not four.**
+- **Four studies cannot carry a germ chip** (periodontitis gel, both throat sprays,
+  the 2026 mouthwash trial) because **none measured an organism**. A fifth is
+  unusable because it cannot say whether it was done in people or in a dish.
+- **Niosome claim removed** from the Amirmohammadi entry — absent from the
+  publisher's abstract.
+
+**A mistake made and caught in this pass.** Updating the sources label, I replaced
+both occurrences of "Sources 271". One was the `<summary>` count; the other was a
+**real citation** in the tolerability table's black seed oil row, which I repointed
+at the sage meta-analysis. **The orphan check caught it** against the recorded
+baseline of none. Reverted; 274/274, no orphans. **When changing a sources label,
+match the `<summary>` element, not the bare string.**
 
 ### Correction: sage DOES have a germ card (2026-12-23)
 
