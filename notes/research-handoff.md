@@ -1773,3 +1773,84 @@ A build on an unedited tree produces no diff — verified — so an unexpected d
 build means the edit was misplaced, not that the build is unstable. Recover with
 `git checkout -- src/protocol-v2.html v2/index.html`.
 
+
+### Trap 6 — CORRECTED 2026-12-24, same day
+
+**The claim above, that an edit inside a baked block is multiplied by the next build,
+is wrong.** Tested directly: a stray `<li>` planted inside `<!--pre:serving-->`, then a
+build — **the build WIPES it.** `prerender.js` strips each baked region to an empty pair
+of markers before rendering, so anything in there is discarded, not copied.
+
+**What actually happened on 2026-12-24 is still unexplained.** The appended entry did
+appear ~24 times, interleaved with the serving rows, in both files. Re-running the same
+append method on the reverted file puts it in the right place. I could not reproduce the
+failure, and I am not going to invent a mechanism for it.
+
+**Rule 15 still stands on its own merits** — append by locating the sources list, not by
+a neighbouring link — but it is justified by "anchor to structure, not to neighbours",
+not by the baked-block story.
+
+## Failure mode K — counting with a pattern that misses a form
+
+Three dose and safety sources (28, 97, 109) were reported to the user as uncited. They
+are cited, in `<span class="cite">8, 28</span>` form — **bare numbers, no "Source"
+word** — in the limits table. The counting pattern required the word.
+
+Two things made it worse:
+
+1. **The history walk used the same pattern.** Running a broken measure across 45
+   revisions reproduced the same wrong answer 45 times, and consistency was read as
+   corroboration. **A measure repeated is not a measure checked.**
+2. **The checks that passed did not cover it.** `check-citation-targets.py` validates
+   that a citation's link matches the entry it names; bare-number cite spans carry no
+   link, so they were never in scope, and nothing said so.
+
+**The rule:** before reporting that something is absent from the page, **find one
+example of the thing present** and confirm the pattern matches it. For citations, the
+four forms are listed in `notes/uncited-sources.md`.
+
+
+## The working method, from 2026-12-24
+
+Three mistakes in two days — a misplaced source entry, an unclosed tag, and three
+sources wrongly reported as uncited — all got past checks that passed. The common
+shape was **a real measurement of the wrong property**. Two tools now exist so the
+measuring is not reinvented each time.
+
+### `scripts-v2/verify.sh` — the whole battery, one command
+
+Run it **before** an edit for the baseline and **after** the rebuild. It covers chips,
+list structure, all four citation forms, citation targets, thin findings, notes
+vocabulary, source/built agreement, version 1 untouched, notes hygiene. Prints
+`ALL CHECKS PASS` or `SOMETHING FAILED — do not commit`.
+
+**Negative-control tested** against four planted breakages — unclosed entry, flipped
+chip, leaked notes vocabulary, deleted citation. All four caught.
+
+**Never hand-assemble the battery again.** Composing it fresh each turn is what
+produced the two wrong "verified" reports.
+
+### `scripts-v2/gate.py` — prove the edit touched only what it meant to
+
+    python3 scripts-v2/gate.py snapshot          # before editing
+    python3 scripts-v2/gate.py check sources     # after the rebuild
+
+Zones: `cards`, `sources`, `tail`, and the four baked regions. Any zone that changed
+without being named is reported and the gate exits 1.
+
+**Honest limit:** the gate detects zone changes, and it has **not** been proved against
+the 2026-12-24 misplacement, because that failure could not be reproduced. Treat it as
+a net under the edit, not as proof the edit is right.
+
+### What no script covers
+
+The three errors that mattered most this session were caught by the user, not by a
+check: wording that claimed more than the source did, a scope change applied too
+broadly, and a rule that would have narrowed the pass. **Report findings and get
+approval before editing — that rule is doing the work no script can.**
+
+### When reporting a problem, say what would disprove it
+
+"Your commit was wiped" was not checkable and was wrong; "the commit is missing from
+the remote listing" would have been. Before reporting that something is **absent**,
+find one example of it **present** and confirm the pattern matches that example.
