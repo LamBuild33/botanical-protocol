@@ -14,8 +14,8 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
-| Sources | `protocol.html` 224 · `protocol-v2.html` **274** |
-| Chips in v2 | ok 71 · near 76 · none 67 |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **275** |
+| Chips in v2 | ok 71 · near 77 · none 67 |
 
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
@@ -111,6 +111,27 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    Needs a primary source before it goes on the page.
 8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
    prose-only while the other eight have bulleted findings.
+10. **The *Cryptosporidium* cluster — new 2026-12-23, and possibly the largest gap
+    found this session.** Searching for one sage study surfaced a body of mouse
+    *Cryptosporidium parvum* studies — swallowed, gut parasite, drug comparators —
+    covering **five items already on the page**, and the audit has none of it:
+    - **Ginger:** Abdelgelil 2023 (verified in full, Source not yet assigned) and
+      Abouelsoued 2020 (Source 275). Also a phytochemical/in-vivo paper and a
+      cinnamon-vs-ginger comparison.
+    - **Ceylon cinnamon:** ginger outperformed cinnamon, 90 mice (14±1.39 vs 19±1.49).
+    - **Black seed:** *Nigella sativa* **beat** ginger; "ginger-treated ones showed the
+      lowest reduction percentage". **Cuts against ginger — not a one-way result.**
+    - **Garlic and pomegranate:** "Garlic extracts… represent an effective and natural
+      therapeutic alternative for the treatment of cryptosporidiosis."
+    **Scope this as its own pass, one item at a time, per the standing rule.** Do not
+    bolt it onto a sage or ginger edit.
+11. **Ginger's group placement — user's decision, opened 2026-12-23.** Ginger sits in
+    group 4, *"Human evidence, but not against germs"*. **Abdelgelil 2023 is animal
+    evidence against a gut parasite by the swallowed route** — 50 mg/kg aqueous
+    suspension by gastric tube matched nitazoxanide on shedding, gut histology, weight
+    and survival. **At ~285 mg human-equivalent the dose gap is not in sage's or
+    wormwood's class.** If it holds, the group heading is wrong for ginger. **Not
+    acted on — moving an item between evidence groups is structural.**
 9. **Sage's uncarded studies — LARGELY DONE 2026-12-23.** Three added (Sources
    272–274), one struck, four found unable to carry a germ chip. **What is left:**
    the gingivitis trial in 48 children (real colony count, aggregator-only — retry
@@ -315,8 +336,8 @@ findings were added to the sage card:
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | **274** |
-| Distinct sources cited | **224** | **274** |
+| Sources listed | 224 | **275** |
+| Distinct sources cited | **224** | **275** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
@@ -762,6 +783,30 @@ reader buys nothing. The rule went on the page; the explanation did not.
 is the smoothie specifically: bitterness is the warning signal, and a sweet
 smoothie plus peppery papaya seeds masks it. A published case had a man go into
 distributive shock after a squash smoothie.
+
+### Sage card: a negative carded (2026-12-23)
+
+Sources **274 → 275**. Chips **near 76→77**. Balance unchanged 200/200, 420/420, 20/20.
+Citation integrity 275/275, no orphans. Both guards pass.
+
+- **Source 275, Abouelsoued 2020** — mice with *Cryptosporidium parvum*, sage against
+  ginger, ginseng and nitazoxanide. **Sage is the one that did not work:** shedding
+  stopped in the high-dose ginger, high-dose ginseng and drug groups; sage is in
+  neither that list nor the best-histology list; low-dose sage relapsed by day 27;
+  high-dose sage unreported. **Sage's first negative swallowed gut-parasite result**,
+  and it balances the two Parasites findings added earlier today.
+- **The paper's conclusion overstates its own results** — it claims efficacy for all
+  three plants. Stated on the card, as with the sage mouse-count flaw.
+- **Abstract only; the full text could not be reached** (EKB PDF not exposed, DOI
+  blocked automated access). So no doses, group sizes or route. **A negative needs
+  less dose precision than a positive**, since the claim is that it did not work
+  rather than that it works at some amount — but the card says the doses are missing.
+- **A flagged contradiction resolved, and it was not this paper's fault.** A 2025
+  review said Abouelsoued found untreated mice shedding *less* than treated ones. The
+  original says the untreated, nitazoxanide, low-dose ginseng and low-dose sage groups
+  all relapsed at day 27. **The citing review garbled it.**
+- **The label was updated by matching the `<summary>` element**, per the lesson from
+  the previous pass. Zero bare "Sources 274" strings were touched.
 
 ### Sage card: three findings added, one study struck (2026-12-23)
 

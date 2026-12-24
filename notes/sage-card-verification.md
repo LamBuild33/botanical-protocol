@@ -98,6 +98,71 @@ recorded baseline of no orphans. Reverted; integrity now 274/274, no orphans.
 be byte-identical. The lesson is narrower than "be careful": **when changing a
 sources label, match the `<summary>` element, not the bare string.**
 
+## The Cryptosporidium study, chased down (2026-12-23)
+
+**Aboelsoued D et al. (2020), Egypt J Vet Sci 51(2):241–251**, DOI 10.21608/ejvs.2020.24183.1152.
+45 mice with *C. parvum*, methanolic extracts of ginger, ginseng or sage against
+nitazoxanide, faecal smears daily for four weeks. **Now carded as Source 275.**
+
+**Sage is the one that did not work.** Shedding stopped in the high-dose ginger,
+high-dose ginseng and nitazoxanide groups. Sage appears in neither that list nor
+among the animals with the best gut-lining recovery. **Low-dose sage relapsed by day
+27; high-dose sage is unreported either way.**
+
+**The conclusion overstates the results.** The authors write that results "proved the
+therapeutic efficacy of ginger, ginseng and sage" — but their results name three
+things that cleared shedding and sage is not among them. **Same defect as the Pak J
+Med Health Sci mouthwash paper.** Stated on the card.
+
+**Full text not reachable.** The EKB PDF href is not exposed on the article page and
+the DOI blocked automated access. So no doses, group sizes or route. **Carded anyway,
+marked abstract-only, on the reasoning that a negative needs less dose precision than
+a positive** — the claim is that sage did not work, not that it works at some amount.
+
+### A flagged contradiction, resolved — and not this paper's fault
+
+A 2025 review stated that Abouelsoued found "the infected non-treated mice exhibited
+fewer oocytes shedding and pathological lesions compared to the infected treated
+groups." Read literally that would undercut the study. **The original says something
+else:** the untreated, nitazoxanide, low-dose ginseng and low-dose sage groups all
+*returned to shedding* at day 27 while the rest stayed negative. **The citing review
+garbled it.** Another instance of the rule: go to the source, not to what cites it.
+
+## Ginger — the find this pass actually turned up
+
+**Abdelgelil NH, Sanadeki MM, Abdel-Fatah MM, Abd Rabou RAM. MJMR 2023;34(2):132–142.
+`[primary]`** 50 male albino mice, five groups of 10. Ginger **50 mg/kg/day** aqueous
+suspension **by gastric tube** for 7 days from day 7 post-infection; nitazoxanide
+100 mg/kg; infection 1 × 10⁴ oocysts by gavage.
+
+| Day | Untreated | Ginger | Nitazoxanide |
+|---|---|---|---|
+| 10 | 9.81 | 8.86 | 8.98 |
+| 14 | 15.6 | 6.84 | 6.49 |
+| 18 | 21.25 | 1.3 | 1.3 |
+| 20 | 23.46 | **0.23** | 0.18 |
+
+Significant from day 10 (P < 0.02). Histology: untreated had blunted, ulcerated villi
+with bleeding and parasites on the brush border; ginger and drug groups showed
+improved villus structure. Weight: untreated 22.18 → 18.15 g, ginger 21.81 → 22.08 g.
+**Survival 50% in untreated by day 21, significantly lower than treated.** The text
+says shedding was near zero by day 20 while the discussion says it "disappeared" by
+day 21 — slightly inconsistent on timing.
+
+**Swallowed, gut parasite, matched the reference drug on four measures. And 50 mg/kg
+is about 285 mg human-equivalent — not in sage's or wormwood's dose-gap class.**
+
+**Ginger is in group 4, "Human evidence, but not against germs". On this, that heading
+is wrong for ginger.** Not acted on — see handoff open item 11. Structural decision.
+
+## The *Cryptosporidium* cluster — five page items, none audited
+
+Surfaced while chasing the above. See handoff open item 10 for the list. Short version:
+**ginger, Ceylon cinnamon, black seed, garlic and pomegranate** all have mouse
+*C. parvum* studies, swallowed, with drug comparators, and **the audit has none of
+them**. Note the black seed paper **beat ginger** — so this is not a one-way pile of
+good news, which is exactly why it needs a proper pass rather than cherry-picking.
+
 ## Still open
 
 - **The gingivitis trial in 48 children** — real colony count, aggregator-only. Retry.
