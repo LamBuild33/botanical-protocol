@@ -105,6 +105,14 @@ URL is circulated widely. Separate question; do not bundle it with anything else
 4. **Verify against the repo, not against recall.** Both 2026-12-23 errors were
    confident statements from memory: a baseline commit, and six "missing" safety
    items of which three were already on the page.
+5. **`git fetch` here can report a branch position that is already out of date.**
+   On 2026-12-23 a push succeeded, a later `git fetch` showed the branch back at the
+   previous commit, and the obvious conclusion — that a concurrent session had
+   force-pushed over the work — **was wrong.** `git ls-remote origin refs/heads/<branch>`
+   asks the server and showed the commit sitting there safely.
+   **Before concluding that a branch moved, was rewound, or lost a commit, check with
+   `git ls-remote`.** Never force-push on the strength of a `fetch`: the damage a
+   mistaken force-push does is real, and the alarm that prompts it may not be.
 
 ### Waiting on the user — do not decide these yourself
 
@@ -508,6 +516,24 @@ side. Run it with the page checks.
     - **The count checks cannot see this.** Every number stayed present and in range;
       only the mapping broke. `check-citation-targets.py` compares each citation's
       link with the link of the entry it names, which is the test that finds it.
+
+12. **Every animal or human finding names its route.** The framing is mechanism —
+    substance, **amount**, **route**, organism — and rule 10 covers the amount. Route
+    is the half that keeps slipping through, because a finding can be fully figured
+    and still mislead.
+    - Source 51 said eugenol worked *"in cell cultures and in mice"*. **The mouse test
+      was eugenol put on the eye.** Nothing in the wording was false; a reader would
+      still take it for something swallowed.
+    - Source 53 said clove *"protected mice from oral and gut Candida"*. **Two routes
+      were tested separately and only one helped each site** — swallowing it left the
+      mouth unimproved, which the card had folded away.
+    **Name the route in the finding**, and where it is not the gut, say so plainly, as
+    garlic's bloodstream note and pomegranate's mouth note already do.
+    **No check is offered for this, deliberately.** Route is written a dozen ways —
+    by mouth, by tube, topical, on the skin, injected, in a dish — and a pattern loose
+    enough to catch them all would flag most of the page. **A noisy check gets ignored,
+    and an ignored check is worse than none.** This one is read by eye when a card is
+    opened, which is when the source is in front of you anyway.
 
 ### Working in this environment — two refusals and the three lessons
 
