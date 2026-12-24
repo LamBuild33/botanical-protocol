@@ -1,0 +1,88 @@
+# Item 16, second three: oregano oil, ginger, Ceylon cinnamon — 2026-12-24
+
+Worked while the user was away. **Only oregano oil was applied.** The other two came
+back negative, and a negative needs the user's call about how the page says it.
+
+## Oregano oil — APPLIED, and it needed no new research
+
+Grepped the page first. **Both halves were already cited.** Source 9 is Health Canada's
+oregano entry requiring carvacrol content to be declared; Source 96 is the product
+label used here, **165 mg carvacrol per 2 softgels**. The row said only "Follow the
+label" and never gave the figure.
+
+Row now adds: oregano is **the one item here whose active compound your own label
+should tell you**, Health Canada requires that declaration, the listed product gives
+165 mg of carvacrol in 2 softgels, and **no official daily limit has been set for
+carvacrol**. Sources unchanged (9, 96) — both were already cited.
+
+## Ginger — NO ANCHOR IS AVAILABLE, and that is the finding
+
+**No limit exists.** Source 29 already on the page: the UK Committee on Toxicity (2025)
+set **no health-based limit for ginger**. So there is nothing to compare an amount to.
+
+**And the content figure will not hold still.** Published 6-gingerol in dried ginger
+spans more than tenfold:
+
+| Reported | Source type |
+|---|---|
+| 1.65 mg/g of dried rhizome (0.165%) | conventionally grown, cited in a 2025 review |
+| 7.52 mg/g | assigned value for a Chinese reference powder |
+| 11.87 / 11.46 / 6.32 mg/g | same study, three drying conditions |
+| 18.81 mg/g dry weight (from 21.15 before drying) | supercritical CO2 study |
+
+**Drying conditions move the number**, and gingerols convert to shogaols on heating and
+storage, so a jar's figure depends on its processing and age. One widely cited HPLC
+paper reports **1.34 vs 15.92 mg/g for two commercial ginger powders** — but those are
+**mg/g of extract, not of powder**, and that distinction is easy to miss and would
+inflate any estimate.
+
+**Conclusion: ginger cannot be anchored.** No limit to compare against, and a content
+figure that varies more than tenfold with processing. This is the thyme situation
+again. **Nothing applied** — how the page words a negative is an editorial call.
+
+## Ceylon cinnamon — the cinnamaldehyde limit does not currently exist
+
+Cinnamon's **coumarin** anchor is already complete on the page (3 mg/g cassia,
+Germany's 0.1 mg/kg limit, computed at the user's weight). The open question was its
+**active** compound, cinnamaldehyde.
+
+**The number circulating online is superseded.** Commercial sites state an ADI of
+1.25 mg/kg bw. **Opened the JECFA monograph.** That 0–1.25 figure is the **conditional**
+ADI from the eleventh meeting (reports dated 1967–68). The monograph itself records:
+*"The previous conditional ADI was converted to a temporary ADI"*, and gives
+**"Estimate of temporary acceptable daily intake for man. 0-0.7 mg/kg bw."** It required
+two further 90-day studies **by 1981**.
+
+BfR's cinnamon assessment states the **0.7 mg/kg ADI "was valid up to 1990"**, and that
+at the **55th JECFA meeting** an animal **NOEL of 620 mg/kg bw** was established after
+assessing 55 cinnamon flavourings — i.e. JECFA moved to the flavouring-safety procedure
+rather than an ADI.
+
+**So: 1.25 is a superseded conditional figure, 0.7 was temporary and lapsed, and there
+is no current ADI to anchor to.** Quoting 1.25 would repeat exactly the error that item
+2 settled for sage — the superseded thujone figure.
+
+**This needs one more check before anything goes on the page:** whether a later JECFA
+or EFSA evaluation set a current health-based guidance value for cinnamaldehyde. Until
+that is answered, **nothing applied**, and coumarin remains cinnamon's only anchor.
+
+## Also applied: the four findings that never named their route
+
+Rule 12 requires every animal or human finding to name its route. Four did not, and the
+handoff recorded the wording needed. Added:
+
+- **Source 165** (peppermint, *Trichinella*) — "The paper does not state how it was
+  given, and the full text is paywalled, so whether it was swallowed is unknown."
+- **Source 167** (peppermint, *Schistosoma*) — route not stated, full text paywalled.
+- **Source 192** (malaria, seeds) — **read, and the route is simply absent**: "nothing
+  in it states how the extract was given."
+- **Source 204** (tapeworms and flukes) — route not stated, full text paywalled.
+
+No chips moved; these are admissions of a gap, not changes to any result.
+
+## Running score for item 16
+
+**Anchored: 4 of 10** — turmeric, clove, black pepper (inference-labelled), oregano oil.
+**Established as un-anchorable: ginger** (no limit, content varies tenfold).
+**Blocked pending one check: Ceylon cinnamon** (no current cinnamaldehyde limit).
+**Remaining: garlic, sage, lecithin, the oil.**
