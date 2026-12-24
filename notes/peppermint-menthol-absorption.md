@@ -48,3 +48,35 @@ EMA assessment report on *Mentha x piperita* L., folium and aetheroleum (revisio
 **Source 308 should be dropped from the peppermint note's citation** — once the menthol
 sentence is sourced properly, 308 supports nothing else in that note. It stays cited by
 the clove and oregano notes, so it does not become uncited.
+
+---
+
+## APPLIED 2026-12-24
+
+Peppermint note now reads: *"Menthol is fat-soluble and rapidly absorbed from the
+small intestine — not as high up as thymol and carvacrol — and what circulates
+afterwards is menthol glucuronide rather than menthol itself. Europe's medicines agency,
+reviewing the evidence, calls the pharmacokinetic studies few and contradictory."*
+
+Closing sentence widened: *"reach gut germs"* → *"reach germs anywhere in the body"*.
+Citation `Sources 308, 309` → `Sources 309, 312`. Source 312 appended; label 311 → 312.
+
+**Source 308 is still cited twice** (clove and oregano), so dropping it here orphaned
+nothing.
+
+### Trap hit on the first attempt — worth a rule
+
+The first insert anchored on the **link of the last source entry** and placed the new
+`<li>` after the next `</li>`. **It landed inside the `<!--pre:serving-->` baked block
+instead of the sources list**, and `prerender.js` — which writes its baked output back
+into `src/protocol-v2.html` — then re-emitted the stray `<li>` **once per serving item**.
+Reverted with `git checkout` and redone.
+
+**I cannot fully explain why that anchor resolved where it did**; on the reverted file
+the same anchor string resolves correctly and appears exactly once. So the rule below is
+written around what is certain, not around the cause.
+
+**What is certain:** `scripts-v2/prerender.js` rewrites `src/protocol-v2.html` on every
+build, baking `list`, `summary`, `limits` and `serving` into it. **Anything inserted into
+a baked block gets multiplied by the next build.** A build on an unedited tree is clean
+(verified), so the build itself is not the problem — placement is.

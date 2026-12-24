@@ -1750,3 +1750,26 @@ ground pumpkin seeds moved into the morning smoothie, the group-4 heading, and t
 sage, ginger, garlic, pomegranate, black seed, cinnamon, papaya and soursop card work.
 
 **Items 13 and 14 remain parked with the user** and were not touched by the publish.
+
+## Trap 6 — src/protocol-v2.html contains baked blocks that the build rewrites
+
+`scripts-v2/prerender.js` renders the page and **writes four baked blocks back into
+`src/protocol-v2.html`**: `<!--pre:list-->`, `<!--pre:summary-->`, `<!--pre:limits-->`,
+`<!--pre:serving-->`. The source file therefore holds pre-rendered copies of page
+content as well as the real markup.
+
+**Consequence:** an edit that lands inside a baked block is re-emitted by the next
+build — the serving block is generated per item, so a stray `<li>` placed there came
+back **once for every item in the list**. Hit on 2026-12-24 appending Source 312.
+
+**Rule 15 — append sources by the list, never by a neighbouring link.**
+To append a source entry, find `<summary>Sources (N)</summary>`, take the **first
+`</ol>` after it**, and insert immediately before that. Do not anchor on the previous
+entry's URL or on any `</li>`.
+**Before running the build, print the label and the entry count** of that same block and
+confirm they match and that the new text occurs exactly once in the file. After the
+build, print them again for both `src/protocol-v2.html` and `v2/index.html`.
+A build on an unedited tree produces no diff — verified — so an unexpected diff after a
+build means the edit was misplaced, not that the build is unstable. Recover with
+`git checkout -- src/protocol-v2.html v2/index.html`.
+
