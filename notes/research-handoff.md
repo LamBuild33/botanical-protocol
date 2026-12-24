@@ -1934,3 +1934,27 @@ that `main` already contained. That answer was about to be given to the user.
 **Rule 16 — for anything about what is on the remote, read the tips with
 `git ls-remote` and compute from those SHAs.** Never from `origin/<branch>`, and not
 after a `git fetch` either: the fetch did not refresh it in any of the three cases.
+
+### The two artifacts, updated after the publish — 2026-12-24
+
+Both now carry Sources (312) and today's work.
+
+| Artifact | Slug | Version |
+|---|---|---|
+| Botanical Protocol Tabs | `FxoxDM2hi34RgQvnJuQZwf` | `1798147164-66f8` |
+| Botanical Protocol Large Text | `W2EPUe9pQ1b8DfUCyWCyLS` | `1798147174-3264` |
+
+**Feed the artifacts the FRAGMENT, not the wrapped page.** `build/v2/tabs.html` and
+`build/v2/large.html` begin at `<title>` and have no `<!doctype>`; the artifact server
+supplies its own wrapper. `v2/index.html` is the website's copy, already wrapped by
+`build.sh`.
+
+Uploading the wrapped file first put a **complete document inside another complete
+document** — the server warned that it had added a base-style wrapper, and reading the
+page back showed `<!doctype html><html><head>…<body>` followed by a second
+`<!doctype html><html lang="en">`. Browsers tolerate it, but it is wrong. Re-uploading
+the fragments produced **no warning** and a single clean document, which is how the
+earlier versions were made.
+
+**The artifacts are private to the user** (`read: owner`) — updating them shares
+nothing. Nothing on GitHub changed in this step.
