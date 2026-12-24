@@ -97,9 +97,15 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    decided sage's non-thujone evidence justifies the cap, so sage stays.**
    **Replaced by a new item:** sage carries **no germ research card** on a page
    aimed at five germ targets — see item 9.
-3. **Papaya seed discrepancy.** The page credits a **Kenyan** trial, 10 g/day for
-   ~8 weeks. The trial found is **Nigerian** (Okeniyi, 60 children, 20 mL elixir,
-   7 days). One is wrong. Unresolved against Source 135.
+3. **Papaya seed discrepancy — CLOSED 2026-12-23. THIS ITEM WAS ITSELF THE ERROR.**
+   There are **two** studies and the page carried both correctly: Source 134 (Okeniyi
+   2007, Nigeria, single ~4 g dose) and Source 135 (Kugo 2018, Kenya, 10 g/day for two
+   months). "20 mL elixir" and "4 g of seeds" are the **same dose** — the elixir was
+   0.2 g/mL. Whoever wrote this item **merged two studies and flagged the join as a
+   contradiction.** Two real defects were found instead, both now on the page: the
+   Kenyan study assigned **schools, not children** (one school per arm, the authors'
+   own caution), and the arms began at very different worm loads (209.7 / 129.5 / 42.0
+   epg). See `notes/papaya-verification.md`.
 4. **Soursop — CLOSED 2026-12-23.** Card written (Sources 299–301). The decision
    stands, but the one-line note was loose in two ways and verification caught both:
    "EFSA 2020" is an **EU-FORA fellowship report in the EFSA Journal, not a Panel
@@ -138,6 +144,14 @@ URL is circulated widely. Separate question; do not bundle it with anything else
     of peel for an adult**. A third had **no drug comparator at all**. **Without the
     doses these read as stronger than they are.** Do the rest per card, as each item is
     audited. Original entry follows.
+7. **One record, one study.** Before writing that two figures about the same herb
+   disagree, check whether they describe **two different studies**. Open item 3
+   claimed the papaya dose and country contradicted each other; they belonged to
+   separate trials the page already cited separately, and the two descriptions of
+   the Nigerian dose ("20 mL elixir", "4 g of seeds") were the same number at
+   0.2 g/mL. **A conflict inside one note is a reason to count the studies before
+   trusting the conflict.** Arithmetic between a volume and a weight needs the
+   concentration, and it is usually in the methods.
 
     **Thin animal findings — new 2026-12-23, a pass of its own.** Of 144 germ findings,
     **35 Animal-chip findings state neither an amount nor a size of effect** — things
@@ -300,7 +314,7 @@ other four reversed nothing about bacteria but surfaced a CYP3A4 drug-interactio
 finding that the bacteria search never would have. Do all five, separately, every
 time.
 
-## Notes hygiene — the four ways wrong claims got in
+## Notes hygiene — the five ways wrong claims got in
 
 Eight wrong claims were found on 2026-12-23, seven of them pre-existing. **All
 entered through the notes, upstream of every check the repo had**, because the
@@ -313,6 +327,7 @@ side. Run it with the page checks.
 | **B** | **"The page does not have X" copied from a snapshot** | Sage's "weight-based limit", which the page contradicts. "Sage has no germ card", which it does. | check B: absence claims need `[checked: DATE]`, or a file-level `SNAPSHOT:` header **[meta]** |
 | **C** | **Abstract-depth reading reported as source-depth** | The goat study's −25% at day 7. The *Cryptosporidium* paper's material listed as artemether. Both sat in the methods or results table. | check C (trend only) + the rule below |
 | **D** | **Summaries drifting from the list beneath them** | The wormwood headline contradicted evidence 12 lines above it. The lamb study was called decisive without its dose ever being recorded. | not machine-checkable — the rule below |
+| **E** | **Two true records fused into one false one** | Open item 3 described the papaya evidence as one study with a contradiction in it. There are two studies, Nigerian and Kenyan, and the page carried both correctly. The "contradiction" was the seam. | not machine-checkable — rule 7 |
 
 ### The rules
 
@@ -1194,3 +1209,34 @@ orphans unchanged (28, 97, 109), `<script>` byte-identical, live pages identical
   drug. That is the strongest anti-*Cryptosporidium* animal result found for any plant
   examined for this protocol, and it landed one day after that cluster closed. The
   card states that safety is the only thing keeping soursop out.
+
+### 2026-12-23 — Papaya seeds, open item 3 closed (the item was the error)
+
+**No sources added**; two findings and two source entries amended. Sources stay at
+**301**, chips unchanged at ok 77, near 90, none 74, `<script>` byte-identical, live
+pages identical to 9cb3119. See `notes/papaya-verification.md`.
+
+- **The alleged discrepancy does not exist.** Two studies, both already on the page
+  correctly: Source 134 (Okeniyi 2007, Nigeria, single ~4 g dose, stool clear 76.7%
+  vs 16.7%) and Source 135 (Kugo 2018, Kenya, 10 g/day two months, *Ascaris* eggs
+  −63.9% vs albendazole −78.8%). **"20 mL elixir" and "4 g of seeds" are the same
+  dose** — the elixir ran at 0.2 g/mL. **New failure mode E added to the hygiene
+  table, plus rule 7**: two true records fused into one false one.
+- One page claim **verified that I expected to fail**: "the 8 weeks was how long the
+  study was funded, not a tested limit" is exactly what the paper says.
+- **Defect 1, now on the page.** The Kenyan study assigned **schools, not children** —
+  one school per arm. The authors' own words: the comparison "was done between
+  schools", intra-school work is needed "to control for possible school differences",
+  and it is "a one site cluster study". The page had read as a clean drug comparison.
+- **Defect 2, now on the page.** Baselines differed widely: 209.7 epg papaya, 129.5
+  albendazole, 42.0 control. A 64% fall from 209.7 is not the same measurement as 79%
+  from 129.5. Also recorded in the source entry: the paper calls the groups alike at
+  baseline while reporting more *Ascaris* in the plain-porridge group, its arm sizes
+  disagree between text and table, and it was registered retrospectively.
+- **An unsourced optimistic claim removed**: that raw seed in a smoothie "may deliver
+  more of the active compound rather than less". No citation, and it reassured the
+  reader their own preparation beats the studied one. Now says the preparation differs
+  and the effect on delivery **has not been tested**.
+- Source 134's URL is a SAGE host carrying a Liebert DOI and may be wrong. **Not
+  changed** — swapping a live link for an unverified one is the worse risk. The entry
+  now carries PMID 17472487 instead, which survives link rot.
