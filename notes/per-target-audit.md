@@ -1831,7 +1831,10 @@ the protocol.
 ## Sage — audit complete 2026-12-18
 
 *Salvia officinalis* L., dried leaf. Page item id `sage`, "In the cup", 1/8 tsp
-(1/4 tsp maximum, weight-based), **Short-term tag, 2 weeks maximum**, sources
+(1/4 tsp maximum, **NOT weight-based** — corrected 2026-12-23; the page's sage
+row reads "2 weeks at most", and its output panel says "Not weight-based".
+Compare the clove row, which does read "changes with your weight"), **Short-term
+tag, 2 weeks maximum**, sources
 4/5, research cards at Sources 88–90.
 
 Audited after the user added it back on 2026-12-18, having skipped it earlier.
@@ -1873,9 +1876,17 @@ reminder that sage chemotype varies as much as thyme's.
 So on the evidence found, **sage's thujone cost buys none of its germ
 activity.** Two readings follow, and the choice is the user's:
 
-1. If thujone is the reason for the 2-week cap, the weight-based limit and a
-   shared budget with wormwood, and thujone is not delivering the antimicrobial
-   effect, then sage is paying a safety price for nothing on the five targets.
+1. If thujone is the reason for the 2-week cap and a shared budget with wormwood,
+   and thujone is not delivering the antimicrobial effect, then sage is paying a
+   safety price for nothing on the five targets.
+   **[CORRECTED 2026-12-23: "the weight-based limit" was struck from this
+   sentence. Sage has no weight-based limit — the EMA figure is 6 mg per *person*
+   per day, and the page says "Not weight-based". The per-kg figure in the record
+   (10 ug/kg/day, safety factor 500) is from a review and never went on the page.
+   So sage's thujone cost was overstated here: it pays the 2-week cap, not two
+   separate costs.]**
+   **RESOLVED by the user 2026-12-23: sage's non-thujone evidence justifies the
+   cap. Sage stays as a protocol item.**
 2. Or: a **low-thujone sage** would keep the manool, safficinolide and sageone
    and drop the cost. *Salvia lavandulifolia* (Spanish sage) is the recognised
    low-thujone species — but it is a **different species**, so none of the

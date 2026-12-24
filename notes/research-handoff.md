@@ -91,11 +91,12 @@ URL is circulated widely. Separate question; do not bundle it with anything else
 1. **Dose sweep, continued.** Done: berberine (split 500 mg x2), pumpkin seed
    (ground, moved to the morning smoothie). **Remaining: sage, lecithin, black
    pepper, garlic, turmeric, cranberry** (cranberry expected to confirm, not change).
-2. **Sage/thujone** — **one of the two entries below is now settled.** The EMA
-   figure is resolved: **6.0 mg/person/day is current, 3 mg is superseded**
-   (`notes/thujone-limit-verification.md`). **What remains is the user's
-   judgement call: does sage's non-thujone evidence justify the cap?** No longer
-   blocks the wormwood decision.
+2. **Sage/thujone — CLOSED 2026-12-23.** Both halves settled. The EMA figure:
+   **6.0 mg/person/day is current, 3 mg is superseded**
+   (`notes/thujone-limit-verification.md`). The judgement call: **the user
+   decided sage's non-thujone evidence justifies the cap, so sage stays.**
+   **Replaced by a new item:** sage carries **no germ research card** on a page
+   aimed at five germ targets — see item 9.
 3. **Papaya seed discrepancy.** The page credits a **Kenyan** trial, 10 g/day for
    ~8 weeks. The trial found is **Nigerian** (Okeniyi, 60 children, 20 mL elixir,
    7 days). One is wrong. Unresolved against Source 135.
@@ -108,8 +109,15 @@ URL is circulated widely. Separate question; do not bundle it with anything else
 7. **Olive leaf + antibiotics** — claim found only on a secondary clinical site.
    Needs a primary source before it goes on the page.
 8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
-   prose-only while the other eight have bulleted findings. Three sage parasite
-   studies confirmed but not carded.
+   prose-only while the other eight have bulleted findings.
+9. **Sage germ card — new, 2026-12-23, and the live work on sage.** Sage's three
+   cards are Menopause x2 and Memory; it has **no germ card at all**. The audit
+   found **4 swallowed animal parasite studies, 4+ human topical bacteria
+   studies and 1 human topical virus study**, none shown on the page. **Three of
+   the parasite studies need verifying first** (researchgate-only links; the
+   earlier pass declined to cite what it could not open — keep that standard).
+   Use the `chip ok` + route pattern ("Human, in the mouth" / "Human, on the
+   skin") introduced for the existing sage card.
 
 ## Where the work stands
 
@@ -423,11 +431,28 @@ bring it back."*
 
 ## Still open — the thujone questions
 
-- **OPEN, user's decision: the thujone question.** If thujone buys none of sage's
-  germ activity, sage pays a 2-week cap and a weight-based limit for nothing on the
-  five targets. Two readings in `per-target-audit.md` (line ~1855): drop it, or
-  move to a low-thujone species - but *S. lavandulifolia* is a **different species**
-  and **none of the S. officinalis evidence transfers** under rule 4.
+- **RESOLVED 2026-12-23 by the user: sage stays.** The question was whether sage
+  pays a thujone safety cost for activity credited to non-thujone compounds
+  (manool, safficinolide, sageone). **The user's answer: the non-thujone evidence
+  justifies the cap.** Sage remains a protocol item; a move to *S. lavandulifolia*
+  is not pursued (different species, no evidence transfers under rule 4).
+
+  **Two corrections that bear on this, both found 2026-12-23:**
+  - **Sage has no weight-based limit.** This bullet used to say it pays "a 2-week
+    cap and a weight-based limit". The EMA figure is 6 mg per *person* per day and
+    the page's own panel says "Not weight-based"; the sage row reads "2 weeks at
+    most" where clove's reads "changes with your weight". The per-kg figure in the
+    record (10 ug/kg/day, safety factor 500) is a review's, never on the page.
+    **Sage's thujone cost was overstated: one cost, not two.**
+  - **The page was right and the notes were wrong, for the third time this
+    session.** See the changelog entry below. Default to the page.
+
+  **What this opens:** sage is on a page aimed at five germ targets and carries
+  **no germ research card at all** — its three cards are Menopause x2 and Memory.
+  The audit found 4 swallowed animal parasite studies, 4+ human topical bacteria
+  studies and 1 human topical virus study, none of them shown. **That is the live
+  work on sage now.** Three of the parasite studies still need verifying before
+  carding (researchgate-only links).
 
 - **RESOLVED 2026-12-23 — the EMA thujone figure.** There was no conflict; one
   figure replaced the other. **6.0 mg/person/day is current. 3 mg was wormwood's
@@ -674,6 +699,21 @@ reader buys nothing. The rule went on the page; the explanation did not.
 is the smoothie specifically: bitterness is the warning signal, and a sweet
 smoothie plus peppery papaya seeds masks it. A published case had a man go into
 distributive shock after a squash smoothie.
+
+### Sage stays; sage's limit is not weight-based (2026-12-23)
+
+Notes only. **No page file touched.**
+
+- **The user decided sage stays.** Its non-thujone evidence justifies the 2-week
+  thujone cap. Closes the last half of open item 2.
+- **Third notes-vs-page mismatch of the session, and again the page was right.**
+  Three places said sage carries a weight-based limit; it does not. Corrected in
+  `research-handoff.md` and `per-target-audit.md` (two places). `per-target-audit.md`
+  line ~1169 is about **clove**, which IS weight-based per the page — left alone.
+- **The pattern is worth stating:** every check this session found the page correct
+  and the notes wrong — the 3 mg thujone figure, the wormwood "nothing in vivo"
+  claim, and now sage's weight-based limit. **When notes and page disagree, verify
+  the page first and expect the notes to be the error.**
 
 ### Thujone figure settled and wormwood evidence re-verified (2026-12-23)
 
