@@ -17,6 +17,26 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | Sources | `protocol.html` 224 · `protocol-v2.html` **310** |
 | Chips in v2 | ok 77 · near 90 · none 74 |
 
+**UPDATE 2026-12-23 — the two commit rows above are stale; v2 has been published.**
+Kept as written rather than edited, per the user's rule to mark records stale rather
+than rewrite them in place.
+
+- **`origin/main` is now `cbacfbf`** (pushed 2026-12-24 06:39 UTC), which merged
+  `new-additions` at **`b7fd90d`** into `f0317f4`. The branch row's advice holds: read
+  `git log` rather than trusting any hash written here.
+- **The publish touched three files: `src/protocol-v2.html`, `v2/index.html` and
+  `src/large-text.css`.** No version-1 file, no script and no image was in the commit,
+  and `./scripts-v2/check-live-pages.sh` printed OK afterwards. Live `v2/index.html` is
+  byte-identical to the build verified from `src/protocol-v2.html` before the merge.
+- **Expect `src/protocol.html` to differ from `9cb3119` — that is correct, not a
+  regression.** It gained sources 219–224 after that build, as the changelog records.
+  The frozen thing is the two built live pages, which the guard script compares. Do not
+  widen the guard to the source file without reading that entry first.
+- **Another session performed this merge.** It was already on `origin/main` when a
+  second session went to run it, minutes after the user approved. Treat concurrent
+  sessions as a live hazard: fetch immediately before any push, and re-read this state
+  block rather than trusting a value read earlier in a conversation.
+
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
 oriignla page untouched you can go ahead."* They have **settled** that the
@@ -85,6 +105,14 @@ URL is circulated widely. Separate question; do not bundle it with anything else
 4. **Verify against the repo, not against recall.** Both 2026-12-23 errors were
    confident statements from memory: a baseline commit, and six "missing" safety
    items of which three were already on the page.
+5. **`git fetch` here can report a branch position that is already out of date.**
+   On 2026-12-23 a push succeeded, a later `git fetch` showed the branch back at the
+   previous commit, and the obvious conclusion — that a concurrent session had
+   force-pushed over the work — **was wrong.** `git ls-remote origin refs/heads/<branch>`
+   asks the server and showed the commit sitting there safely.
+   **Before concluding that a branch moved, was rewound, or lost a commit, check with
+   `git ls-remote`.** Never force-push on the strength of a `fetch`: the damage a
+   mistaken force-push does is real, and the alarm that prompts it may not be.
 
 ### Waiting on the user — do not decide these yourself
 
@@ -217,6 +245,28 @@ the note becomes a finding and gets a chip. Until then it stays prose.
     mastic gum. **Do it per card as each item is audited** — getting the dose means
     reopening each source anyway. **Not a correction: these findings are thin, not
     wrong.**
+
+    **UPDATE 2026-12-23 — the count is now measured, not remembered.** Every number
+    this item has carried (35, "about 32", 30) was counted by hand and none agreed.
+    `scripts-v2/check-thin-findings.py` sorts the Animal-chip germ findings into four
+    buckets and prints what it matched and what it subtracted. As of thyme's rewrite:
+    **72 Animal germ findings — 42 carry figures, 4 state their own gap, 3 are null
+    results, and 23 are the worklist.** The script holds **BASELINE = 23** and fails if
+    the worklist grows, so a new finding cannot be carded without figures unnoticed.
+    **Lower the baseline as the list is worked down.**
+    - **Thyme, Source 111 — DONE 2026-12-23.** Kara 2023 opened; see
+      `notes/thyme-kara-2023-verification.md`. **Fourth time a dose changed a meaning,**
+      and the sharpest: *"sharply cut"* rested on **no percentage existing in the paper
+      at all.** What it measured was how many rats stopped shedding — **half of those
+      treated (14 of 28)**, 5 of 21 in the stronger prevention groups, none untreated.
+      Three omissions also carded: the rats were **immunosuppressed throughout**, **no
+      comparator drug** was given, and *"before infection"* was **a single dose two
+      hours ahead**.
+    - **A null result is not the same gap**, which is why the script keeps bucket D
+      separate rather than waving it through: a failure still deserves the amount it
+      failed at. Ceylon cinnamon's *Ascaris* pig study is the case that matters —
+      it is **the page's one direct test of this protocol's premise**, and it has no
+      figures because the result was null.
 
     **Previously: the *Cryptosporidium* cluster — ginger DONE 2026-12-23.**
     Ginger is audited (`notes/ginger-audit.md`); **Ceylon cinnamon, black seed,
@@ -384,6 +434,8 @@ side. Run it with the page checks.
 | **E** | **Two true records fused into one false one** | Open item 3 described the papaya evidence as one study with a contradiction in it. There are two studies, Nigerian and Kenyan, and the page carried both correctly. The "contradiction" was the seam. | not machine-checkable — rule 7 |
 | **F** | **Stating what a document says without opening it** | Told the user the FDA cinnamon alert covered "mostly cassia rather than Ceylon". **The alert names no species at all.** Also claimed ginger's group placement was wrong, twice, reasoning from an assumption about how the groups sort instead of reading them. | not machine-checkable — rule 8 |
 | **G** | **Notes vocabulary or notes content reaching the reader** | `[aggregator]` was published onto a page whose own rule is to spell jargon out. A Cautions entry opened by narrating the page's editorial history — "this page used to flag lead under turmeric alone" — to a reader with no idea what it used to say. | not machine-checkable — rule 9 |
+| **H** | **A finding carded from an abstract, where the amount lives in the methods** | Thyme's *"sharply cut Cryptosporidium"* — the paper publishes no percentage anywhere. Pomegranate beat the drug **at twenty times its dose**; ginger lost **at a twenty-fifth** of black seed's; black seed's worm result **missed the intestine**, the one compartment this page is about. | check: `scripts-v2/check-thin-findings.py` |
+| **I** | **A citation naming the wrong entry after the list was renumbered** | 18 card citations named an entry **two places past the paper their own link pointed at**. Garlic's dose-gap caution printed *Source 285*, which is a pomegranate paper. Cause: **two papers were entered in the list a second time** (159/280 and 275/288), and each mid-list insertion pushed every later entry down one. | check: `scripts-v2/check-citation-targets.py` |
 
 ### The rules
 
@@ -435,6 +487,53 @@ side. Run it with the page checks.
    **Before publishing, grep the built page for `[aggregator]`, `[unverified]`,
    `[primary]`, `[secondary]`, `[checked:` and `[meta]`.** That grep has been part
    of every page verification since.
+
+10. **Do not card a finding from an abstract alone.** An abstract is written to
+    report **direction** — it worked, it beat the comparison. The **amount**, the
+    **comparator** and the **state of the animals** live in the methods, so a
+    finding written from an abstract is reliably shaped like a win and reliably
+    missing the number that sets its size. **Four findings changed meaning on
+    2026-12-23** when the dose was finally fetched, and not one of them was wrong
+    before — they were thin, which looks identical on the page.
+    **Open the methods and record the amount, the comparator and the animals'
+    state — or print on the card which of those the paper withholds.** Figures
+    **or** a stated gap; never silence. The soursop, sage and papaya cards already
+    do the second limb well.
+    **This bites this page harder than most**, because the framing is mechanism
+    over efficacy: a claim is right only if substance, amount, route and organism
+    are all right, and the amount is exactly the field an abstract drops.
+
+11. **Inserting a source renumbers exactly as deleting one does.** This file already
+    says *"append new sources at the end; never delete one"*, because the Sources
+    `<ol>` is numbered by position. **It did not say that adding an entry in the
+    middle does the same damage**, and on 2026-12-23 two papers were entered a second
+    time mid-list, silently moving 18 citations off their targets.
+    - **Before adding a source, search the list for its link.** If the paper is
+      already there, **cite the number it already has.** Two cards citing one paper
+      is normal and correct.
+    - **A new source goes at the end, never in an item's block.** Tidy grouping is
+      not worth renumbering for.
+    - **The count checks cannot see this.** Every number stayed present and in range;
+      only the mapping broke. `check-citation-targets.py` compares each citation's
+      link with the link of the entry it names, which is the test that finds it.
+
+12. **Every animal or human finding names its route.** The framing is mechanism —
+    substance, **amount**, **route**, organism — and rule 10 covers the amount. Route
+    is the half that keeps slipping through, because a finding can be fully figured
+    and still mislead.
+    - Source 51 said eugenol worked *"in cell cultures and in mice"*. **The mouse test
+      was eugenol put on the eye.** Nothing in the wording was false; a reader would
+      still take it for something swallowed.
+    - Source 53 said clove *"protected mice from oral and gut Candida"*. **Two routes
+      were tested separately and only one helped each site** — swallowing it left the
+      mouth unimproved, which the card had folded away.
+    **Name the route in the finding**, and where it is not the gut, say so plainly, as
+    garlic's bloodstream note and pomegranate's mouth note already do.
+    **No check is offered for this, deliberately.** Route is written a dozen ways —
+    by mouth, by tube, topical, on the skin, injected, in a dish — and a pattern loose
+    enough to catch them all would flag most of the page. **A noisy check gets ignored,
+    and an ignored check is worse than none.** This one is read by eye when a card is
+    opened, which is when the source is in front of you anyway.
 
 ### Working in this environment — two refusals and the three lessons
 
@@ -526,6 +625,8 @@ findings were added to the sage card:
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
 | Pre-rendered panels vs `case` blocks | **22/22 identical** | **22/22 identical** |
+
+**UPDATE 2026-12-23 — one baseline figure has deliberately changed.** `protocol-v2.html` now has **one uncited source, 275**, where the table above says none. That is correct and must not be "fixed": 275 and 288 are **the same paper listed twice**, and the citation was pointed at 288. Removing entry 275 would renumber every later citation, which is the fault this came from. **Expect uncited: [275]. Anything else is a real regression.** The other figures in the table are unchanged: 310 sources, nothing cited beyond the list, chips 77/90/74.
 
 A check that contradicts any of these is wrong until proven otherwise.
 
@@ -1477,3 +1578,24 @@ byte-identical, pre-render blocks 4 → 4, live pages identical to 9cb3119. See
   append. A second attempt to diagnose the refusal by writing the same content
   elsewhere was also refused, and rightly. Item 15 now carries an appended UPDATE with
   its original text untouched.
+
+### 2026-12-23 — v2 published to `main` (commit `cbacfbf`)
+
+The second merge of `main`, and the first that carried page content rather than the
+build path. **Version 1 was unchanged by it**, verified three ways: the commit's own
+file list, a diff of the version-1 paths across the merge, and the guard script.
+
+**Why it went out before open item 12 was finished.** The live v2 page was missing
+safety material that the draft had carried since 2026-12-23: clove in the blood-thinner
+entry (eugenol and the INR 13.2 case), turmeric liver injury at 500 mg/day, cinnamon
+with a statin, the open FDA ground-cinnamon lead alert, the spice-wide heavy-metals
+entry, and the bitter-seed caution. Holding those back to finish a precision pass on
+research-card wording was the worse trade. **The thin Animal findings of item 12 went
+live as they stand** — they were already live in their shorter form, so publishing did
+not worsen that gap, and the per-card fixes can follow in a second update.
+
+Also carried: the tolerability section, split berberine (500 mg morning and evening),
+ground pumpkin seeds moved into the morning smoothie, the group-4 heading, and the
+sage, ginger, garlic, pomegranate, black seed, cinnamon, papaya and soursop card work.
+
+**Items 13 and 14 remain parked with the user** and were not touched by the publish.
