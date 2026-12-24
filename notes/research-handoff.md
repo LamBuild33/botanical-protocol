@@ -344,6 +344,40 @@ the note becomes a finding and gets a chip. Until then it stays prose.
    though no throat-spray finding is carded and both spray trials measured no germs.
    See `notes/sage-card-verification.md`. Original entry follows.
 
+16. **NEW 2026-12-24 — compound content for the ten unanchored spices. This is the
+    item that serves the user's actual goal.** The user: *"the main thing was to get
+    to the dosages eventually."*
+    **The page already admits the gap.** "Where these amounts come from" splits the
+    protocol in two: eleven items (berberine, *S. boulardii*, cranberry juice, papaya
+    seeds, black seed oil, propolis, olive leaf extract, pumpkin seeds, thyme, fennel,
+    peppermint oil) are **set at or below an amount used in a study or set by a
+    regulator**. The other ten — **turmeric, clove, sage, black pepper, ginger, Ceylon
+    cinnamon, garlic, lecithin, the oil and oregano oil** — are **ordinary food
+    amounts**, and the page says of them: *"the amount tells you what is in the cup,
+    not a dose shown to do anything."*
+    **Chasing more study doses will not close this.** The blocker is **preparation**:
+    the studies use concentrated extracts and the protocol uses ground spice, and the
+    conversion is unpublished. The chain needs three links and the middle one is
+    usually missing:
+    **study dose → how much active compound that represents → how much of that
+    compound is in a teaspoon of the actual spice.**
+    **The page already completes that chain twice** — thymol content in ¾ tsp of
+    thyme, and coumarin per gram of cassia behind the cinnamon limit. Both work only
+    because the compound content of the spice itself was published.
+    **What to collect, per spice:** the content of the active compound per gram of the
+    ground spice, from a regulator monograph or a food-composition source, not from a
+    study abstract. Curcumin per gram of turmeric powder, eugenol per gram of clove
+    bud, gingerols per gram of ginger, and so on.
+    **The one near-miss worth revisiting first: Source 53.** Clove *powder suspended
+    in water*, swallowed, against gut *Candida* — right material, right route. The
+    paper measured the suspension's dry-matter content and **did not publish it**. That
+    single number is the closest anything on this page has come to anchoring a spice
+    amount. Full text is free but blocked to automated fetching:
+    `https://www.jstage.jst.go.jp/article/jjmm1990/46/1/46_1_27/_pdf`
+    **Do not scale animal mg/kg to a human spoonful without saying so.** Rule 7 and
+    the species-scaling step both apply; the honest output for several of these ten
+    may remain the sentence the page already carries.
+
    **Sage's uncarded studies.** **Sage already HAS a germ card** covering all five
    targets (added 2026-12-20, Sources 248–252) — see the correction note below.
    What is missing is **additional studies behind two of its chips**:
