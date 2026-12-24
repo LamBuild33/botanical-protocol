@@ -110,14 +110,18 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    Needs a primary source before it goes on the page.
 8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
    prose-only while the other eight have bulleted findings.
-9. **Sage germ card — new, 2026-12-23, and the live work on sage.** Sage's three
-   cards are Menopause x2 and Memory; it has **no germ card at all**. The audit
-   found **4 swallowed animal parasite studies, 4+ human topical bacteria
-   studies and 1 human topical virus study**, none shown on the page. **Three of
-   the parasite studies need verifying first** (researchgate-only links; the
-   earlier pass declined to cite what it could not open — keep that standard).
-   Use the `chip ok` + route pattern ("Human, in the mouth" / "Human, on the
-   skin") introduced for the existing sage card.
+9. **Sage's uncarded studies.** **Sage already HAS a germ card** covering all five
+   targets (added 2026-12-20, Sources 248–252) — see the correction note below.
+   What is missing is **additional studies behind two of its chips**:
+   - **Parasites:** the audit found **4 swallowed animal studies**; only the
+     *Trichinella* one (Source 248) is carded. The other three (two malaria, one
+     *Syphacia*/*Aspiculuris*/*Hymenolepis*) are **researchgate-only or unverified
+     links**. The earlier pass declined to cite what it could not open. **Keep that
+     standard: verify at source first, or leave them off.**
+   - **Bacteria:** the audit found **4+ human topical studies**; only the mouthwash
+     trial (Source 249) is carded.
+   Use the existing `chip ok` + route pattern ("Human, in the mouth" / "Human, on
+   the skin"). **This is an enrichment job, not a missing-card job.**
 
 ## Where the work stands
 
@@ -447,12 +451,11 @@ bring it back."*
   - **The page was right and the notes were wrong, for the third time this
     session.** See the changelog entry below. Default to the page.
 
-  **What this opens:** sage is on a page aimed at five germ targets and carries
-  **no germ research card at all** — its three cards are Menopause x2 and Memory.
-  The audit found 4 swallowed animal parasite studies, 4+ human topical bacteria
-  studies and 1 human topical virus study, none of them shown. **That is the live
-  work on sage now.** Three of the parasite studies still need verifying before
-  carding (researchgate-only links).
+  **What this opens:** not a missing card — **sage already has a germ card covering
+  all five targets** (Sources 248–252, added 2026-12-20). What is missing is extra
+  studies behind two of its chips: 3 of 4 animal parasite studies and 3+ of the
+  human topical bacteria studies are uncarded, most needing verification first.
+  **See open item 9.**
 
 - **RESOLVED 2026-12-23 — the EMA thujone figure.** There was no conflict; one
   figure replaced the other. **6.0 mg/person/day is current. 3 mg was wormwood's
@@ -699,6 +702,26 @@ reader buys nothing. The rule went on the page; the explanation did not.
 is the smoothie specifically: bitterness is the warning signal, and a sweet
 smoothie plus peppery papaya seeds masks it. A published case had a man go into
 distributive shock after a squash smoothie.
+
+### Correction: sage DOES have a germ card (2026-12-23)
+
+**My error, caught before it reached the page.** I told the user twice, and wrote
+into open item 9, that sage carries no germ research card. **It does** — v2 has one
+covering all five targets (Sources 248–252), added 2026-12-20 and described in this
+file's own changelog.
+
+**Cause:** I repeated `per-target-audit.md`'s "no germ research card for sage at
+all" without checking the page. That paragraph predates the card. **This is trap 4
+exactly** — and I had just finished telling the user that when notes and page
+disagree, the page is usually right. I then did the opposite.
+
+**Fixed:** open item 9 rewritten to the real gap (uncarded studies behind the
+Parasites and Bacteria chips, most needing verification first); the audit paragraph
+marked stale in place.
+
+**Standing lesson, now three for three this session:** `per-target-audit.md` is a
+snapshot from an earlier pass, not a current description of the page. **Check the
+page before repeating any "the page does not have X" claim from it.**
 
 ### Sage stays; sage's limit is not weight-based (2026-12-23)
 

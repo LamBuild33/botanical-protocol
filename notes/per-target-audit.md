@@ -1839,6 +1839,14 @@ tag, 2 weeks maximum**, sources
 
 Audited after the user added it back on 2026-12-18, having skipped it earlier.
 
+**>>> STALE AS OF 2026-12-20 — READ THIS FIRST. <<<** The paragraph below was
+written before the sage germ card existed. **v2 now carries a sage germ card with
+all five targets chipped** (Parasites/Animal, Bacteria/"Human, in the mouth",
+Viruses/"Human, on the skin", Fungi/Lab, Biofilm/Lab), Sources 248–252, added
+2026-12-20. **Do not repeat the "no germ card" claim — it was repeated on
+2026-12-23 from this paragraph without checking the page, and was wrong.** What
+remains uncarded is listed in `research-handoff.md` open item 9.
+
 **The page carries no germ research card for sage at all.** Its three cards are
 Menopause / Human ×2 and Memory / Animal. For an item on a protocol aimed at
 five germ targets, that is a notable blank — and this audit finds the blank is
