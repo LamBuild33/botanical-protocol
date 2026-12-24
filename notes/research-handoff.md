@@ -14,8 +14,8 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
-| Sources | `protocol.html` 224 · `protocol-v2.html` **285** |
-| Chips in v2 | ok 73 · near 84 · none 68 |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **289** |
+| Chips in v2 | ok 73 · near 86 · none 70 |
 
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
@@ -111,9 +111,18 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    Needs a primary source before it goes on the page.
 8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
    prose-only while the other eight have bulleted findings.
-10. **The *Cryptosporidium* cluster — ginger and garlic DONE 2026-12-23; three left:
-    Ceylon cinnamon, black seed, pomegranate peel.** See `notes/garlic-audit.md`.
-12. **Thin animal findings — new 2026-12-23, a pass of its own.** Of 144 germ findings,
+10. **The *Cryptosporidium* cluster — ginger, garlic and pomegranate peel DONE
+    2026-12-23; two left: Ceylon cinnamon and black seed.** See `notes/garlic-audit.md`
+    and `notes/pomegranate-audit.md`.
+12. **Thin animal findings — STARTED on pomegranate 2026-12-23; 32 left.** **The
+    pomegranate pass proved this is not cosmetic.** Getting the three missing doses
+    changed what two findings mean: its *Giardia* result beat metronidazole **at twenty
+    times the drug's dose**, and its *Cryptosporidium* result used **3 g/kg, about 17 g
+    of peel for an adult**. A third had **no drug comparator at all**. **Without the
+    doses these read as stronger than they are.** Do the rest per card, as each item is
+    audited. Original entry follows.
+
+    **Thin animal findings — new 2026-12-23, a pass of its own.** Of 144 germ findings,
     **35 Animal-chip findings state neither an amount nor a size of effect** — things
     like *"sharply cut Cryptosporidium"*, *"cleared all tapeworms"*, *"did better than
     albendazole"*. **Lab findings without figures are fine** (the chip limits them) and
@@ -378,8 +387,8 @@ findings were added to the sage card:
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | **285** |
-| Distinct sources cited | **224** | **285** |
+| Sources listed | 224 | **289** |
+| Distinct sources cited | **224** | **289** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
