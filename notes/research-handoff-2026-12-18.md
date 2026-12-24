@@ -1,3 +1,12 @@
+<!-- SNAPSHOT: 2026-12-18 -->
+> **Research snapshot, 2026-12-18.** This file records what was found in a past
+> pass. **It does not describe the page as it stands now.** Any claim here
+> about what the page does or does not contain must be re-checked against
+> `src/protocol-v2.html` before it is used or repeated. Three such claims
+> were repeated from these files on 2026-12-23 and all three were wrong.
+> (Dated by content, not by git: corrections applied on 2026-12-23/24 touched
+> this file without making its research current.)
+
 # Research handoff — deep audit of items against the five targets
 
 Written 2026-12-18. Read this first if you are picking up the research work.

@@ -104,8 +104,9 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    yet written to the page.
 5. **Contamination, page-wide.** Lead and heavy metals appear once, under turmeric.
 6. **Black pepper germ card** — evidence on all five targets exists and is audited;
-   the page is silent, because group 5 carries no germ chips. Needs the heading
-   renamed if that changes.
+   the page is silent, because group 5 carries no germ chips. **[checked: 2026-12-23]**
+   Confirmed against the page: the black pepper card carries Absorption x4 and
+   Safety x1 only. Needs the group heading renamed if that changes.
 7. **Olive leaf + antibiotics** — claim found only on a secondary clinical site.
    Needs a primary source before it goes on the page.
 8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
@@ -161,7 +162,7 @@ that way."*
 - A **mechanism** claim is "this substance, at this amount, by this route, does
   this to that organism." All four parts must be right.
 - An **efficacy** claim promises an outcome in a person. The page does not make
-  these.
+  these. **[meta]**
 
 Practical consequence: an item can have real evidence and still not belong,
 because the route does not reach the gut. That is why mastic gum, propolis's
@@ -204,6 +205,54 @@ against bacteria alone and reported as settled; the user caught it. Checking the
 other four reversed nothing about bacteria but surfaced a CYP3A4 drug-interaction
 finding that the bacteria search never would have. Do all five, separately, every
 time.
+
+## Notes hygiene — the four ways wrong claims got in
+
+Eight wrong claims were found on 2026-12-23, seven of them pre-existing. **All
+entered through the notes, upstream of every check the repo had**, because the
+existing checks all guard page edits. `./scripts-v2/check-notes.sh` guards this
+side. Run it with the page checks.
+
+| | Failure mode | What it looked like | Guard |
+|---|---|---|---|
+| **A** | **A citation stapled on after the claim, never opened** | The 3 mg thujone figure linked a document saying 6 mg. A β-hematin test-tube poster was recorded as a mouse study carrying another paper's figures. | check A: aggregator URLs must be marked |
+| **B** | **"The page does not have X" copied from a snapshot** | Sage's "weight-based limit", which the page contradicts. "Sage has no germ card", which it does. | check B: absence claims need `[checked: DATE]`, or a file-level `SNAPSHOT:` header **[meta]** |
+| **C** | **Abstract-depth reading reported as source-depth** | The goat study's −25% at day 7. The *Cryptosporidium* paper's material listed as artemether. Both sat in the methods or results table. | check C (trend only) + the rule below |
+| **D** | **Summaries drifting from the list beneath them** | The wormwood headline contradicted evidence 12 lines above it. The lamb study was called decisive without its dose ever being recorded. | not machine-checkable — the rule below |
+
+### The rules
+
+1. **Never cite an aggregator landing page as a source.** ResearchGate, Semantic
+   Scholar, Academia and the rest **display other papers' abstracts on the same
+   page**, which is exactly how the malaria error happened. If only an aggregator
+   page is reachable, mark the line `[aggregator]` and **it cannot be carded.**
+   The earlier pass's instinct — *"not carded rather than cite what I could not
+   open"* — was right; this makes it a field rather than a habit.
+2. **The page is the source of truth about the page.** Notes record research;
+   only the page describes the page. **Three for three on 2026-12-23: every
+   notes-versus-page disagreement resolved in the page's favour.** Before
+   repeating any claim about what the page contains, grep the page.
+3. **Record every arm and every timepoint, including the unflattering one.** The
+   goat study's −25% was dropped because only the kinder figure was taken.
+4. **Mark new citations by how they were verified:** `[primary]` (opened the
+   document), `[abstract]`, `[secondary]` (read in another paper's citation),
+   `[unverified]`. **Do not backfill markers onto old citations** — that invents
+   verification history we do not have, which is failure mode A again.
+5. **A conclusion sits next to the evidence it rests on.** This file was
+   restructured for that reason; the `inverted-search-*.md` files never were,
+   which is how the wormwood headline survived next to its own refutation.
+6. **Date a snapshot by its content, not by git.** A correction applied today
+   bumps a file's git date without making its research current. Three snapshot
+   headers were written with today's date and had to be fixed.
+
+### Writing a check for this file's own rules
+
+The same cautions in the next section apply, and they bit while writing
+`check-notes.sh`: the first pattern matched **the rule text itself** and three
+framing statements (now marked `[meta]`), and the marker window only looked
+upward, so markers written *below* their claims were missed. **Both were the
+check's fault, not the notes'.** It was then negative-control tested with planted
+bad lines in both categories to confirm it still fails when it should.
 
 ## Verifying your own work — read this before writing any check script
 
@@ -577,7 +626,8 @@ Open work is in the state block at the top of this file.
 
   **>>> NOTE ERROR FOUND AND CORRECTED <<<** `olive-oil-audit.md` calls Manohar 2001
   **"a study the page already cites"** and **"the page's own oregano study."**
-  **It is not cited on the page.** The oregano card's Fungi finding cites **Source
+  **It was not cited on the page at that point** — it was then added as Source 247,
+and **is on v2 now** (verified 2026-12-23). The oregano card's Fungi finding cites **Source
   42** (carvacrol in rats). Manohar appeared **only in notes files**. The claim was
   about to go on the card verbatim and would have been false.
   **The underlying fact is true and now verified at source** (PMID 11855736,
@@ -685,7 +735,7 @@ you cook. Shop pepitas are C. pepo (EMA 0.18-0.66%) vs C. moschata (0.4-0.84%).
 Removed "This page does not say which to buy" from the research card -- there is
 nothing buyable to point a reader at.
 
-### Sprouted seeds: researched, deliberately NOT on the page
+### Sprouted seeds: researched, deliberately NOT on the page **[meta]**
 Go Raw sprouted pepitas is the user's brand. Germination creates cucurbitacin E,
 absent from the raw seed, peaking 224.7 mg/kg at 4 days at 20 C in darkness
 (Jang 2008). Cucurbitacin B is also a suspected anthelmintic constituent, so it
@@ -721,7 +771,7 @@ marked stale in place.
 
 **Standing lesson, now three for three this session:** `per-target-audit.md` is a
 snapshot from an earlier pass, not a current description of the page. **Check the
-page before repeating any "the page does not have X" claim from it.**
+page before repeating any "the page does not have X" claim from it.** **[meta]**
 
 ### Sage stays; sage's limit is not weight-based (2026-12-23)
 

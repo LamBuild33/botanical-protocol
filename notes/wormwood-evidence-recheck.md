@@ -173,7 +173,7 @@ page already publishes for sage.
 **So the calculator is not the blocker. The dose gap is.** Correction to the
 earlier reasoning, which named the calculator.
 
-Sources: oil and thujone ranges — https://www.researchgate.net/publication/237752621 ·
+Sources: oil and thujone ranges — https://www.researchgate.net/publication/237752621 · [aggregator]
 Lachenmeier pre-ban absinthe estimate — https://citeseerx.ist.psu.edu/document?doi=4dba52ed59aa3d82497a4dd5f2b5f24b6354f976&repid=rep1&type=pdf ·
 Polish populations study — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12299115/ ·
 global chemotype meta-analysis — https://jib.cibd.org.uk/index.php/jib/article/view/107

@@ -1,3 +1,10 @@
+<!-- SNAPSHOT: 2026-12-20 -->
+> **Research snapshot, 2026-12-20.** This file records what was found in a past
+> pass. **It does not describe the page as it stands now.** Any claim here
+> about what the page does or does not contain must be re-checked against
+> `src/protocol-v2.html` before it is used or repeated. Three such claims
+> were repeated from these files on 2026-12-23 and all three were wrong.
+
 # Correction — thyme's oral gut studies were undercounted, and the page had them
 
 Written 2026-12-20, after a structural check of `src/protocol.html`. **Recording

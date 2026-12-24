@@ -1,3 +1,12 @@
+<!-- SNAPSHOT: 2026-12-19 -->
+> **Research snapshot, 2026-12-19.** This file records what was found in a past
+> pass. **It does not describe the page as it stands now.** Any claim here
+> about what the page does or does not contain must be re-checked against
+> `src/protocol-v2.html` before it is used or repeated. Three such claims
+> were repeated from these files on 2026-12-23 and all three were wrong.
+> (Dated by content, not by git: corrections applied on 2026-12-23/24 touched
+> this file without making its research current.)
+
 # Inverted search — parasites
 
 Started 2026-12-18. A different question from `per-target-audit.md`: that file
@@ -153,7 +162,7 @@ Separately, and more strikingly, a *Piper longum* **formulation** (reported as
 preparation described as "very famous in folk medicine for the treatment of
 helminthiasis and chronic dysentery") produced **dose-dependent parasitic
 clearance of 62%, 79% and 98% at 225, 450 and 900 mg/kg.**
-https://pdfs.semanticscholar.org/bf7b/de4278d1f25b7c422fa4f54832d7e9a8b571.pdf
+https://pdfs.semanticscholar.org/bf7b/de4278d1f25b7c422fa4f54832d7e9a8b571.pdf [aggregator]
 
 **Caveats:** mouse models; the 98% figure is for a **multi-ingredient Ayurvedic
 formulation, not the plain spice** (rule 5, and the stronger result is the less
