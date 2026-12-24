@@ -86,3 +86,68 @@ No chips moved; these are admissions of a gap, not changes to any result.
 **Established as un-anchorable: ginger** (no limit, content varies tenfold).
 **Blocked pending one check: Ceylon cinnamon** (no current cinnamaldehyde limit).
 **Remaining: garlic, sage, lecithin, the oil.**
+
+---
+
+## Ceylon cinnamon — RESOLVED, and the answer is that no limit exists
+
+Chased the remaining question. **JECFA replaced the ADI with a conclusion, not a
+number.** Its monograph on cinnamyl alcohol and related substances lists cinnamaldehyde
+(No. 656) as **"No safety concern"**, concluding that the safety of the flavouring
+agents in that group **"would not raise concern at the current estimated levels of
+intake"**. Japan's Food Safety Commission records the same: cinnamaldehyde **"was
+evaluated by both JECFA and EFSA as having no safety concern when used as a food
+additive (flavouring agent)"**.
+
+**The full history, so nobody re-opens it:**
+
+| Figure | Status |
+|---|---|
+| ADI 0–1.25 mg/kg bw | **conditional**, eleventh meeting, reports dated 1967–68 — superseded |
+| ADI 0–0.7 mg/kg bw | **temporary**, converted from the conditional one, further studies required by 1981 — lapsed, BfR records it as valid only up to 1990 |
+| NOEL 620 mg/kg bw per day | from a 90-day rat study, used under the flavourings procedure |
+| current | **no ADI; "no safety concern at current estimated levels of intake"** |
+
+**The 1.25 figure that commercial sites quote is the superseded 1967 conditional one.**
+Quoting it would repeat exactly the error item 2 settled for sage's thujone.
+
+**The catch worth noticing.** JECFA's reassurance is tied to *estimated dietary*
+intake, and the intake it used for cinnamaldehyde was **2.5 mg/person/day in Europe and
+59 mg/person/day in the USA**. A deliberate daily half-teaspoon is not the same thing as
+the per-capita dietary average that conclusion rests on. **I did not calculate what ½ tsp
+of Ceylon bark contains** — no sourced cinnamaldehyde-per-gram figure for Ceylon is on
+the page, and doing that arithmetic to set against a per-capita average would be an
+inference of exactly the kind the user ruled on for black pepper.
+
+**Nothing applied.** Coumarin remains cinnamon's only anchor, and it is already complete.
+
+## Garlic — a figure exists, so this one is a PROPOSAL, not a negative
+
+Better than expected. The **Linus Pauling Institute** (Oregon State) gives the two
+numbers needed: **a fresh clove weighs 2 to 4 g**, and **crushed cloves yield about
+2.5 to 4.5 mg of allicin per gram of fresh weight**. So **1 clove ≈ 5 to 18 mg of
+allicin**. Two independent estimates land in the same region (5–9 mg per clove for a
+3–4 g clove; one source is lower at 2.4–5 mg).
+
+**No official limit for allicin was found**, so this is a "what is in the cup" figure
+only — the same position as oregano's carvacrol.
+
+**The protocol is already doing the right thing, and the page already says so.**
+Allicin does not exist in an intact clove; it forms when alliinase meets alliin on
+crushing, and **alliinase is irreversibly deactivated below pH 3**, so allicin is
+generally not formed in the stomach from garlic swallowed whole. The protocol uses
+**raw crushed** garlic, and Source 18 (Cavagnaro 2007) already carries the
+stand-10-minutes point. **Allicin also decays once formed** — its half-life in crushed
+garlic is about 2.5 days at 23 °C.
+
+**Why this is held and not applied:** it needs a **new source entry** (the Linus Pauling
+Institute), and the allicin-formation point touches the recipe instructions, not just
+the amounts table. Both are the user's call.
+
+**Proposed garlic row wording, for approval:**
+
+> food amount. A clove is about 2 to 4 g, and crushing it yields roughly 2.5 to 4.5 mg
+> of allicin per gram, so about 5 to 18 mg from one clove. Allicin is not in the clove
+> until you crush it, and it fades over days once formed, so a figure for garlic is a
+> figure for a moment rather than for the jar. No official daily limit has been set for
+> allicin.
