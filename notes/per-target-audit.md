@@ -1881,13 +1881,21 @@ activity.** Two readings follow, and the choice is the user's:
    low-thujone species — but it is a **different species**, so none of the
    *S. officinalis* evidence above transfers to it under handoff rule 4.
 
-### A discrepancy to resolve before deciding on wormwood
+### A discrepancy to resolve before deciding on wormwood — RESOLVED 2026-12-23
+
+**Settled: 6.0 mg is current; 3 mg is wormwood's pre-2012 limit, superseded.**
+The current EU wormwood monograph says "The daily exposure has to be below
+6.0 mg" and gives no 3 mg figure. Sage's old limit was 5 mg, raised to 6.0 mg.
+Full chain and primary sources: `notes/thujone-limit-verification.md`.
+**The page is correct as published; no page edit needed.** The text below is
+kept for the reasoning only.
 
 The two items share a thujone budget, and the record currently holds **two
 different EMA figures**:
 
 - The handoff's wormwood section: **3 mg thujone per person per day** (EU limit
-  for wormwood herb).
+  for wormwood herb). **[SUPERSEDED — this was wormwood's pre-2012 limit. The
+  current monograph says 6.0 mg and gives no 3 mg figure.]**
 - The page's sage source 5: **6.0 mg thujone per person per day, 2 weeks
   maximum** (EMA public statement on *Salvia officinalis* aetheroleum).
 

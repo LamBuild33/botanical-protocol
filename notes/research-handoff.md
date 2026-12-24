@@ -10,7 +10,7 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 
 | | |
 |---|---|
-| Working branch | `new-additions`, HEAD `91fb29d` |
+| Working branch | `new-additions`. Last commit touching page files: `91fb29d` — later commits are notes only |
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
@@ -91,7 +91,11 @@ URL is circulated widely. Separate question; do not bundle it with anything else
 1. **Dose sweep, continued.** Done: berberine (split 500 mg x2), pumpkin seed
    (ground, moved to the morning smoothie). **Remaining: sage, lecithin, black
    pepper, garlic, turmeric, cranberry** (cranberry expected to confirm, not change).
-2. **Sage/thujone** — the two thujone entries below. Blocks the wormwood decision.
+2. **Sage/thujone** — **one of the two entries below is now settled.** The EMA
+   figure is resolved: **6.0 mg/person/day is current, 3 mg is superseded**
+   (`notes/thujone-limit-verification.md`). **What remains is the user's
+   judgement call: does sage's non-thujone evidence justify the cap?** No longer
+   blocks the wormwood decision.
 3. **Papaya seed discrepancy.** The page credits a **Kenyan** trial, 10 g/day for
    ~8 weeks. The trial found is **Nigerian** (Okeniyi, 60 children, 20 mL elixir,
    7 days). One is wrong. Unresolved against Source 135.
@@ -425,11 +429,16 @@ bring it back."*
   move to a low-thujone species - but *S. lavandulifolia* is a **different species**
   and **none of the S. officinalis evidence transfers** under rule 4.
 
-- **OPEN, blocks the wormwood decision: the EMA thujone figure conflicts in the
-  record.** Wormwood section says **3 mg/person/day**; page Source 5 says **6.0
-  mg/person/day, 2 weeks max**. The calculator puts 1/8 tsp sage at **0.87 mg
-  (range 0.12-2.5)** - against 3 mg the top of that range is most of the budget;
-  against 6 mg it is not. **Settle before answering wormwood.**
+- **RESOLVED 2026-12-23 — the EMA thujone figure.** There was no conflict; one
+  figure replaced the other. **6.0 mg/person/day is current. 3 mg was wormwood's
+  pre-2012 case-by-case limit** (sage's was 5 mg, raised to 6.0). The current EU
+  wormwood monograph says "The daily exposure has to be below 6.0 mg" and gives no
+  3 mg figure. **The page is correct as published; no page edit needed.** The 6 mg
+  already has dietary thujone subtracted, so do not deduct it twice. Chain and
+  primary sources: `notes/thujone-limit-verification.md`. **Two wording items left
+  open there:** the page uses a *medicine* limit for a *food* amount (stricter than
+  food law requires — culinary herbs are carved out of Regulation 1334/2008), and
+  the 2-week cap is sage's own, not a thujone-wide rule.
 
 ## Changelog — decisions and page edits, oldest first
 
@@ -665,6 +674,35 @@ reader buys nothing. The rule went on the page; the explanation did not.
 is the smoothie specifically: bitterness is the warning signal, and a sweet
 smoothie plus peppery papaya seeds masks it. A published case had a man go into
 distributive shock after a squash smoothie.
+
+### Thujone figure settled and wormwood evidence re-verified (2026-12-23)
+
+Two notes-only corrections. **No page file touched.**
+
+- **Thujone: 6.0 mg/person/day is current; 3 mg is superseded.** Verified against
+  four EMA primaries. The 3 mg was wormwood's pre-2012 limit; the current
+  monograph carries 6.0 mg and no 3 mg figure. EMA itself quoted the old wormwood
+  figure three ways (3.0, 3.5, and the statement's own text), which is how the
+  record got confused. Corrected in four files. → `notes/thujone-limit-verification.md`
+- **Wormwood: the headline claim was wrong.** The record said wormwood "does
+  nothing measurable in a living animal's gut" — contradicted by its own first
+  listed study (swallowed aqueous extract, mice, dwarf tapeworm, eggs and worm
+  burden both down). **Real pattern: tapeworm positive in mice, roundworms negative
+  in ruminants.** Also: the goat study's **−25% at day 7** was omitted; the lamb
+  study is over-weighted (stem, 1 g/day, ~20x below the goat dose); the
+  *Cryptosporidium* paper should be **struck** (no doses, material listed as
+  artemether). → `notes/wormwood-evidence-recheck.md`
+- **The user's Herb Pharm wormwood is an alcohol tincture, not aqueous**
+  (cane alcohol 66–81%), and 395 mg is extract weight — about **90 mg of herb**
+  per serving. **Dose gap to the one positive study: roughly 10–30x.**
+- **Correction to my own earlier reasoning:** I said the thujone calculator blocked
+  adding wormwood. It does not — an estimate is possible (**0–2.9 mg/day**, fits
+  under 6 mg even stacked on sage). **The dose gap is the blocker, not the
+  calculator.**
+- **Decision: unchanged for now.** The user chose to leave sage as the protocol
+  item and wormwood off the page, and will revisit. A sage-for-wormwood swap was
+  discussed and the comparison is recorded — **sage has 4 swallowed animal parasite
+  studies and 5 human studies; wormwood has 1 positive, 2 negatives and 0 human.**
 
 - **Two bugs fixed (2026-12-23, commit `91fb29d`).** The tolerability section was
   rendering on all six tabs, and the frozen-file guard was comparing the published

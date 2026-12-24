@@ -430,11 +430,12 @@ people assume.
    a regulated neurotoxin source.
 3. **Thujone, and a discrepancy the page hasn't resolved.** Adding wormwood would
    put a **second thujone source** into a protocol that already contains sage, so
-   the page's thujone calculator would have to cover both. **And the handoff still
-   records an unresolved conflict: 3 mg/day for wormwood against the page's
-   Source 5 figure of 6.0 mg/day from the EMA sage statement.** That open question
-   should be settled before any second thujone source is even considered — the
-   per-target audit flagged it as directly blocking this decision.
+   the page's thujone calculator would have to cover both. **The 3 mg vs 6.0 mg conflict recorded
+   here is RESOLVED (2026-12-23): 6.0 mg is current, 3 mg is wormwood's pre-2012
+   limit, superseded** — see `notes/thujone-limit-verification.md`. So the budget
+   no longer blocks this decision. **It does not argue for wormwood either:** the
+   blocker is now the dose gap, about **10–30x** between the studied dose and what
+   a commercial product delivers. See `notes/wormwood-evidence-recheck.md`.
 
 **One thing worth recording whatever is decided:** the handoff notes that earlier
 sessions skipped wormwood for safety, **but that reason is not written anywhere in
