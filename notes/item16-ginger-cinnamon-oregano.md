@@ -151,3 +151,49 @@ the amounts table. Both are the user's call.
 > until you crush it, and it fades over days once formed, so a figure for garlic is a
 > figure for a moment rather than for the jar. No official daily limit has been set for
 > allicin.
+
+---
+
+## Item 16 CLOSED 2026-12-24 — and its list of ten was wrong
+
+**Garlic applied.** Row now gives: a clove is about 2 to 4 g, crushing yields roughly
+2.5 to 4.5 mg of allicin per gram, so about 5 to 18 mg from one clove; allicin is not in
+the clove until you crush it and fades over days once formed, "so a figure for garlic is
+a figure for a moment rather than for the jar"; no official limit for allicin.
+**Source 313** appended (Linus Pauling Institute, Oregon State), opened and quoted
+directly. Label 312 → 313.
+
+**Sage applied — it was never unanchored.** Its ⅛ tsp is already derived from a
+regulator limit, exactly like cassia's coumarin: 0.7 g/tsp × 3% oil × 96% thujone gives
+**about 2.5 mg of thujone, against the EMA's 6 mg a day** — 42% of the limit, and the
+¼ tsp maximum is 84%. The oil and thujone assumptions are Source 5, the gram figure is
+USDA (Source 26, now cited on the row). Added, with the note that this limit is **per
+person, not per kilo**, unlike every other maximum on the page.
+
+**Lecithin and the oil needed nothing, because the page already says it.** Grepped
+before writing. Their research cards already read *"Not on the page to fight germs"* —
+lecithin "is here to mix the oils into the water", and of the oil, *"Its job is to
+carry… Doing nothing by itself is what a carrier should do."* **There is no active
+compound to anchor, by design, and the page states that in plain words.**
+
+### The list of ten was wrong, and that is worth recording
+
+Item 16 named ten "unanchored" items. On inspection:
+
+| | Status |
+|---|---|
+| turmeric, clove | chain already built in the calculator; now **stated** |
+| sage, Ceylon cinnamon | **already anchored** on a regulator limit (thujone, coumarin) |
+| lecithin, the oil | **carriers** — nothing to anchor, and the page already says so |
+| black pepper, oregano oil, garlic | genuinely unanchored; **now carry a content figure** |
+| ginger | genuinely unanchored, and **cannot be anchored** — no limit, content varies tenfold |
+
+**So only four of the ten were ever unanchored in the way the item assumed**, and the
+real work was making a hidden chain visible rather than building a new one.
+
+**Final state: every one of the ten now either states what is in the cup, or says why
+no figure is possible.** The one thing deliberately not done is the page-level sentence
+in "Where these amounts come from", which still groups all ten as "ordinary food
+amounts". That sentence is now incomplete — four of the ten are capped by a regulator
+limit — but **page-level editorial wording is the user's call**, as with item 14.
+**Proposed, not applied.**
