@@ -436,6 +436,7 @@ side. Run it with the page checks.
 | **G** | **Notes vocabulary or notes content reaching the reader** | `[aggregator]` was published onto a page whose own rule is to spell jargon out. A Cautions entry opened by narrating the page's editorial history — "this page used to flag lead under turmeric alone" — to a reader with no idea what it used to say. | not machine-checkable — rule 9 |
 | **H** | **A finding carded from an abstract, where the amount lives in the methods** | Thyme's *"sharply cut Cryptosporidium"* — the paper publishes no percentage anywhere. Pomegranate beat the drug **at twenty times its dose**; ginger lost **at a twenty-fifth** of black seed's; black seed's worm result **missed the intestine**, the one compartment this page is about. | check: `scripts-v2/check-thin-findings.py` |
 | **I** | **A citation naming the wrong entry after the list was renumbered** | 18 card citations named an entry **two places past the paper their own link pointed at**. Garlic's dose-gap caution printed *Source 285*, which is a pomegranate paper. Cause: **two papers were entered in the list a second time** (159/280 and 275/288), and each mid-list insertion pushed every later entry down one. | check: `scripts-v2/check-citation-targets.py` |
+| **J** | **A citation that is internally consistent and still points at the wrong document** | Source 285's link went to a ResearchGate page for **a different paper** — a pomegranate cancer review — while the card described a rat thrush study. **No check can catch this:** the finding and the entry pointed at the same URL, so they agreed with each other and were both wrong. | no check possible — open the link and read it |
 
 ### The rules
 
@@ -551,6 +552,21 @@ side. Run it with the page checks.
       into one that looks incomplete.**
     - **A missing treatment route never drops a finding.** Where the paper does not say,
       print that it does not say, per rule 10's second limb.
+
+14. **Open a source's link and confirm it is the paper the finding describes.** This
+    cannot be automated. `check-citation-targets.py` compares a citation's link with
+    the entry it names; when both point at the wrong paper, both agree and both pass.
+    **The only test is a human opening the link.**
+    - **Source 285's own entry admitted it**: "reached only through a summary page that
+      lists other papers alongside it". **It was carded anyway.** Rule 1 already forbids
+      carding from an aggregator; the warning was written down and then ignored.
+    - **The backlog, counted 2026-12-24.** Three sources sit on aggregator domains and
+      are cited: **210, 216** and 285 before it was repointed. **Eight entries say in
+      their own words that they were not read in full and are cited anyway: 165, 167,
+      192, 202, 204, 218, 285, 290.**
+    - **An entry that admits it was not read in full is a card waiting to be wrong.**
+      Treat that sentence as a work item, not a disclaimer. 285 was the first one
+      opened, and the paper turned out to contradict itself twice.
 
 ### Working in this environment — two refusals and the three lessons
 
