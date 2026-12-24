@@ -171,7 +171,7 @@ USDA (Source 26, now cited on the row). Added, with the note that this limit is 
 person, not per kilo**, unlike every other maximum on the page.
 
 **Lecithin and the oil needed nothing, because the page already says it.** Grepped
-before writing. Their research cards already read *"Not on the page to fight germs"* —
+before writing `[checked: 2026-12-24]`. Their research cards already read *"Not on the page to fight germs"* —
 lecithin "is here to mix the oils into the water", and of the oil, *"Its job is to
 carry… Doing nothing by itself is what a carrier should do."* **There is no active
 compound to anchor, by design, and the page states that in plain words.**
