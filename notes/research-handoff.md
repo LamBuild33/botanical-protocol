@@ -37,6 +37,18 @@ than rewrite them in place.
   sessions as a live hazard: fetch immediately before any push, and re-read this state
   block rather than trusting a value read earlier in a conversation.
 
+**SECOND UPDATE, later on 2026-12-24 — both commit values above are stale again.**
+
+- **`origin/main` is `e309fd98`.** A second publish went out: the 18 corrected source
+  citations, the thyme rewrite and both clove rewrites. Version 1 was verified
+  unchanged through that merge and `check-live-pages.sh` passed after it.
+- **`origin/new-additions` is `106ea440`, fifteen commits ahead of `main`, six of them
+  touching the page.** Unpublished: the garlic and clove methods, the three route
+  corrections (berberine injected, garlic *Candida* intravenous, garlic *Pseudomonas*),
+  the two infection-route removals, the pomegranate rewrite and its repointed source.
+- **Read the tips with `git ls-remote`, not `git fetch`** — see trap 5. The values
+  above were read that way.
+
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
 oriignla page untouched you can go ahead."* They have **settled** that the
@@ -254,6 +266,15 @@ the note becomes a finding and gets a chip. Until then it stays prose.
     results, and 23 are the worklist.** The script holds **BASELINE = 23** and fails if
     the worklist grows, so a new finding cannot be carded without figures unnoticed.
     **Lower the baseline as the list is worked down.**
+
+    **COUNT UPDATE 2026-12-24: the worklist is 17, and the script holds BASELINE = 17.**
+    Current split: **46 carry figures, 6 state their own gap, 3 are null results, 17 are
+    the worklist.** Six findings left it this session — thyme 111, clove 51, clove 53,
+    garlic 49, berberine 34 and garlic 282 — **three of them by gaining figures and
+    three by stating their gap honestly, which is rule 10 working as intended.**
+    The script also now flags findings holding **both a dish arm and an animal arm**,
+    where figures from one can cover for the other; two are flagged and both read
+    correctly by eye.
     - **Thyme, Source 111 — DONE 2026-12-23.** Kara 2023 opened; see
       `notes/thyme-kara-2023-verification.md`. **Fourth time a dose changed a meaning,**
       and the sharpest: *"sharply cut"* rested on **no percentage existing in the paper
