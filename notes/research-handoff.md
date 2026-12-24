@@ -1854,3 +1854,27 @@ approval before editing — that rule is doing the work no script can.**
 "Your commit was wiped" was not checkable and was wrong; "the commit is missing from
 the remote listing" would have been. Before reporting that something is **absent**,
 find one example of it **present** and confirm the pattern matches that example.
+
+### Item 16 — CORRECTION 2026-12-24, before any work started
+
+Item 16 says *"the page already completes that chain twice — thymol content in ¾ tsp of
+thyme, and coumarin per gram of cassia."* **Only the cassia one is true.**
+
+Grepped the page. **Cassia is complete:** "about 3 mg of coumarin per gram", used to
+compute Germany's limit at the user's own weight. That is the working model.
+
+**Thyme is not.** The page states no thymol-per-gram figure anywhere. It asserts the
+comparison twice — *"the doses were far higher than the thymol in ¾ tsp of thyme"* and
+*"it cannot be set against your ¾ tsp of ground thyme"* — **with no number behind
+either**, and elsewhere says outright that *"how much thymol thyme contains varies
+widely from batch to batch."* The nearest figure on the page is a monograph minimum for
+**thyme herb: essential oil at least 1.2%** — oil content, not thymol content, which is
+a different and longer chain.
+
+**So the page has one worked example, not two.** And two of the three thyme sentences
+are comparisons the page cannot currently support with a figure — worth revisiting when
+item 16 reaches thyme.
+
+**Already on the page and usable:** piperine in *Piper nigrum* at **40.09 mg/g
+(range 29.57–54.23)**, in the source entry for the long-pepper comparison. Black pepper
+is the one spice whose per-gram figure is already cited on the page.
