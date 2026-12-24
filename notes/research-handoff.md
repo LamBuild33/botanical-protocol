@@ -1904,3 +1904,33 @@ a red run has not actually been observed.** The first real failure will be the p
 workflow file as absent straight after a successful push; `gh api .../contents/...`
 showed it present at 1,027 bytes, and the run had already started. **Local
 remote-tracking refs go stale — ask GitHub, not the local copy.**
+
+## Published 2026-12-24 — merge `f47908f`
+
+Fourth publish. `main`: `bf91039` → **`f47908f`** (merge of `new-additions` at
+`84ddc41`). **Version 1 unchanged**, verified twice before the push — against the
+previous `main` and against the published baseline `9cb3119` — and once after.
+`scripts-v2/check-live-pages.sh` keeps `PUBLISHED=9cb3119`: that constant guards the
+version 1 files, which this publish did not touch.
+
+**What went live:** the absorption rescope (Source 311, thymol misses both ends,
+berberine cuts both ways, eugenol and carvacrol measured); peppermint's menthol
+sentence sourced to EMA (Source 312) with the gut-only wording widened; Source 311's
+missing `</li>` closed; turmeric and clove now state what is in the cup; black pepper
+states its piperine amount with BfR's scope, labelled as an inference; Source 6
+rewritten. Also the new tooling: `verify.sh`, `gate.py`, `check-structure.py`,
+`check-citations-complete.py` and the GitHub workflow.
+
+**Nothing is unpublished as of this merge.**
+
+### Trap 5 recurred three times today
+
+Three separate stale-local-reference incidents in one session: the workflow file
+reported absent right after a successful push, and — worse — **`git log
+origin/main..origin/new-additions` reported 0 unpublished commits when the real
+number was 13**, because the local `origin/new-additions` pointer was an old commit
+that `main` already contained. That answer was about to be given to the user.
+
+**Rule 16 — for anything about what is on the remote, read the tips with
+`git ls-remote` and compute from those SHAs.** Never from `origin/<branch>`, and not
+after a `git fetch` either: the fetch did not refresh it in any of the three cases.
