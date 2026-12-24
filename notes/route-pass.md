@@ -76,3 +76,55 @@ these**, which is why this pass was needed at all.
 **Consequence for the page:** for several findings the honest line will be rule 10's
 second limb — print that the route is not stated — rather than leaving a reader to
 assume it was swallowed.
+
+## UPDATE 2026-12-24 — four more chased to the source `[primary]`
+
+| Src | Card | Route | Figures recovered |
+|---|---|---|---|
+| **282** | Garlic, *Candida tropicalis* | **Intravenous** — *"administrated i.v. once daily for 5 days beginning 1 hr after post-infection"* | 1 mg/kg/day in 200 µl; 9 mice a group; kidney burden at day 28 **3.10 vs 6.34** log CFU/g untreated, fluconazole 2.74; mean survival **19.67 vs 15.50 days**, fluconazole 23.92 |
+| **280** | Garlic / ginger / pomegranate, 82 mice | **Intragastric**, called "orally" in the abstract | ginger 100, garlic 50 mg/kg, pomegranate peel 3 g/kg daily for **30 days**; metronidazole 50 mg/kg |
+| **182** | Ceylon cinnamon, *Babesia* | **The paper contradicts itself** — Section 4.9 says *"oral administration of AECV and EAECV at 150 mg/kg"*, and the same section says treatment *"by i.p."* | 150 mg/kg five days; inhibition **61.1%** and **51.7%** against **83.7%** for the drug at 25 mg/kg; peak parasitaemia 21.7 / 27.3 / 9.1 / 55.8%; 5 mice a group |
+| **34** | Berberine, influenza | **Intraperitoneal injection** | 5 mg/kg/day; mortality **90% → 55%**; lung virus titres down at day 2 |
+
+### Two protocol items have an off-route finding each
+
+**Berberine (34) was injected into the abdominal cavity. Garlic (282) was injected
+into a vein.** Both are items the user swallows daily, and in both cases the card
+reads as though the result came from the protocol's own route.
+
+**Garlic's card makes the wrong objection.** It currently says the infection "ran
+through the bloodstream, not the gut, which is where this protocol is aimed." Under
+the clarified scope the infection's site is **not** the problem — a body-wide
+*Candida* infection is a legitimate target. **The treatment being intravenous is.**
+
+### Two further notes
+
+- **280 publishes no oocyst counts at all** — its results are qualitative histology
+  and immunohistochemistry. The card's "garlic did best of the three plants" is as
+  precise as the paper allows. Also **the arithmetic does not close**: six groups of
+  12 is 72, and the paper says 82.
+- **182's route contradiction should go on the card.** House style already states
+  this kind of self-disagreement for sage's mouse count and papaya's arm sizes.
+
+## Still needing a full text — links and the sections wanted
+
+1. **Source 167 — Dejani et al. (2014)**, *Immunobiology* 219(8):627–632,
+   doi:10.1016/j.imbio.2014.03.015. **Paywalled (Elsevier), abstract only.**
+   Wanted: **Materials and Methods, the treatment subsection** — how the 100 mg/kg
+   crude leaf extract was given. Sister papers from the same group used gavage; that
+   is not evidence for this one.
+2. **Source 165 — Gomaa MM, Zaki IIA, Rashed HA**, *Veterinary Parasitology*,
+   December 2025, *"How can Mentha piperita oil affect Trichinella spiralis adults and
+   larvae? In vitro and in vivo studies."* **Only the title is indexed anywhere
+   reachable.** Wanted: **Methods** — route and dose; **Results** — the adult and
+   larval reductions and the albendazole comparison.
+3. **Source 192 — Fatima et al. (2017)**, *Acta Poloniae Pharmaceutica*, ajwain and
+   pomegranate seed extracts against *Plasmodium berghei*. Wanted: **Methods** —
+   route for the 500 mg/kg water extract.
+4. **Source 204 — the onion and coconut extract paper.** The source entry already
+   records it as abstract-only. Wanted: **Methods** — route and dose.
+
+**Source 60** needs no fetch: it is a review of 14 studies and **route is one of the
+variables it extracts**, so there is no single route to print.
+**Sources 99 and 123** are Cochrane reviews of products people take by mouth.
+**Source 283** is a review's comment on another study and has no route of its own.
