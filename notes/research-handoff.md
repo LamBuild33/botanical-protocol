@@ -14,8 +14,8 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
-| Sources | `protocol.html` 224 · `protocol-v2.html` **298** |
-| Chips in v2 | ok 76 · near 89 · none 72 |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **301** |
+| Chips in v2 | ok 77 · near 90 · none 74 |
 
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
@@ -100,8 +100,11 @@ URL is circulated widely. Separate question; do not bundle it with anything else
 3. **Papaya seed discrepancy.** The page credits a **Kenyan** trial, 10 g/day for
    ~8 weeks. The trial found is **Nigerian** (Okeniyi, 60 children, 20 mL elixir,
    7 days). One is wrong. Unresolved against Source 135.
-4. **Soursop note** — decided (exclude: annonacin neurotoxicity, EFSA 2020), not
-   yet written to the page.
+4. **Soursop — CLOSED 2026-12-23.** Card written (Sources 299–301). The decision
+   stands, but the one-line note was loose in two ways and verification caught both:
+   "EFSA 2020" is an **EU-FORA fellowship report in the EFSA Journal, not a Panel
+   opinion**, and the concern is **not confined to any one plant part** — the human
+   signal involves fruit and leaf teas alike. See `notes/soursop-verification.md`.
 5. **Contamination, page-wide.** Lead and heavy metals appear once, under turmeric.
 6. **Black pepper germ card** — evidence on all five targets exists and is audited;
    the page is silent, because group 5 carries no germ chips. **[checked: 2026-12-23]**
@@ -401,8 +404,8 @@ findings were added to the sage card:
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | **298** |
-| Distinct sources cited | **224** | **298** |
+| Sources listed | 224 | **301** |
+| Distinct sources cited | **224** | **301** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
@@ -1162,3 +1165,32 @@ byte-identical, live pages identical to 9cb3119. See `notes/cinnamon-audit.md`.
   where ginger beat cinnamon on a different parasite. Still no amount (item 12).
 - Three things left to the user: the group-4 heading, cinnamon's own group placement,
   and whether to add one page-level line about antifungal route.
+
+### 2026-12-23 — Soursop card written (open item 4 closed)
+
+Sources **298 → 301**, chips ok 76 → 77, near 89 → 90, none 72 → 74. 301/301 cited,
+orphans unchanged (28, 97, 109), `<script>` byte-identical, live pages identical to
+9cb3119. See `notes/soursop-verification.md`.
+
+- The decision to exclude **stands**, but its one-line note was loose twice over.
+  "EFSA 2020" is an **EU-FORA fellowship report published in the EFSA Journal,
+  authored at Germany's BfR — not an EFSA Panel opinion.** The card is worded
+  "a risk assessment published in the EFSA Journal" and never "EFSA concluded".
+- **A wrong assumption was caught by opening the primary.** From secondary sources I
+  began forming the view that the **leaf** might be a safe harbour, since leaf tea
+  carries far less annonacin than the fruit and the leaf holds the parasite evidence.
+  The primary says the concern covers the plant generally, the human signal involves
+  **fruit and leaf infusions alike**, and supplements made from leaves and stems were
+  toxic to cells. Sixth near-miss this session caught this way.
+- **Annonacin amounts were deliberately left off the page.** The circulating figures
+  (≈15 mg a fruit, 36 mg a can of nectar, 140 µg a cup of tea) were first seen on a
+  **supplement retailer's page**, and the EFSA Journal report contains **no annonacin
+  amounts at all**.
+- **Causation is not established and the card says so.** Observational link only; the
+  report calls causality difficult to prove, as did the French agency in 2010. The
+  stated reason for exclusion is that an unruled-out link is enough for a daily herb.
+- **Source 300 made this a hard call, not an easy one**: 80 immunosuppressed mice,
+  soursop leaf against nitazoxanide, authors reporting the leaf doing better than the
+  drug. That is the strongest anti-*Cryptosporidium* animal result found for any plant
+  examined for this protocol, and it landed one day after that cluster closed. The
+  card states that safety is the only thing keeping soursop out.
