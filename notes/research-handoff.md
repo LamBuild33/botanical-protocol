@@ -14,7 +14,7 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
-| Sources | `protocol.html` 224 · `protocol-v2.html` **301** |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **304** |
 | Chips in v2 | ok 77 · near 90 · none 74 |
 
 ### The one hard constraint
@@ -111,7 +111,15 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    "EFSA 2020" is an **EU-FORA fellowship report in the EFSA Journal, not a Panel
    opinion**, and the concern is **not confined to any one plant part** — the human
    signal involves fruit and leaf teas alike. See `notes/soursop-verification.md`.
-5. **Contamination, page-wide.** Lead and heavy metals appear once, under turmeric.
+5. **Contamination, page-wide — PARTLY CLOSED 2026-12-23.** Three Cautions entries
+   added (Sources 302–304): the **open FDA ground-cinnamon lead alert**, thyme (every
+   product concerning in Consumer Reports' test), and a general entry replacing the
+   implication that lead is a turmeric-only problem. **Still open:** oregano (CR tested
+   dried leaf, the protocol uses the oil — needs a view on whether metals carry into a
+   carrier-oil dilution), the ginger-chromate lead (only source found is a GitHub data
+   repo, needs the Canadian agency survey), a per-item view on black pepper arsenic,
+   and aflatoxins, pesticides and microbial contamination, which were never searched.
+   See `notes/contamination-audit.md`.
 6. **Black pepper germ card** — evidence on all five targets exists and is audited;
    the page is silent, because group 5 carries no germ chips. **[checked: 2026-12-23]**
    Confirmed against the page: the black pepper card carries Absorption x4 and
@@ -419,8 +427,8 @@ findings were added to the sage card:
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | **301** |
-| Distinct sources cited | **224** | **301** |
+| Sources listed | 224 | **304** |
+| Distinct sources cited | **224** | **304** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
@@ -1240,3 +1248,36 @@ pages identical to 9cb3119. See `notes/papaya-verification.md`.
 - Source 134's URL is a SAGE host carrying a Liebert DOI and may be wrong. **Not
   changed** — swapping a live link for an unverified one is the worse risk. The entry
   now carries PMID 17472487 instead, which survives link rot.
+
+### 2026-12-23 — Contamination, page-wide (open item 5 partly closed)
+
+Sources **301 → 304**; three Cautions entries and two shopping-list notes. Chips
+unchanged at ok 77, near 90, none 74 — no research cards touched. 304/304 cited,
+orphans unchanged, `<script>` byte-identical, live pages identical to 9cb3119. See
+`notes/contamination-audit.md`.
+
+- **An open FDA public health alert covers an ingredient on this list.** Ground
+  cinnamon, since 6 March 2024, widened twice that July, **still being added to** —
+  the page read current as of 14 December 2026, 23 products at 2.03–10.7 ppm of lead.
+  Separate recalls run through to September 2026 distribution.
+- **The species claim was mine and it was wrong.** I reported the alerted products as
+  "mostly cassia rather than Ceylon" without checking. **The user asked directly
+  whether I had looked.** The FDA alert **never names a species** — no cassia, no
+  *verum*, no *zeylanicum*, no Ceylon; its only type words are the local names "Canela
+  Molida" and "dalchini". The page now says the alert neither clears nor accuses
+  Ceylon, and labels the cassia guess as a guess about the market. **Seventh near-miss
+  this session, and the first one a user caught rather than a check.**
+- **Thyme is the second direct hit.** In Consumer Reports' test of 126 products,
+  **every thyme product came back in a concerning range**. Not a brand problem.
+  Useful for a buyer: no predictor of which products are worse, but at least one
+  no-concern product existed in every type tested.
+- **Framing changed.** Lead had sat under turmeric alone, reading as if turmeric were
+  the odd one out. A general entry now says heavy metals are spice-wide and makes the
+  cumulative argument that fits this protocol: CR's example is ¼ tsp of three spices
+  in one dish; this page asks for several ground spices daily.
+- **A GitHub data repository was rejected as the source for an FDA alert** and the
+  alert fetched from fda.gov instead. Also recorded: FDA's own summary says 2.03–7.68
+  ppm while its table lists one product at 10.7, and the alert sets no threshold.
+- **Deliberately left off**: oregano (oil vs leaf, unresolved), ginger chromate (no
+  citable source yet), black pepper arsenic (measurement in Source 304, no per-item
+  entry). Aflatoxins, pesticides and microbial contamination never searched.
