@@ -427,6 +427,7 @@ side. Run it with the page checks.
 | **F** | **Stating what a document says without opening it** | Told the user the FDA cinnamon alert covered "mostly cassia rather than Ceylon". **The alert names no species at all.** Also claimed ginger's group placement was wrong, twice, reasoning from an assumption about how the groups sort instead of reading them. | not machine-checkable — rule 8 |
 | **G** | **Notes vocabulary or notes content reaching the reader** | `[aggregator]` was published onto a page whose own rule is to spell jargon out. A Cautions entry opened by narrating the page's editorial history — "this page used to flag lead under turmeric alone" — to a reader with no idea what it used to say. | not machine-checkable — rule 9 |
 | **H** | **A finding carded from an abstract, where the amount lives in the methods** | Thyme's *"sharply cut Cryptosporidium"* — the paper publishes no percentage anywhere. Pomegranate beat the drug **at twenty times its dose**; ginger lost **at a twenty-fifth** of black seed's; black seed's worm result **missed the intestine**, the one compartment this page is about. | check: `scripts-v2/check-thin-findings.py` |
+| **I** | **A citation naming the wrong entry after the list was renumbered** | 18 card citations named an entry **two places past the paper their own link pointed at**. Garlic's dose-gap caution printed *Source 285*, which is a pomegranate paper. Cause: **two papers were entered in the list a second time** (159/280 and 275/288), and each mid-list insertion pushed every later entry down one. | check: `scripts-v2/check-citation-targets.py` |
 
 ### The rules
 
@@ -493,6 +494,20 @@ side. Run it with the page checks.
     **This bites this page harder than most**, because the framing is mechanism
     over efficacy: a claim is right only if substance, amount, route and organism
     are all right, and the amount is exactly the field an abstract drops.
+
+11. **Inserting a source renumbers exactly as deleting one does.** This file already
+    says *"append new sources at the end; never delete one"*, because the Sources
+    `<ol>` is numbered by position. **It did not say that adding an entry in the
+    middle does the same damage**, and on 2026-12-23 two papers were entered a second
+    time mid-list, silently moving 18 citations off their targets.
+    - **Before adding a source, search the list for its link.** If the paper is
+      already there, **cite the number it already has.** Two cards citing one paper
+      is normal and correct.
+    - **A new source goes at the end, never in an item's block.** Tidy grouping is
+      not worth renumbering for.
+    - **The count checks cannot see this.** Every number stayed present and in range;
+      only the mapping broke. `check-citation-targets.py` compares each citation's
+      link with the link of the entry it names, which is the test that finds it.
 
 ### Working in this environment — two refusals and the three lessons
 
@@ -584,6 +599,8 @@ findings were added to the sage card:
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
 | Pre-rendered panels vs `case` blocks | **22/22 identical** | **22/22 identical** |
+
+**UPDATE 2026-12-23 — one baseline figure has deliberately changed.** `protocol-v2.html` now has **one uncited source, 275**, where the table above says none. That is correct and must not be "fixed": 275 and 288 are **the same paper listed twice**, and the citation was pointed at 288. Removing entry 275 would renumber every later citation, which is the fault this came from. **Expect uncited: [275]. Anything else is a real regression.** The other figures in the table are unchanged: 310 sources, nothing cited beyond the list, chips 77/90/74.
 
 A check that contradicts any of these is wrong until proven otherwise.
 
