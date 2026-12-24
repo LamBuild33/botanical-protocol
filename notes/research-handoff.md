@@ -14,8 +14,8 @@ they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 | `origin/main` | `f0317f4` |
 | Live pages (`index.html`, `large-text.html`) | frozen at the content of commit `9cb3119` |
 | v2 | **live** at `…/botanical-protocol/v2/`, large text only |
-| Sources | `protocol.html` 224 · `protocol-v2.html` **289** |
-| Chips in v2 | ok 73 · near 86 · none 70 |
+| Sources | `protocol.html` 224 · `protocol-v2.html` **291** |
+| Chips in v2 | ok 73 · near 88 · none 70 |
 
 ### The one hard constraint
 **The original live pages must not change.** The user: *"as long as I keep the
@@ -111,8 +111,8 @@ URL is circulated widely. Separate question; do not bundle it with anything else
    Needs a primary source before it goes on the page.
 8. Honey and manuka honey never checked. Asafoetida and long pepper cards are
    prose-only while the other eight have bulleted findings.
-10. **The *Cryptosporidium* cluster — ginger, garlic and pomegranate peel DONE
-    2026-12-23; two left: Ceylon cinnamon and black seed.** See `notes/garlic-audit.md`
+10. **The *Cryptosporidium* cluster — ginger, garlic, pomegranate peel and black seed
+    DONE 2026-12-23; Ceylon cinnamon is the only one left.** See `notes/garlic-audit.md`
     and `notes/pomegranate-audit.md`.
 12. **Thin animal findings — STARTED on pomegranate 2026-12-23; 32 left.** **The
     pomegranate pass proved this is not cosmetic.** Getting the three missing doses
@@ -387,8 +387,8 @@ findings were added to the sage card:
 
 | Check | `protocol.html` | `protocol-v2.html` |
 |---|---|---|
-| Sources listed | 224 | **289** |
-| Distinct sources cited | **224** | **289** |
+| Sources listed | 224 | **291** |
+| Distinct sources cited | **224** | **291** |
 | Orphans | **none** | **none** |
 | Cited beyond the list | **none** | **none** |
 | Pre-rendered limits table vs `limitsTable()` | **22/22 identical** | **22/22 identical** |
@@ -861,6 +861,43 @@ reader buys nothing. The rule went on the page; the explanation did not.
 is the smoothie specifically: bitterness is the warning signal, and a sweet
 smoothie plus peppery papaya seeds masks it. A published case had a man go into
 distributive shock after a squash smoothie.
+
+### Black seed audited; the group-heading error identified (2026-12-23)
+
+Sources **289 → 291**, chips near 86 → 88, 291/291 cited with no orphans, balance
+unchanged. Full record: `notes/black-seed-audit.md`.
+
+- **Source 290 — black seed's strongest gut result, and it beat the drug.** Immunosuppressed
+  mice with *Cryptosporidium*, 1.25 g/kg/day against nitazoxanide: *N. sativa*
+  **"outperformed Nitazoxanide"** on clearing the parasite and on gut-lining recovery.
+  **This is the same study as Source 277 on the ginger card, where ginger lost** — at a
+  twenty-fifth of the dose. Both cards now cite it from their own side.
+- **Source 291 — an animal antifungal result** (5-fold fewer *Candida* in kidneys, 8-fold
+  liver, 11-fold spleen). Fungi was **Lab** before. **But the route is bloodstream, not
+  gut** — said so on the card.
+- **The schistosome rewrite found a gut-specific miss inside a positive:** 57% fewer worms
+  overall and fewer liver eggs, **but intestinal eggs did not fall significantly for the
+  oil alone.** On a gut page, the one compartment it missed is the gut. **Third time
+  retrieving a dose changed a finding's meaning.**
+
+**THE SYSTEMIC ERROR, asked for and found.** Three heading-versus-chip tensions turned out
+to be one error, not three judgement calls:
+
+| Group | Members contradicted by their own chips |
+|---|---|
+| "Animal evidence only" | **2 of 8** — sage, pomegranate peel |
+| **"Human evidence, but not against germs"** | **4 of 4** — garlic (6), black seed (2), turmeric (1), ginger (1) |
+
+**Every item in group 4 carries a Human chip under a germ topic.** The intent is accurate
+(nearly all those findings are negative or off-route); **the wording reads as "no human
+germ studies exist", which is false for all four.** **Black seed breaks it hardest** — its
+*H. pylori* finding is partly positive, human, in the gut. **The fix is a reworded heading,
+not a reorganisation**, exactly as this file predicted for sage. **Not acted on: headings
+are structural and the wording should be the user's.**
+
+**Also: four items in a row now have antifungal evidence that is real and never in the
+gut** — sage (skin, mouth), ginger (dish), pomegranate (rat mouth), black seed
+(bloodstream, plus a human vaginal trial). **Looks like a property of the literature.**
 
 ### Ginger audited against all five targets (2026-12-23)
 
