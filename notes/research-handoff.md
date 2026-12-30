@@ -3807,3 +3807,8 @@ product only as turmeric. The case is no longer in the caution.
 
 **Open:** the "Up to 3 months" tag is on the amounts row only. The "How long to take them" table and
 the shopping list do not carry it yet [checked: 2026-12-30].
+
+### Same day — turmeric time limit added everywhere
+
+Closes the "Open" item above: "Up to 3 months" is now also in "How long to take them"
+(Sources 14, 326) and the shopping list. Still not published.
