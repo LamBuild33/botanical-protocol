@@ -3752,3 +3752,17 @@ satisfy the every-source-cited check. A tablet study with no placebo arm beside 
 made weak evidence look like support for it. The caution now cites Source 322 alone; 265 is cited
 in the calculator's note about garlic *supplements*, which is what it tested. **Cite a source where
 it bears on the claim, not where the check needs it.**
+
+## Published 2026-12-30 — merge `055e78d`
+
+`main`: `cf4ce44` → **`055e78d`** (merge of `new-additions` at `87f2b88`). **Garlic.** Version 1
+untouched, verified three ways. All 13 checks pass.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798670107-005f` | **`1798670820-0a9f`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798670108-4e10` | **`1798670821-f1c8`** |
+
+**No page change is unpublished.** Drink review: 3 of 14 done (peppermint oil, ginger, garlic).
+**Left:** turmeric, black pepper, clove, Ceylon cinnamon, sage, thyme, fennel, lecithin,
+olive/coconut oil, black seed oil, olive leaf.
