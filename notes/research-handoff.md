@@ -2051,9 +2051,8 @@ front of them first. Points worth raising, none of them a recommendation:
   subtitle should match that framing or stay broader.
 - Scope changed in December: targets anywhere in the body, items taken by mouth as pill
   or powder. The subtitle does not mention where in the body, which is now consistent.
-- Version 1 shares the title. **`main`'s version 1 must not be touched**, so if the
-  title changes, it changes in v2 only and the two pages diverge. Flag that before,
-  not after.
+- ~~Version 1 shares the title, so a change would make the two pages diverge.~~
+  **[STALE 2026-12-29 — see the correction below this block.]**
 
 ## 2. The dosages, again
 
@@ -2090,3 +2089,21 @@ Where the amounts stand after the 24 and 29 December work:
 
 **Do not** move cards between evidence groups, upgrade any of the four deliberate
 inferences, or touch version 1.
+
+### CORRECTION, same day — v1 is frozen, and that is not a constraint on v2
+
+**The user's instruction, 2026-12-29: "we only work on v2; v1 will never be changed."**
+
+The stale bullet above treated the two pages diverging as something to weigh before
+changing v2's title. **It is not a cost.** Version 1 is finished and frozen for good, so
+divergence is the expected state, not a side effect to flag.
+
+**What this does and does not change:**
+
+- **v2's title and subtitle are decided on v2's merits alone.** Do not raise v1 as a
+  reason to keep or change them.
+- **The guard stays exactly as it is.** `check-live-pages.sh` compares `index.html` and
+  `large-text.html` on `origin/main` against the published baseline `9cb3119`, and it
+  runs inside `verify.sh` on every edit and every push. Frozen means verified frozen,
+  not merely left alone.
+- **v1 is not a fallback or a reference for v2's wording.** It is a finished artefact.
