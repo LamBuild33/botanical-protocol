@@ -3852,3 +3852,13 @@ note, because the old line would no longer be true of it.
 - Vazquez-Olivencia 1992 (abstract): 1.5 g, slower gut transit not statistically proven.
 - No trial of about 1 g of pepper every day in a single dose was found in the searches run
   [checked: 2026-12-30].
+
+### Same day — black pepper row now rests on Canada's guidance, not Durham 2026
+
+The user supplied the full Durham paper (Source 327); every detail on the page matched it. **User's
+ruling: a study's length is how long it ran, not how long someone can take the item.** So the row
+leads with Canada's 250 to 420 mg a day (Source 329), backed by the 500 mg a day Thai trial (Source
+328). Durham stays in the research card only. No time limit was set for pepper.
+
+**To raise with the user, not acted on:** other "Up to" limits on the page also rest on study
+length, turmeric's partly so.
