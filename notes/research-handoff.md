@@ -3089,3 +3089,17 @@ a card** — so the swap shortened text in both zones. **Arithmetic closed to th
 
 **OUTSTANDING: two page changes unpublished (the 204/210 entries, and this); artifacts in
 sync with `d7ebe87` only.**
+
+## Published 2026-12-30 — merge `5c1cd62` (twelfth publish)
+
+`main`: `33dcb61` → `d7ebe87` → **`5c1cd62`** (merge of `new-additions` at `7ea699b`).
+**204 repointed to PubMed 21107861; 210's entry states what cannot be checked.**
+Citation-hosts **1**. Version 1 untouched, verified three ways.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798628597-1e36` | **`1798630027-12f2`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798628606-566d` | **`1798630034-df5e`** |
+
+**Nothing unpublished. Everything in sync.** Baselines: thin **12**, paper-claims **0**,
+citation-hosts **1**.
