@@ -3876,3 +3876,11 @@ untouched, verified three ways. All 13 checks pass. This supersedes the "not pub
 **No page change is unpublished.** Drink review: 5 of 14 done (peppermint oil, ginger, garlic,
 turmeric, black pepper). **Left:** clove (suggested next), Ceylon cinnamon, sage, thyme, fennel,
 lecithin, olive/coconut oil, black seed oil, olive leaf.
+
+## Long pepper sentence corrected 2026-12-30 — NOT PUBLISHED
+
+The user asked whether long pepper is similar to black pepper. **Still researched, not added.** The
+card said it "would double the piperine already in the cup", which did not fit the card's own figure
+of about half the piperine of black pepper. Now: "would add more piperine to the cup without a shown
+benefit". Traditional powder amounts (1 to 3 g a day) came from herbal websites only, no official
+source seen [checked: 2026-12-30].
