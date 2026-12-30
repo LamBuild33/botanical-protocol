@@ -37,10 +37,10 @@ Exit:  0 at or below baseline, 1 above it.
 import re, sys, html
 
 # Unlike check-thin-findings.py's baseline, this one is NOT acceptable debt.
-# A thin finding is thin; these are wrong. 192 and 204 are the two known at the
-# time of writing, both with replacement wording already drafted in the handoff.
-# LOWER THIS TO 0 AND KEEP IT THERE.
-BASELINE = 2
+# A thin finding is thin; these are wrong. It opened at 2 (Sources 192 and 204)
+# and reached 0 the same day, 2026-12-30, when both were reworded to describe
+# the summary instead of the paper. KEEP IT AT 0.
+BASELINE = 0
 
 FILE = sys.argv[1] if len(sys.argv) > 1 else 'src/protocol-v2.html'
 

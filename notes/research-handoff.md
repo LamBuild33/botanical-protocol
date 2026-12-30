@@ -2685,3 +2685,41 @@ The user approved the first only. Recorded so they are not lost:
 every page edit (it caught Source 167); when the page and the notes disagree **the page
 wins** until proven otherwise (5–0); **read to the end of the sentence** — both indexes
 truncated at exactly the clause that reversed the meaning.
+
+## 2026-12-30 — Sources 192 and 204 reworded; `check-paper-claims.py` closed at 0
+
+**Approved and applied on `new-additions`, NOT published.** Two cards, plus the new
+check's baseline. No source added, no entry touched, no chip moved.
+
+| Source | Was | Now |
+|---|---|---|
+| **192** | "the full paper was not read, **and nothing in it states** how the extract was given" | "The full paper could not be opened here, so how the extract was given is unknown." |
+| **204** | "**The paper does not state** how the extract was given, and the full text is paywalled" | "Only the summary can be read here, and it gives no amount and does not say how the extract was given." |
+
+**`check-paper-claims.py` BASELINE 2 → 0, the same day it was written.** The battery now
+holds the page to describing only what was actually read, with **no remaining exceptions**.
+
+**192's wording is deliberately the weaker of the two.** It claims only that the full paper
+could not be opened — **not that the paper omits the route**, because that is exactly the
+assertion that cannot be supported. **Confirmed unreachable 2026-12-30: the journal page
+carries no abstract at all** (title, authors, date and a PDF link only) **and the PDF is
+robots-disallowed.** Where the abstract figures on the card originally came from is not
+recorded and could not be re-established; **`change-list.md` and the card still contradict
+each other over whether 192 was ever read in full, and that contradiction is unresolved.**
+**Do not write anything about what 192 does or does not contain without opening the PDF by
+some route this session did not have.**
+
+**204 is the stronger claim because its abstract WAS read** (2026-12-30, via the Saudi
+Digital Library record, which carries the publisher's abstract verbatim): chloroform,
+aqueous and PEG/PC extracts of eight plants against three cestodes and two trematodes; all
+died in vitro; onion + coconut with PEG/PC cleared all cestodes from mice and rats and the
+intestinal fluke *E. caproni*, **but not *F. hepatica* in the final host though both died
+in the dish**. **It gives no amount and no route** — so the card may say the summary does
+not, and does.
+
+**Still open:** 218 (62.41 ± 8.48% at 0.5% AC available, a sharpening not a defect);
+repointing 202, 204 and 205 off index services; and the three unbuilt preventive measures
+recorded above, of which **the source ledger is the one that matters**.
+
+**OUTSTANDING: four page changes unpublished** (206, 205, 192, 204) plus the new check;
+artifacts in sync with `f33fe61` only.
