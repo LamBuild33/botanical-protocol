@@ -2938,3 +2938,43 @@ rules are worth the same treatment** — the source ledger is the biggest.
 6. **The source ledger.** Still the one measure that would stop the notes losing to the
    page a sixth time.
 7. **Thin worklist, 12** — and 206 still counts as closed on a figure with no denominator.
+
+## 2026-12-30 — Five more links repointed; citation-host baseline 7 → 2
+
+**Approved and applied on `new-additions`, NOT published.** Links only — **no text a reader
+sees changed.**
+
+| Source | Was | Now | Confirmed by |
+|---|---|---|---|
+| **121** | Scilit [aggregator] | `doi.org/10.1007/s100960050003` | *Eur J Clin Microbiol Infect Dis* 2000;19(1):16–20, Springer Nature |
+| **130** | QxMD reader | `pubmed.ncbi.nlm.nih.gov/18610553/` | PMID in the old URL, **confirmed against the PubMed record** — *Antivir Chem Chemother* 2008;19(1):7–13 |
+| **190** | AGRIS | `pubmed.ncbi.nlm.nih.gov/31557509/` | MEDLINE mdl-31557509, *J Ethnopharmacol* 248:112249 |
+| **194** | AGRIS | `pubmed.ncbi.nlm.nih.gov/32233667/` | abstract matched word for word; doi 10.1080/14786419.2020.1731738 |
+| **218** | ScienceGate | `doi.org/10.52494/bysj2389` | **two independent records agree** on doi, journal, 2023, 9(2):37–47 |
+
+**Only 204 and 210 remain, and both may have no publisher record reachable.**
+
+### The guard fired again, on a case nobody had anticipated
+
+**The first attempt aborted: Source 121's URL appears ONCE, not twice.** Every other source
+repointed today appeared in two places — its entry and its inline citation. **121 has no
+inline citation of its own: it is cited only in grouped form**, "Sources 119, 120, 121,
+127" and "Source 114, 119, 120, 121, 149", which are plain text and `#sources` anchors
+carrying no href.
+
+- **Nothing was written, because the assertion ran before the write.** Second attempt used
+  per-source counts and recorded what each was.
+- **This is the third time today a match-count assertion has prevented a silent error**
+  (Source 167's duplicate wording, the `BASELINE` line with no trailing period, and now
+  this). **Assert the count; never assume a source appears a fixed number of times.**
+- **Worth knowing for any future link work:** a source cited only inside a grouped citation
+  has exactly one href on the whole page.
+
+### Available sharpening found in passing, NOT applied
+
+**Source 130's abstract carries the dose the entry lacks:** the propolis extracts were
+**given by mouth at 10 mg/kg, three times daily for seven days after infection**, and
+AF-08's reduction in lung virus yields **matched oseltamivir at 1 mg/kg twice daily**. The
+entry currently names neither the dose nor the drug comparison.
+
+**OUTSTANDING: one page change unpublished; artifacts in sync with `33dcb61` only.**
