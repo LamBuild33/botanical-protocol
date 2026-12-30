@@ -3561,3 +3561,68 @@ yet.** `check-paper-claims.py` opened at 2 violations. `check-citation-hosts.py`
 **10 against a recorded backlog of "three"** — five of them had never been named in any
 record. **If a direction is proposed that relies on care rather than a check, say so out
 loud.**
+
+---
+
+## 2026-12-30 — DIRECTION CHOSEN: the drink, item by item. Peppermint oil done (1 of 14)
+
+**The user chose direction A:** review the 14 items in the cup one at a time, looking at the
+amount and at what each adds to stomach upset. **This is the dosage review asked for on
+2026-12-30 and displaced by the wormwood thread; it was missing from the menu above.**
+The 14: turmeric, black pepper, ginger, clove, Ceylon cinnamon, sage, thyme, fennel,
+lecithin, olive/coconut oil, black seed oil, olive leaf, peppermint oil, garlic.
+**No script can check whether an amount is right. This direction rests on reading and on
+the user's approval, not on a check.**
+
+### Peppermint oil — amount unchanged at 2 drops once a day
+
+**Approved and applied on `new-additions`, NOT published.** Three additions plus Source 317:
+the loose-drop comparison in the amounts table, the trial dose in the "What you might feel"
+row, and liver disease / bile duct problems / lack of stomach acid in Cautions.
+
+- **Source 312 (EMA assessment report), PART-READ** — first 200,000 of 259,330 characters.
+  Its market table lists German 100% oil at **3-4 drops, 2-3 times daily** (since 1978 and
+  1982, the latter in warm water or on sugar) and Hungary at 6-12 drops daily.
+- **Source 317 (EMA final monograph, revision 1, 2020) [primary]** — by mouth it covers
+  coated capsules, lozenges and spray only, and does not mention drops [checked: 2026-12-30].
+- **Source 257 [primary]** — the 26.1% came from 180 mg three times daily, 540 mg. Two drops
+  is about 90 mg, our arithmetic from 0.2 mL = 187 mg at 0.05 mL a drop.
+- **One approved phrase was narrowed before writing.** The user approved "no study has
+  measured heartburn from loose drops at this amount". A search then turned up loose-drop
+  studies at other amounts: 15 drops (Sigmund 1969, sphincter relaxed, reflux on manometry)
+  and 5 drops in water (PubMed 11418786, no change in sphincter pressure) [abstract].
+  The page now says "no heartburn figure was found". **Neither study is carded.**
+
+### Correction to the PINNED wormwood block above, which is stale on inputs 1 and 2
+
+`notes/wormwood-evidence-recheck.md` already records a product of the user's: Herb Pharm
+tincture, 0.45 mL one to three times daily, estimated at 0-2.9 mg thujone a day. With sage at
+its 1/8 tsp strong-jar figure (2.5 mg) the worst case is about 5.4 mg; **with sage at the
+page's 1/4 tsp maximum (about 5 mg) it is about 7.9 mg, over the 6 mg limit.** Rough
+arithmetic, one input from an aggregator, and **not confirmed as the product actually used.**
+Input 3, a declared thujone content, is still missing.
+
+**Next: ginger**, which the page says can add to peppermint's heartburn. Findings first.
+**OUTSTANDING: one page change unpublished; artifacts still match `d5374f6`.** Ledger 22/317.
+
+### Peppermint oil — AMOUNT CHANGED by the user, 2026-12-30: 3 to 4 drops, once a day
+
+**The heading above, "amount unchanged at 2 drops", is stale.** The user chose the middle
+option: one German single dose, once a day, up to 4 weeks. **Applied on `new-additions`,
+NOT published.** The assistant advised keeping 2 drops, having found no benefit from more;
+the user decided otherwise with that in front of them.
+
+- **The calculator starts at 4, the user's choice**, and warns above 4. The recipe line is now
+  fixed text ("3 to 4 drops") and no longer reads the calculator default, so **a future change
+  to the amount must edit both.**
+- **The full German dose (6-12 drops a day) was considered and not adopted.** At 0.05 mL a
+  drop, 12 drops is about 540 mg, the daily dose of the trial with 26.1% reflux, and that
+  trial excluded people with reflux disease [abstract].
+- **Pulegone plus menthofuran, our arithmetic** from Source 312's figure of about 100 mg in
+  1.2 mL: 4 drops about 17 mg, 12 drops about 50 mg, against 37.5 mg a day in Source 317.
+  Source 312 also accepts 75 mg for courses under a year. **Not on the page** [checked: 2026-12-30].
+- **"Start with 2 drops" and "leave it out for a few days if heartburn starts" are practical
+  suggestions, not findings.** The page cites no study for them.
+- "A cautious choice" now describes the 4-week limit only, not the amount.
+
+**OUTSTANDING: two page changes unpublished** (`b846bd0` and this). **Next: ginger.**
