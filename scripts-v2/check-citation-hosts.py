@@ -34,11 +34,11 @@ Exit:  0 at or below baseline, 1 above it.
 import re, sys, html
 
 # Defects, not debt. Opened at 7 on 2026-12-30 and cut to 2 the same day, when
-# 121, 130, 190, 194 and 218 were repointed to DOI or PubMed records. The two
-# left (204, 210) may have no publisher record reachable, in which case the
+# 121, 130, 190, 194, 218 and then 204 were repointed to DOI or PubMed records. The one
+# left 210 may have no publisher record reachable, in which case the
 # honest end is to say so in the entry or to stop carding them - NOT to invent
 # a URL. LOWER TO 0 ONLY BY REPOINTING OR REMOVING, NEVER BY GUESSING.
-BASELINE = 2
+BASELINE = 1
 
 FILE = sys.argv[1] if len(sys.argv) > 1 else 'src/protocol-v2.html'
 

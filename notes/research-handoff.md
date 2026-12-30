@@ -2978,3 +2978,114 @@ AF-08's reduction in lung virus yields **matched oseltamivir at 1 mg/kg twice da
 entry currently names neither the dose nor the drug comparison.
 
 **OUTSTANDING: one page change unpublished; artifacts in sync with `33dcb61` only.**
+
+## Published 2026-12-30 — merge `d7ebe87` (eleventh publish)
+
+`main`: `849ec55` → `33dcb61` → **`d7ebe87`** (merge of `new-additions` at `0de0aad`).
+**Five links repointed; no text a reader sees changed.** Citation-hosts **7 → 2**.
+
+**Version 1 untouched**, same in-merge restore, verified three ways.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798627979-fe1b` | **`1798628597-1e36`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798627987-3288` | **`1798628606-566d`** |
+
+**Nothing unpublished. Everything in sync.** Baselines: thin **12**, paper-claims **0**,
+citation-hosts **2**.
+
+### 204 and 210: the user asked for the limitation stated rather than the cards removed
+
+**They are not the same problem, and the recommendation differs.**
+
+**204 — probably findable; "state it" is a holding position, not the end.** The paper is
+firmly identified: Abdel-Ghaffar, Semmler, Al-Rasheid, Strassen, Fischer, Aksu, Klimpel and
+Mehlhorn (2011), *Parasitol Res*, cited by a Springer book chapter, **and its two sister
+papers from the same issue are both on PubMed** (21110041, 21120531). **Two searches failed
+to turn up its own record; that is a search failure, not evidence of absence.** Its abstract
+has been read. **Recommend: state the limitation now, and keep it on the list as findable.**
+
+**210 — the link is the symptom, not the disease.** *Systematic Reviews in Pharmacy* is **not
+indexed in PubMed**, no publisher record was located, and the only reachable copy sits on a
+page that lists other papers beside it. **That is the exact configuration rule 1 was written
+for, and the 2026-12-23 malaria error came from one like it.** The entry already says
+"summary only". **Recommend: state it plainly, and flag the card itself as a judgement call
+for the user** — not because the finding is known to be wrong, but because **nothing about
+it can be checked.** **Removing the card is NOT a drafting decision: it would move the
+evidence chip counts, which `verify.sh` guards.**
+
+## 2026-12-30 — Sources 204 and 210 state their limitations
+
+**Approved and applied on `new-additions`, NOT published.** Two source entries. **No
+finding, chip, count or link changed, and no card was removed** — the user chose to state
+the limitation rather than drop either card.
+
+- **204:** "…lab-made extract. **No publisher or index record was located; the summary was
+  read through a library catalogue**"
+- **210:** "…summary only. **No publisher record could be found and the journal is not
+  indexed; the only reachable copy sits on a page that lists other papers beside it, so
+  nothing in this entry could be checked against the paper.**"
+
+**210's sentence is deliberately the blunter of the two**, because its problem is worse:
+nothing about that finding — figures, methods, or whether the paper says what the summary
+says — can be checked by anybody. **The wording is strong enough that a reader can discount
+the entry themselves**, which is better than the page deciding for them.
+
+**Neither sentence speaks for a paper nobody opened** — `check-paper-claims.py` passes, and
+the wording was written to stay on the right side of it: both describe what could not be
+*reached*, not what the papers *omit*.
+
+**Both remain on the citation-host list at baseline 2, correctly.** The entries now explain
+the link rather than excusing it. **204 is still worth another search** — its two sister
+papers are on PubMed and its own record probably is too. **210 is a standing judgement call
+for the user:** removing the card would move the evidence chip counts, so it is not a
+drafting decision.
+
+**OUTSTANDING: one page change unpublished; artifacts in sync with `d7ebe87` only.**
+
+## 2026-12-30 — Source 204 WAS on PubMed all along; the sentence added hours earlier was false
+
+**Approved and applied on `new-additions`, NOT published.** Citation-hosts **2 → 1**.
+
+**PMID 21107861** [primary-record], doi 10.1007/s00436-010-2167-5, *Parasitol Res* 2011
+Apr;**108(4):979–84** — Abdel-Ghaffar, Semmler, Al-Rasheid, Strassen, Fischer, Aksu,
+Klimpel, Mehlhorn, Cairo University. **Confirmed twice**: the PubMed record itself and the
+Springer chapter's reference list, which gives the same pages and DOI. Source 204 now points
+there; **"(abstract only)" stays, because the full text still has not been read.**
+
+### The sentence written at 11:00 was false by 11:20, and was DELETED, not softened
+
+It read **"No publisher or index record was located"**. One existed, on PubMed, the whole
+time. **Two earlier searches used paraphrases of the title; the exact title in quotation
+marks found it as the first result.**
+
+- **Deleted outright, per the user's standing rule** — not reworded to "none was found",
+  not left with a hedge. The claim was wrong, so it is gone.
+- **Three "unreachable" verdicts have now been overturned in one day: 165, 167 and 204.**
+  **Every one was a search failure, not a source failure.** The honest form of the claim is
+  **"I did not find a record"**, never "no record exists" — and this session wrote the
+  stronger version even while documenting the same mistake in others.
+- **Method that worked, three times out of three: the exact title, in quotation marks.**
+  Paraphrases, author-plus-keyword and DOI-fragment searches all failed on this paper.
+
+### The gate flagged a zone the edit had not named, and it was right to
+
+`gate.py check sources` reported **cards -69 chars ** UNEXPECTED **.** The cause was not a
+stray edit: **Source 204's URL appears twice — in its entry AND in an inline citation inside
+a card** — so the swap shortened text in both zones. **Arithmetic closed to the character:**
+
+| Zone | Delta | Accounted for by |
+|---|---|---|
+| cards | **−69** | one URL occurrence (109 → 40 chars) |
+| sources | **−161** | one URL occurrence (−69) plus the deleted 92-char sentence |
+
+- **Checked rather than waved through.** A one-character discrepancy in the first estimate
+  turned out to be a miscount of the deleted sentence, not a mystery edit.
+- **Rule for future link work: name every zone a URL swap touches.** A source with an inline
+  citation touches `cards` as well as `sources`; one cited only in grouped form touches
+  `sources` alone.
+
+**Only Source 210 remains on the citation-host list — the one genuine dead end.**
+
+**OUTSTANDING: two page changes unpublished (the 204/210 entries, and this); artifacts in
+sync with `d7ebe87` only.**
