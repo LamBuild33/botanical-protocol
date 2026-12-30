@@ -228,3 +228,41 @@ were always the strong points.
   estimate becomes a measurement. **Not requested.**
 - **Whether a water-based wormwood extract with a declared thujone content
   exists.** Not searched.
+
+---
+
+## APPLIED 2026-12-29 — the card is on the page
+
+The asymmetry is closed: wormwood now has a "researched, not added" card like the
+other eight declined items. **The decision itself is unchanged and still the user's** —
+wormwood stays off the protocol, sage stays the protocol item.
+
+**Three sources appended, each opened and confirmed on the day:**
+**314** Beshay 2018 (PubMed), **315** the Peru goat study (PMC), **316** the EU herbal
+monograph. Label 313 → 316.
+
+**Two Animal chips added**, so the baseline in `verify.sh` moved **77/90/74 → 77/92/74**
+in the same commit, deliberately, rather than letting the check pass on new numbers.
+
+### What changed between the draft and what went on
+
+1. **No effect size for the tapeworm study.** The user asked how well it actually
+   worked. It cannot be said: the abstract publishes no percentage and the full text is
+   paywalled, and the two secondary figures in circulation contradict each other. The
+   card states that plainly. → `notes/wormwood-tapeworm-effect-size.md`
+2. **The lamb study was dropped.** Three attempts to open it failed, so it is not cited `[checked: 2026-12-29]`.
+   The record already judged it over-weighted (stem, roughly 25–33 mg/kg, a feed
+   supplement rather than a treatment dose); the goat study is the load-bearing negative.
+3. **A claim of mine was wrong and the monograph corrected it.** The draft implied no
+   water-based preparation exists. **EMA recognises wormwood as a tea** — 1 to 1.5 g in
+   150 mL of boiling water — alongside the powder, the pressed juice and the 1:5
+   tincture in 70% ethanol, with thujone to be stated per product. The card says so.
+4. **The user caught a reasoning error about chips.** I had dropped chips from the whole
+   card because the bacteria, virus and fungus rows could not be verified. **That did not
+   follow.** The two parasite findings were verified, and a chip marks the evidence
+   level, not the citation. Dropping them understated wormwood's evidence in the
+   direction of the conclusion already reached. Both verified rows carry chips; the
+   unverified lab material is one prose sentence with no citation behind it.
+
+**Brand-specific tincture detail stays here `[checked: 2026-12-29]`, not on the page** — a public card should not
+rest on one retailer's listing.

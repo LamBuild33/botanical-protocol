@@ -1980,3 +1980,20 @@ by eye while committing in the same breath is how a failing commit reaches the b
 **This is also the proof the workflow was missing.** It was recorded on setup that a red
 run had never been observed and "the first real failure will be the proof". It arrived,
 it was correct, and the following commit went green.
+
+## Published 2026-12-24 — merge `857bafb` (fifth publish, second today)
+
+`main`: `f47908f` → **`857bafb`**. **Version 1 unchanged**, verified against the
+previous main and against the published baseline `9cb3119` before the push, and again
+after. 8 commits, 3 touching the page.
+
+**What went live:** item 16 closed — what is in the cup for turmeric, clove, black
+pepper, oregano oil, garlic (**Source 313**, Linus Pauling Institute) and sage, with
+ginger and Ceylon cinnamon recorded as un-anchorable; the four findings that never named
+their route now say the route is absent; propolis carries its dose, its comparator and
+two cautions; **the ginger / H. pylori finding corrected**.
+
+**Artifacts updated to match** (fragments, per the rule above):
+tabs `1798149253-c1b0`, large text `1798149259-0b20`.
+
+**Nothing unpublished.** Thin worklist **15**.
