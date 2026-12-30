@@ -2884,3 +2884,57 @@ the exact shape of citation that let one study's abstract be read as another's o
 
 **OUTSTANDING: one page change unpublished** (the three repointings) plus this check;
 artifacts in sync with `849ec55` only.
+
+## Published 2026-12-30 — merge `33dcb61` (tenth publish)
+
+`main`: `f33fe61` → `849ec55` → **`33dcb61`** (merge of `new-additions` at `d965499`).
+**Three links repointed and the citation-host check.** Baselines: thin **12**, paper-claims
+**0**, citation-hosts **7**.
+
+**What went live:**
+- **202 → PubMed 38604329**, **205 → PubMed 21110041**, **216 → PMC1374100** (open access).
+  **Links only; no text a reader sees changed.** Each repointed in both places.
+- **`check-citation-hosts.py`**, wired into `verify.sh`. **Twelve checks now.**
+
+**Version 1 untouched**, same in-merge restore, verified three ways again.
+
+**Artifacts updated in the same pass:**
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798624655-5f87` | **`1798627979-fe1b`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798624661-2d0b` | **`1798627987-3288`** |
+
+Both still on the versions recorded for `849ec55`; fragments rebuilt on a clean tree with
+**no git diff** before upload.
+
+**Nothing unpublished. Everything in sync.**
+
+### Two checks written today, both for rules that already existed
+
+**Neither check found a new KIND of fault.** Rule 1 and rule 10's second limb were both
+already written down. **What was missing was enforcement**, and in both cases the drift was
+invisible precisely because the rule existed — somebody had written it, so everybody
+assumed it held.
+
+- `check-paper-claims.py` — **opened at 2, closed at 0 the same day.**
+- `check-citation-hosts.py` — **opened at 7, after a recorded backlog of "three".**
+
+**The lesson to carry: a rule without a check is a rule that has already drifted; you just
+have not measured it yet.** Both scripts took under an hour. **The remaining unmeasured
+rules are worth the same treatment** — the source ledger is the biggest.
+
+### Remaining work
+
+1. **Five flagged links probably repointable with a search each:** 121 (Scilit), 130
+   (QxMD), 190 and 194 (AGRIS), 218 (ScienceGate). **Then lower the host baseline.**
+2. **204 and 210 may have no publisher record reachable.** If so, say it in the entry or
+   stop carding them. **Never invent a URL.**
+3. **218's figure** — 62.41 ± 8.48% at 0.5% AC, in place of "over half".
+4. **216's figures** — charcoal 32.7 pg/ml against water 39.8, while terra fullonica and
+   kaolin did reduce endotoxaemia.
+5. **Extend `check-notes.sh`'s `AGG` list** — it still cannot see `scilit.com`, AGRIS, QxMD,
+   the Saudi Digital Library or ScienceGate.
+6. **The source ledger.** Still the one measure that would stop the notes losing to the
+   page a sixth time.
+7. **Thin worklist, 12** — and 206 still counts as closed on a figure with no denominator.
