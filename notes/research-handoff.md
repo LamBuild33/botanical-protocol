@@ -2197,3 +2197,63 @@ rather than by body weight.
 
 **Still open:** soft spots 1 (the calculator's 5% curcumin and 15% eugenol constants) and
 4 (USDA grams per teaspoon never opened at the primary).
+
+## 2026-12-29 — dosage soft spot 4 CLOSED: Source 26 opened at the primary, and 3.0 g is right
+
+**No page file touched. Records only.**
+
+**The user opened FoodData Central themselves and reported the turmeric measures table**,
+which closes a gap no session could close from inside the tooling:
+
+| Amount | Measure | Average weight | n |
+|---|---|---|---|
+| 1 | tsp | **3 g** | 20 |
+| 1 | tbsp | **9.4 g** | 20 |
+
+- **The calculator's `amt * 3.0` for turmeric is correct and stays.** No change to the
+  turmeric maximum, which remains 1¼ tsp at 68 kg.
+- **USDA is internally consistent.** Three teaspoons is 9 g against a measured
+  tablespoon of 9.4 g — ordinary variation for a powder, not a contradiction.
+- **Each figure is an average of 20 weighings**, which is better grounding than the page
+  claims for it.
+- **Not recorded: which dataset the entry sits in** (SR Legacy or Foundation Foods). Asked
+  for, not reported back. Minor, and nothing on the page depends on it.
+
+### The near-miss, and it is a new shape of the old failure
+
+**Before the user looked, the copies had me doubting a correct page.** Searching for
+corroboration turned up a teaspoon of 3.0 g but a **tablespoon of 6.8–7 g** in several
+places that each credit USDA. Three teaspoons is 9 g, so those cannot both be right, and
+the arithmetic pointed at a teaspoon nearer 2.3 g — which would have meant the turmeric
+maximum was wrongly strict. **USDA says 9.4 g. The copies were wrong, the page was right.**
+
+- **This is failure mode B's cousin, from the other side:** not a claim about the page
+  copied from a snapshot, but a claim about a *source* assembled from documents that
+  merely quote it. **Several mirrors agreeing is not verification of anything**, because
+  they are not independent — they are re-publications of one database, and at least one
+  re-published it wrongly.
+- **Fourth time the page has been right and the notes or the research process wrong.**
+  The standing lesson holds: default to the page.
+- **The practical rule this adds: where a figure can only be reached through copies, say
+  so and leave it, or ask the user to open the primary in a browser.** The JavaScript app
+  that blocks automated reading does not block a person.
+
+### What remains mirror-only [checked: 2026-12-29]
+
+**Clove 2.1 g and sage 0.7 g were NOT opened at the primary.** Both are corroborated
+across several independent-looking copies and both are internally consistent (sage's
+tablespoon is exactly 3 × its teaspoon), so neither is doubted — but neither has been
+read at FoodData Central. **If anyone is there anyway, these are two quick lookups.**
+Ginger 1.8 g, black pepper 2.3 g and thyme 1.4 g are in the same position. Ceylon
+cinnamon and fennel are already labelled estimates on the page and are not USDA figures.
+
+### Does the page need changing? No
+
+**The page's claim is now verified true**: "Grams per teaspoon are household measures from
+the USDA food database." The page also already distinguishes the measured figures from
+the two it calls estimates, which turns out to be exactly the right distinction.
+**A wording change was offered to the user and is optional, not a defect fix.**
+
+**All four dosage soft spots from the 2026-12-29 START HERE block are now closed or
+resolved.** Soft spot 1 (the calculator's 5% curcumin and 15% eugenol constants) was never
+a defect either — it is a standing safety decision parked with the user.
