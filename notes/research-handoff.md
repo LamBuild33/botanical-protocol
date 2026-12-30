@@ -2978,3 +2978,38 @@ AF-08's reduction in lung virus yields **matched oseltamivir at 1 mg/kg twice da
 entry currently names neither the dose nor the drug comparison.
 
 **OUTSTANDING: one page change unpublished; artifacts in sync with `33dcb61` only.**
+
+## Published 2026-12-30 — merge `d7ebe87` (eleventh publish)
+
+`main`: `849ec55` → `33dcb61` → **`d7ebe87`** (merge of `new-additions` at `0de0aad`).
+**Five links repointed; no text a reader sees changed.** Citation-hosts **7 → 2**.
+
+**Version 1 untouched**, same in-merge restore, verified three ways.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798627979-fe1b` | **`1798628597-1e36`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798627987-3288` | **`1798628606-566d`** |
+
+**Nothing unpublished. Everything in sync.** Baselines: thin **12**, paper-claims **0**,
+citation-hosts **2**.
+
+### 204 and 210: the user asked for the limitation stated rather than the cards removed
+
+**They are not the same problem, and the recommendation differs.**
+
+**204 — probably findable; "state it" is a holding position, not the end.** The paper is
+firmly identified: Abdel-Ghaffar, Semmler, Al-Rasheid, Strassen, Fischer, Aksu, Klimpel and
+Mehlhorn (2011), *Parasitol Res*, cited by a Springer book chapter, **and its two sister
+papers from the same issue are both on PubMed** (21110041, 21120531). **Two searches failed
+to turn up its own record; that is a search failure, not evidence of absence.** Its abstract
+has been read. **Recommend: state the limitation now, and keep it on the list as findable.**
+
+**210 — the link is the symptom, not the disease.** *Systematic Reviews in Pharmacy* is **not
+indexed in PubMed**, no publisher record was located, and the only reachable copy sits on a
+page that lists other papers beside it. **That is the exact configuration rule 1 was written
+for, and the 2026-12-23 malaria error came from one like it.** The entry already says
+"summary only". **Recommend: state it plainly, and flag the card itself as a judgement call
+for the user** — not because the finding is known to be wrong, but because **nothing about
+it can be checked.** **Removing the card is NOT a drafting decision: it would move the
+evidence chip counts, which `verify.sh` guards.**
