@@ -3626,3 +3626,18 @@ the user decided otherwise with that in front of them.
 - "A cautious choice" now describes the 4-week limit only, not the amount.
 
 **OUTSTANDING: two page changes unpublished** (`b846bd0` and this). **Next: ginger.**
+
+## Published 2026-12-30 — merge `3cd256c`
+
+`main`: `02c9bdc` → **`3cd256c`** (merge of `new-additions` at `92e91e5`). **Peppermint oil:**
+3 to 4 drops once a day, calculator starting at 4, the liver / bile duct / stomach acid
+caution, the heartburn advice, Source 317. **Version 1 untouched**, restored inside the merge
+and verified three ways: staged guard against `9cb3119`, the same diff on the commit, and
+`check-live-pages.sh` after the push. All 13 checks pass.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798666664-6239` | **`1798668249-325d`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798666672-7895` | **`1798668250-e83f`** |
+
+**No page change is unpublished.** Drink review: 1 of 14 done. **Next: ginger.**
