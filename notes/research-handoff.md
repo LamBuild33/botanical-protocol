@@ -2151,3 +2151,49 @@ your ¾ tsp" says a comparison is impossible, and gives its reason. Not acted on
 
 **Still open:** soft spots 1 (the 5% and 15% constants), 3 (thyme) and 4 (USDA grams per
 teaspoon).
+
+## 2026-12-29 — dosage soft spot 3 CLOSED: thyme's Source 112 comparison now carries its dose
+
+**Approved wording applied to the Source 112 finding on v2, `new-additions`, NOT
+published.** No source added, so no renumbering. Chips unchanged. The thin-findings
+worklist is unchanged at 15 — this finding was already in bucket A, carrying 70% and
+day 9.
+
+**Source 112 opened in full [primary].** Zhang et al. (2018), Frontiers in Microbiology.
+**Thymol 50 mg/kg of body weight by oral gavage, three doses the day before infection,
+then at 8-h intervals for 5 days after** — about 150 mg/kg/day. Survival 70% at day 9
+confirmed, matching what the page already said.
+- **A flaw found and NOT carded:** the methods state n=15 per group for survival while
+  the Figure 2 legend states n=10. **The paper disagrees with itself on group size.**
+  Offered to the user as a separate optional addition in sage's pattern; not taken, to
+  keep one task at a time. **Open if anyone wants it.**
+
+**The thyme half has no publishable figure. Four documents opened to establish that
+[checked: 2026-12-29]:**
+
+| Document | What it gives | Why it cannot anchor the comparison |
+|---|---|---|
+| **EMA assessment report (Source 108, already cited)** [primary] | herb: min 1.2% essential oil with **min 40% thymol + carvacrol** | a floor, and the two compounds **combined**, not thymol alone |
+| **EMA monograph (Source 107, already cited)** [primary] | tea dose only | **states no thymol figure at all** |
+| **Molecules 2020, PMC7037148** [primary] | thymol **per gram of herb**, 0.066–0.246 mg/g | ***T. mongolicus* and *T. przewalskii*** — Chinese species, not culinary *T. vulgaris*. **Rule 4: related species do not transfer** |
+| **Raal et al. 2024, Proc. Est. Acad. Sci.** [primary] | 22 commercial ***T. vulgaris*** samples: oil **3–28 mL/kg**, thymol **0.9–71.2% of the oil** (avg 49.1%) | right species, but **oil content and thymol share are reported separately; thymol per gram of herb is never given** |
+
+**Multiplying the last row is our own arithmetic and the spread defeats it:** at an oil
+density of about 0.93 g/mL, ¾ tsp (about 1.05 g) works out at **0.03 mg to 18 mg of
+thymol — roughly 600-fold.** Five of the 22 samples failed the Ph. Eur. minimum oil
+content. **A range that wide on the page would read as precision and carry none**, and
+the page already says thymol content varies widely from batch to batch.
+
+**The claim was true and is now carried honestly.** Against the strongest sample, and
+with the mouse dose divided by 12.3 for species scaling, the mice still took **about 46
+times more thymol per kg of body weight**; against the weakest, tens of thousands of
+times. **The page states the mouse dose and says plainly that the thyme side has no
+number** — rule 10's second limb, figures or a stated gap, never silence.
+
+**The second thyme sentence was already correct and was NOT touched.** "It cannot be set
+against your ¾ tsp of ground thyme" on Source 111 asserts no size; it says a comparison
+is impossible and gives the reason — the study dosed 1 mL of extract at four strengths
+rather than by body weight.
+
+**Still open:** soft spots 1 (the calculator's 5% curcumin and 15% eugenol constants) and
+4 (USDA grams per teaspoon never opened at the primary).
