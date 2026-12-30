@@ -3827,3 +3827,28 @@ the turmeric sections above.
 **No page change is unpublished.** Drink review: 4 of 14 done (peppermint oil, ginger, garlic,
 turmeric). **Left:** black pepper (suggested next), clove, Ceylon cinnamon, sage, thyme, fennel,
 lecithin, olive/coconut oil, black seed oil, olive leaf.
+
+## Black pepper, drink item 5 of 14 — edited 2026-12-30, NOT PUBLISHED
+
+**Amount cut from 1/2 tsp to 1/8 tsp (about 0.29 g).** User's rule: studies of plain powder set the
+amount; the piperine studies stay on the page. Base: Durham 2026 (Source 327, 300 mg plain pepper
+once a day with turmeric up to 3 g) and Canada's 250 to 420 mg a day, reported by the German review
+(Source 329). Canada's own page (webprod.hc-sc.gc.ca) was down for the user and for me; its PDF is
+mono_black-pepper--piper-nigrum_english.pdf. The figure comes from traditional Ayurvedic use.
+
+**The BfR 2 mg comparison is still labelled as the page's own inference.** Not upgraded.
+
+**Three human findings added to the pepper card** (Sources 327, 331, 332), so the human chip count
+moves from 77 to 80 on purpose; the count in verify.sh was updated to match. No card moved group.
+
+**Black pepper moved from "Ordinary food amounts" to "From a study or a regulator"** in the amounts
+note, because the old line would no longer be true of it.
+
+**Read and left off the page:**
+- Myers 1987 (PubMed 3103424, abstract; and BfR's 2011 summary): 8 healthy people, one 1.5 g dose.
+  More acid, more cell shedding, small bleeding; one person bled visibly. Similar to aspirin.
+- O'Connor 2013, ffhdj.com: 1.5 g over three meals for one day, 17 women, no side effects reported.
+  Its abstract prints mg where the methods say g.
+- Vazquez-Olivencia 1992 (abstract): 1.5 g, slower gut transit not statistically proven.
+- No trial of about 1 g of pepper every day in a single dose was found in the searches run
+  [checked: 2026-12-30].
