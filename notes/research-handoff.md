@@ -2257,3 +2257,40 @@ the two it calls estimates, which turns out to be exactly the right distinction.
 **All four dosage soft spots from the 2026-12-29 START HERE block are now closed or
 resolved.** Soft spot 1 (the calculator's 5% curcumin and 15% eugenol constants) was never
 a defect either — it is a standing safety decision parked with the user.
+
+## Published 2026-12-29 — merge `4cc66f7` (seventh publish)
+
+`main`: `857bafb` → `4b9d68f` → **`4cc66f7`** (merge of `new-additions` at `d1a98a3`).
+4 commits, 2 touching the page.
+
+**What went live:**
+- **"Where these amounts come from" regrouped** into three groups covering all 22 items:
+  set by a study or regulator / from the product label / ordinary food amounts, plus a
+  line naming turmeric, clove and sage as the three with a regulator-based maximum.
+  Fixes four defects: the maximums went unmentioned, pomegranate peel was in neither
+  list, and oregano oil and propolis were in the wrong group.
+- **Thyme's Source 112 finding gained its dose** — thymol 50 mg/kg by gavage, three times
+  a day — and now states that no published figure gives the thymol content of ground
+  thyme, so the gap cannot be put as a number.
+
+**Version 1 unchanged, and this publish changed how that is guaranteed.** Previous
+merges carried the branch's unpublished rebuild of `index.html` and `large-text.html`
+onto `main` and restored them afterwards, which means a commit existed with the wrong
+v1 in it. **This merge restored v1 inside the merge, before committing:**
+
+    git merge --no-ff --no-commit <branch>
+    git checkout <main tip> -- index.html large-text.html
+    # guard: git diff --cached --quiet 9cb3119 -- index.html large-text.html
+    git commit
+
+**No commit on `main` has ever carried the wrong v1 as a result.** Verified three ways:
+the staged guard before committing, a diff of `9cb3119..4cc66f7` over both files
+afterwards (empty), and `check-live-pages.sh` against `origin/main` after the push.
+**Use this shape for every future publish.**
+
+**Nothing unpublished.** Thin worklist **15**.
+
+**OUTSTANDING: the two artifacts have NOT been updated for this publish.** They still
+carry the 2026-12-29 wormwood state (tabs `1798593705-4098`, large text
+`1798593711-f57a`). Feed them the FRAGMENT — `build/v2/tabs.html` and
+`build/v2/large.html` — never the wrapped `v2/index.html`.
