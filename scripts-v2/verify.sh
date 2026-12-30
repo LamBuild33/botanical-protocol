@@ -23,12 +23,12 @@ run() {  # run <label> <command...>
 }
 
 say "=== page ==="
-run "evidence chips unchanged (77 human / 92 animal / 74 lab)" bash -c '
+run "evidence chips unchanged (80 human / 92 animal / 74 lab)" bash -c '
   bad=0
   for f in src/protocol-v2.html v2/index.html; do
     o=$(grep -o "chip ok" $f|wc -l); n=$(grep -o "chip near" $f|wc -l); l=$(grep -o "chip none" $f|wc -l)
     echo "$f  human=$o animal=$n lab=$l"
-    [ "$o" = "77" ] && [ "$n" = "92" ] && [ "$l" = "74" ] || { echo "FAIL  $f chip counts moved"; bad=1; }
+    [ "$o" = "80" ] && [ "$n" = "92" ] && [ "$l" = "74" ] || { echo "FAIL  $f chip counts moved"; bad=1; }
   done
   exit $bad'
 run "sources list: label matches, every entry closed" python3 scripts-v2/check-structure.py
