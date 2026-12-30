@@ -2471,3 +2471,255 @@ half"). **285 and 290 need nothing — the list of eight is stale for 285.**
 **FOUND IN PASSING — a dose for Source 206, a worklist item.** Chasing 204's sister papers
 turned up the sheep study's own abstract: fed for 8 days, **"containing each 60 g coconut
 and onion extract"**. **Not applied; 206 was not in scope.** Worth taking next.
+
+## Published 2026-12-30 — merge `f33fe61` (eighth publish)
+
+`main`: `4b9d68f` → `4cc66f7` → **`f33fe61`** (merge of `new-additions` at `93b46bf`).
+**Three source corrections and the lowered baseline.** Thin worklist **14**.
+
+**What went live:**
+- **Source 165** (peppermint, *Trichinella*) — the unsupported "the paper does not state
+  how it was given" replaced with a gap the page can actually stand behind.
+- **Source 167** (peppermint, *Schistosoma*) — **the 100 mg/kg daily dose and the
+  praziquantel 500 mg/kg arm**, both obtainable from the abstract all along.
+- **Source 202** (cineole, *Giardia*) — the card reported no result at all; it now says the
+  mouse benefit is reported **mainly for the combination with metronidazole**, with no cyst
+  result for cineole alone.
+- `check-thin-findings.py` **BASELINE 17 → 14**.
+
+**Why these were published rather than batched further:** all three were corrections to
+claims the live page was making and we knew to be wrong — 167 was telling readers no dose
+existed while its abstract states one, and 202 left a reader to infer that cineole worked
+alone. **A correction to a live error is not a feature that can wait for a bigger batch.**
+
+**Version 1 untouched**, by the same in-merge restore established at `4cc66f7`:
+`merge --no-ff --no-commit`, `git checkout <main tip> -- index.html large-text.html`,
+staged guard against `9cb3119`, then commit. **Verified three ways again** (staged guard,
+`9cb3119..f33fe61` diff over both files, `check-live-pages.sh` after the push).
+
+**Artifacts updated in the same pass**, which clears the OUTSTANDING note:
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798596348-0ae2` | **`1798622737-9448`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798596354-9baf` | **`1798622745-a05f`** |
+
+Both were still on the versions recorded for the previous publish, so nothing written by
+anyone else was overwritten; fragments rebuilt on a clean tree with **no git diff**, and
+**zero** `<!doctype>`/`<html>` tags before upload.
+
+**Nothing unpublished. Everything in sync.**
+
+### Next, in the order the evidence favours
+
+1. **Source 206's dose is in hand** — the sheep abstract says the feed contained **"each
+   60 g coconut and onion extract"** over 8 days. **A worklist item that needs no new
+   hunt.**
+2. **Source 204 and 218** — 204's abstract is read and confirms the page, so only the
+   overclaim needs removing; 218 can take **62.41 ± 8.48% at 0.5% AC** in place of
+   "over half".
+3. **Source 202's aggregator link** (`read.qxmd.com` → doi 10.1016/j.actatropica.2024.107201).
+4. **Source 192** — **primary confirmed unreachable 2026-12-30**: the journal page carries
+   no abstract and the PDF is **robots-disallowed**. Records contradict each other over
+   whether it was ever read in full. **The card's route claim cannot be supported either
+   way and should be reworded.**
+
+### Onion and coconut: raised by the user 2026-12-30, NOT acted on
+
+The user observed the results look strong, and they do — all cestodes cleared from mice
+and rats, the three-farm sheep result with weight gain, coconut fluid clearing
+*T. taeniaeformis* from naturally infected cats. **The card's existing refusal still
+holds** (PEG/PC solvent extract that cannot be bought, kitchen onion with coconut oil
+untested, no human studies, no safety data), and the liver-fluke failure inside the animal
+while dying in the dish is **the same reach failure as cinnamon against *Ascaris***.
+
+**One caveat the card does NOT yet carry: these are substantially one research group.**
+Klimpel, Abdel-Ghaffar, Al-Rasheid, Aksu, Fischer, Strassen and Mehlhorn recur across the
+papers, at **consecutive page ranges in the same 2011 Parasitol Res issue** (108(4):1041–6
+and 1047–54). **A cluster from one lab, not independent replication.** Worth adding to the
+card as a candidate change, alongside the 60 g dose.
+
+## 2026-12-30 — Source 206 gains the 60 g figure, with its basis stated as unknown
+
+**Approved and applied on `new-additions`, NOT published.** Card only, plus the baseline.
+No source added, no chip moved, no entry touched. Bucket C: **14 → 13**, baseline lowered
+to match.
+
+**Read at the publisher [primary-abstract]** — Parasitol Res 2011;108(4):1041–6,
+doi 10.1007/s00436-010-2169-3 (Springer):
+
+- **"containing each 60 g coconut and onion extract"** — 60 g of each.
+- **The basis is NOT stated.** The abstract does not say per animal, per day, or per batch,
+  and **nowhere says per animal per day.**
+- Mixed with **milk powder and/or PEG with propylene carbonate**. **8 days. Three farms.
+  Number of sheep not given.** Worm stages gone from feces, still absent at 9 and 20 days;
+  all treated animals gained considerably more weight.
+
+**This only half-closes the worklist item, and the card says so.** A dose with no
+denominator cannot be set against a human amount, which is the whole purpose of the
+worklist. **The card now carries the figure AND states that the basis is unknown**, rather
+than presenting 60 g as if it could be scaled. **Do not let the bucket count imply this one
+is finished.**
+
+**Confirmed at the primary rather than taken from the snippet that surfaced it.** The
+figure had appeared in a PubMed search summary on 2026-12-30; the publisher's own abstract
+was opened before anything was written. **The snippet was right, and would still have been
+the wrong thing to cite.**
+
+### NEW WORK ITEM — five sources cite index services, not publishers
+
+Rule 1 forbids citing a landing page that lists other papers beside the one meant.
+**Confirmed by reading the entries 2026-12-30:**
+
+| Source | Points at | Publisher available |
+|---|---|---|
+| **202** | `read.qxmd.com` | doi 10.1016/j.actatropica.2024.107201 |
+| **204** | `sindex.sdl.edu.sa` | Parasitol Res 2011;108(4), Abdel-Ghaffar et al. |
+| **205** | `agris.fao.org` | Parasitol Res 2011;108(4):1047–54, doi 10.1007/s00436-010-2168-4 |
+| **210, 216** | already on the backlog | not re-checked |
+
+**206 itself points at PubMed, which is fine** — a national index of its own records, not a
+page displaying other people's abstracts. **Repointing 202, 204 and 205 changes no text a
+reader sees** and the publisher pages for 202 and 205 were both opened this session.
+**Offered to the user; not done.**
+
+**Still open from the eight:** 204 (overclaim to remove), 218 (62.41 ± 8.48% at 0.5% AC
+available), 192 (primary unreachable, records contradictory). **Source 205 is also still
+in bucket C** and its own abstract may hold a dose, as 206's did.
+
+**OUTSTANDING: one page change unpublished; artifacts in sync with `f33fe61`, not with
+this.**
+
+## 2026-12-30 — Source 205 states its gap; a wrong "correction" was nearly made first
+
+**Approved and applied on `new-additions`, NOT published.** Card only, plus the baseline.
+Bucket C: **13 → 12**.
+
+**Read at the abstract [abstract]** — Klimpel et al. (2011), *Parasitol Res*
+108(4):1047–54, doi 10.1007/s00436-010-2168-4. Springer's own page returned a client
+error; the abstract text was read through AGRIS and PubMed indexing.
+
+### The page was right and this session nearly broke it
+
+An index snippet reading **"best results were obtained in vivo and in vitro with PEG/PC
+extracts of the onion followed by the aqueous extract of coconut"** looked like evidence
+that the whipworm result came from **onion alone**, not the mixture the card credits.
+**Reading on settled it the other way:** "The complete elimination of worms in the in vivo
+experiments with T. muris was obtained when infected mice were treated with a **1:1
+mixture** of extracts of coconut and onion… and fed daily." The onion ranking is among
+**single** extracts; **only the mixture cleared them.**
+
+- **The card was accurate. Editing on the strength of the first snippet would have
+  introduced an error into a correct card.** Fifth time the page has beaten the record.
+- **A truncated snippet is not a short abstract.** Both AGRIS and PubMed cut mid-sentence
+  at exactly the clause that reverses the meaning. **Read to the end of the sentence.**
+
+### What 205 could and could not gain
+
+- **No amount exists to recover.** The abstract gives the extraction method, the 1:1 ratio,
+  daily feeding and the duration — **no quantity for the mice.**
+- **The route was never missing:** "fed" states it. No overclaim to remove.
+- **The 6 ml coconut-fluid figure belongs to a different arm** — a naturally infected cat
+  over 5 days, not the mouse whipworm experiment. **It does not transfer and was not used.**
+
+**Added instead:** that onion alone ranked best of the single extracts but did not clear
+the worms, which is the one real argument the combination has, plus "The summary gives no
+amount." **Rule 10's second limb.**
+
+**Source 205 still points at `agris.fao.org`** — on the repointing list with 202 and 204.
+
+**OUTSTANDING: two page changes unpublished** (206, 205); artifacts in sync with
+`f33fe61` only.
+
+## 2026-12-30 — NEW CHECK: `check-paper-claims.py`, wired into `verify.sh`
+
+**Approved by the user as the highest-value preventive measure.** Tooling only; no page
+file touched. The battery is now **ten checks**.
+
+**What it catches: an admission of not reading sitting in the same block as a claim about
+what THE PAPER omits.** Not the phrasing — the pair. That distinction is the whole design:
+
+| Form | Verdict |
+|---|---|
+| "Only the summary could be read — the full paper is paywalled." | **fine**, admission alone |
+| "The summary gives no amount." | **fine**, claim scoped to what was read |
+| "The paper does not say why." (paper was read) | **fine**, no admission present |
+| "the full paper was not read, **and nothing in it states** how it was given" | **FAIL** |
+
+**A blunt ban on "the full paper is paywalled" would have been useless** — the page carries
+about sixteen such sentences and nearly all are the correct, honest form. Checking the
+pair is what lets the page keep saying the true thing while it stops saying the
+unsupported one.
+
+**Verified three ways before wiring in:**
+1. **Against the live page: exactly 2 hits, 192 and 204** — the two known remaining
+   defects, with replacement wording already drafted above. No false positives among the
+   legitimate paywall sentences.
+2. **Against the built page:** same result, so the check works either side of the build.
+3. **Regression against today's pre-fix wording** — 165's and 167's old sentences restored
+   in a scratch copy: **4 hits, and it FAILS.** **It would have caught both before they
+   went live.**
+4. A synthetic new violation also fails the battery, so the ratchet holds.
+
+**BASELINE = 2, and unlike `check-thin-findings.py` this baseline is NOT acceptable debt.**
+A thin finding is thin; these are wrong. **Lower it to 0 when 192 and 204 are reworded and
+keep it there.**
+
+### The other three measures proposed, NOT built
+
+The user approved the first only. Recorded so they are not lost:
+
+2. **Make "unreachable" name its routes.** "Paywalled, two attempts" was wrong twice today
+   because both attempts were PubMed. Require the form **unreachable via pubmed / doi /
+   repository**, listing what was actually tried. **And store the DOI for every source** —
+   most entries carry only a PubMed link, the one route that blocks automated reading.
+3. **Give the notes the checks the page has.** A machine-readable ledger, one row per
+   source: link, DOI, **what was actually opened** (nothing / summary / full text), date,
+   and what it is claimed to omit. A check then compares the page's claims against it.
+   **This is what would make rule 1 enforceable rather than aspirational, and it is the
+   reason the notes have lost to the page five times.**
+4. **Widen `check-thin-findings.py`** beyond Animal-chip germ findings; the same gap can sit
+   on any card.
+
+**Three habits this session earned, for the rules file:** assert the match count before
+every page edit (it caught Source 167); when the page and the notes disagree **the page
+wins** until proven otherwise (5–0); **read to the end of the sentence** — both indexes
+truncated at exactly the clause that reversed the meaning.
+
+## 2026-12-30 — Sources 192 and 204 reworded; `check-paper-claims.py` closed at 0
+
+**Approved and applied on `new-additions`, NOT published.** Two cards, plus the new
+check's baseline. No source added, no entry touched, no chip moved.
+
+| Source | Was | Now |
+|---|---|---|
+| **192** | "the full paper was not read, **and nothing in it states** how the extract was given" | "The full paper could not be opened here, so how the extract was given is unknown." |
+| **204** | "**The paper does not state** how the extract was given, and the full text is paywalled" | "Only the summary can be read here, and it gives no amount and does not say how the extract was given." |
+
+**`check-paper-claims.py` BASELINE 2 → 0, the same day it was written.** The battery now
+holds the page to describing only what was actually read, with **no remaining exceptions**.
+
+**192's wording is deliberately the weaker of the two.** It claims only that the full paper
+could not be opened — **not that the paper omits the route**, because that is exactly the
+assertion that cannot be supported. **Confirmed unreachable 2026-12-30: the journal page
+carries no abstract at all** (title, authors, date and a PDF link only) **and the PDF is
+robots-disallowed.** Where the abstract figures on the card originally came from is not
+recorded and could not be re-established; **`change-list.md` and the card still contradict
+each other over whether 192 was ever read in full, and that contradiction is unresolved.**
+**Do not write anything about what 192 does or does not contain without opening the PDF by
+some route this session did not have.**
+
+**204 is the stronger claim because its abstract WAS read** (2026-12-30, via the Saudi
+Digital Library record, which carries the publisher's abstract verbatim): chloroform,
+aqueous and PEG/PC extracts of eight plants against three cestodes and two trematodes; all
+died in vitro; onion + coconut with PEG/PC cleared all cestodes from mice and rats and the
+intestinal fluke *E. caproni*, **but not *F. hepatica* in the final host though both died
+in the dish**. **It gives no amount and no route** — so the card may say the summary does
+not, and does.
+
+**Still open:** 218 (62.41 ± 8.48% at 0.5% AC available, a sharpening not a defect);
+repointing 202, 204 and 205 off index services; and the three unbuilt preventive measures
+recorded above, of which **the source ledger is the one that matters**.
+
+**OUTSTANDING: four page changes unpublished** (206, 205, 192, 204) plus the new check;
+artifacts in sync with `f33fe61` only.
