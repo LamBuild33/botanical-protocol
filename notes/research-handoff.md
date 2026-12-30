@@ -2843,3 +2843,44 @@ But the same run shows why nobody noticed seven aggregator citations on the page
 2. **Add a page-side check** that fails when any citation on the page sits on a known index
    host. **That is the one that would have caught all seven**, and it is the same shape as
    `check-paper-claims.py`: a few lines, and the count can never drift again.
+
+## 2026-12-30 — NEW CHECK: `check-citation-hosts.py`, wired into `verify.sh`
+
+**Approved by the user. Tooling only; no page file touched.** The battery is now **twelve
+checks** — two of them written today, both aimed at faults that had been written down as
+rules and then not enforced.
+
+**What it does:** reads **the page** (not the notes) and fails when any source's link sits
+on an index service, reader app, catalogue or discovery layer. **BASELINE = 7**, the seven
+that remain after today's repointing.
+
+**It is deliberately the other half of `check-notes.sh`'s aggregator check**, which is a
+good check that could not have found this:
+
+| | `check-notes.sh` | `check-citation-hosts.py` |
+|---|---|---|
+| reads | the notes | **the page** |
+| host list | six names, one of them `scilit.net` | **29 names, `scilit.com` included** |
+| marker escape | `[aggregator]` nearby | none — a flagged link is a link to fix |
+
+**Verified four ways before wiring in:**
+1. **Against the live page: exactly the 7 found by hand** — 121, 130, 190, 194, 204, 210,
+   218. No others.
+2. **Against the built page:** same 7, so it works either side of the build.
+3. **Regression** with today's three repointings reverted in a scratch copy: **10, and it
+   FAILS.** **It would have caught the entire original set**, including the five no record
+   had ever named.
+4. **Not over-reaching: the page cites 103 distinct hosts and 7 are flagged.** Publishers,
+   PubMed, PMC, Europe PMC, `doi.org`, journals and EMA all pass untouched — the host list
+   excludes anything that serves the paper itself.
+
+**A flagged source is not a wrong source.** The paper may be real and correctly summarised.
+**What is wrong is the link**: it sends a reader to a page that is not the paper, and it is
+the exact shape of citation that let one study's abstract be read as another's on
+2026-12-23.
+
+**Still not done (offered earlier, still worth doing):** extend `check-notes.sh`'s own
+`AGG` list, which would catch `scilit.com` and the four hosts it has never known.
+
+**OUTSTANDING: one page change unpublished** (the three repointings) plus this check;
+artifacts in sync with `849ec55` only.
