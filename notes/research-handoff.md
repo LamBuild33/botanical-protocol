@@ -2123,3 +2123,31 @@ covers inflammation and blood sugar, which the five germ targets would leave out
 
 **Next:** task 2, the dosages, starting with soft spot 2, the "ordinary food amounts"
 sentence. Findings and proposed wording go to the user before any page edit.
+
+## 2026-12-29 — dosage soft spot 2 CLOSED: the "ordinary food amounts" sentence
+
+**Approved wording applied to v2, on `new-additions`, NOT published.** The paragraph
+"Where these amounts come from" is now three groups covering all 22 items. No amount,
+maximum, source, chip or research card changed. No study was reopened: the wording only
+repeats what the page's own table and calculator say.
+
+What was wrong, each read from the page on 2026-12-29:
+
+- **The regulator-based maximums went unmentioned** for turmeric, clove and sage.
+- **Pomegranate peel was in neither list**, so 21 of 22 items were covered.
+- **Oregano oil** was called a food amount; its row says to follow the label.
+- **Propolis** was said to be at or below a studied amount; its row says to follow the
+  label, and the calculator says a liquid extract is not the same measure as the dry
+  extract studied.
+
+**Correction to the START HERE block above:** soft spot 2 says four spices are capped by
+a regulator limit. **The page caps three: turmeric, clove and sage.** Ceylon cinnamon is
+compared with Germany's cassia limit and black pepper with BfR's piperine figure, but
+neither has a maximum in the table.
+
+**Narrowing of soft spot 3 (thyme), for whoever takes it next:** only "far higher than
+the thymol in ¾ tsp of thyme" asserts a size and needs a figure. "Cannot be set against
+your ¾ tsp" says a comparison is impossible, and gives its reason. Not acted on.
+
+**Still open:** soft spots 1 (the 5% and 15% constants), 3 (thyme) and 4 (USDA grams per
+teaspoon).
