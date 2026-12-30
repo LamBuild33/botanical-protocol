@@ -3681,3 +3681,26 @@ target check cannot see this: link and number agree with each other.
 
 **OUTSTANDING: one page change unpublished.** Ledger 27/320. **Next in the drink: garlic,
 the last heartburn item in the cup.**
+
+### CORRECTION, same day — Source 319 is an extract, and it did record heartburn
+
+**The entry above is stale where it rests the amount on Source 319.** That was written from
+the abstract. The user then supplied the full article PDF, and all 14 pages were read [primary].
+
+- **Not plain powder.** The title says "ginger root powder"; the methods say a root *extract*,
+  84 mg gingerols plus shogaols a day, estimated by the authors as 65 g of raw ginger. **Rule
+  5: an extract is not the whole herb.** It was called the closest match to 1/2 tsp. It is not.
+- **Mild heartburn was there.** Asked to guess their pill, 5 on ginger named heartburn and 10
+  named ginger-tasting burps; none on the dummy pill named heartburn. The denominator is about
+  27, worked back from the paper's own "17 (63%)". **A guess reason, not a counted side effect.**
+  Reflux scores did not differ (P = 0.65). The real count is in Supplemental Table 5, not seen.
+- The indigestion improvement is, in the authors' words, not clinically meaningful.
+- The paper disagrees with itself on strength: 21 mg per 300 mg capsule is 7%, printed as 4%.
+
+**The amount now rests on Source 318 (EMA), which covers powdered ginger.** The trial moved to
+the "What you might feel" row, labeled as a stronger extract.
+
+**Rule 10 again: a finding from an abstract is shaped like a win.** "No moderate or severe
+adverse events" was true and hid the only thing being looked for. Caught before publishing.
+
+**OUTSTANDING: ginger's two page changes are unpublished.**
