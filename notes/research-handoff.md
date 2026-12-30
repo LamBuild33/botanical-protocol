@@ -2773,3 +2773,73 @@ a sharpening, not a defect** (62.41 ± 8.48% at 0.5% AC in place of "over half")
    the page. Specified in the 2026-12-30 entry above.
 4. **The thin worklist, 12 remaining** — and note that **206 counts as closed while its
    figure has no denominator**, so 12 overstates the real progress.
+
+## 2026-12-30 — Three sources repointed off index services, and the backlog was undercounting
+
+**Approved and applied on `new-additions`, NOT published.** Links only — **no text a reader
+sees was changed**, and each source was repointed in **both** places it appears (its entry
+and its inline citation), which is why each swap moved two occurrences.
+
+| Source | Was | Now | Confirmed by |
+|---|---|---|---|
+| **202** | `read.qxmd.com` | `pubmed.ncbi.nlm.nih.gov/38604329/` | PMID in the old URL, confirmed in search |
+| **205** | `agris.fao.org` | `pubmed.ncbi.nlm.nih.gov/21110041/` | PubMed record read, *Parasitol Res* 108(4):1047–54 |
+| **216** | `researchgate.net` [aggregator] | `pmc.ncbi.nlm.nih.gov/articles/PMC1374100` | PMID 8432452, *Gut* 1993;34(1):51–5, **open access full text** |
+
+**House style supports this:** the page already cites PubMed 86 times, PMC 48 and other
+NCBI 22. These three now match rather than sitting on reader apps and catalogues.
+
+### THE BACKLOG WAS WRONG: seven sources cite index services, not three
+
+`change-list.md` records **"Three sources sit on aggregator domains and are cited: 210, 216
+and 285 before it was repointed."** **Counted properly on 2026-12-30 there were ten.** Three
+are now fixed; **seven remain, five of which no record had ever named:**
+
+| Source | Host | Note |
+|---|---|---|
+| **121** | `scilit.com` | Hennequin et al. (2000), *S. boulardii* fungemia and catheters — **never listed** |
+| **130** | `read.qxmd.com` | Shimizu et al. (2008), propolis against influenza in mice — **never listed** |
+| **190** | `agris.fao.org` | Imani-Baran et al. (2020), ajwain in donkeys — **never listed** |
+| **194** | `agris.fao.org` | Wahab et al. (2021), ajwain against *Candida* — **never listed** |
+| **218** | `boch.sciencegate.app` | Fauzi and Ng (2023) — **never listed, and read this session without noticing the host** |
+| **204** | `sindex.sdl.edu.sa` | **no DOI or PMID found in two searches** |
+| **210** | `researchgate.net` [aggregator] | **no publisher record found.** Only a citation naming the authors (Idan E, Ardalan N); *Systematic Reviews in Pharmacy* **is not indexed in PubMed** |
+
+**This is the same failure the whole session has been about, one level up: a count written
+once and trusted afterwards.** Nobody re-ran it. **A grep would have taken ten seconds**,
+and the honest fix is mechanical: **add a check that fails when any citation sits on a
+known index host**, so the number can never drift again. **Candidate for the next tooling
+pass, alongside the source ledger.**
+
+**204 and 210 may have no non-aggregator home reachable from here.** If so the honest
+options are to say so in the entry or to reconsider carding them at all — **210 especially,
+whose journal is not in PubMed and whose only located home is ResearchGate.** **Do not
+invent a publisher URL for either.**
+
+**Bonus available on 216, not applied:** its abstract gives the figures — **charcoal 32.7
+(16.6) pg/ml against water 39.8 (12.6)**, while terra fullonica and kaolin did reduce
+endotoxaemia. The entry's "charcoal was not effective" is right; the numbers would show
+*how* flatly.
+
+### Why the undercount survived: `check-notes.sh` only knows six hosts
+
+**`check-notes.sh` blocked the commit of the entry above** — correctly, because two rows
+named `researchgate.net` without an `[aggregator]` marker nearby. **Rule 17's gate worked
+on this very session's notes.**
+
+But the same run shows why nobody noticed seven aggregator citations on the page. Its
+`AGG` list holds only **researchgate, semanticscholar, academia, worldwidescience,
+`scilit.net` and altmetric** [aggregator] — naming them here, not citing them. So:
+
+- **`scilit.com` slips through** — the list has `.net`, and Source 121 is on `.com`.
+- **AGRIS, QxMD, the Saudi Digital Library and ScienceGate are not in the list at all**,
+  which is four of the seven.
+- **And the check reads the NOTES, not the page.** Nothing has ever grepped the page's own
+  citations for these hosts.
+
+**Two small fixes, neither applied — offered to the user:**
+1. **Extend `AGG`** with `scilit\.com`, `agris\.fao\.org`, `read\.qxmd\.com`,
+   `sindex\.sdl\.edu\.sa`, `sciencegate\.app`.
+2. **Add a page-side check** that fails when any citation on the page sits on a known index
+   host. **That is the one that would have caught all seven**, and it is the same shape as
+   `check-paper-claims.py`: a few lines, and the count can never drift again.
