@@ -1997,3 +1997,31 @@ two cautions; **the ginger / H. pylori finding corrected**.
 tabs `1798149253-c1b0`, large text `1798149259-0b20`.
 
 **Nothing unpublished.** Thin worklist **15**.
+
+## Published 2026-12-29 — merge `4b9d68f` (sixth publish)
+
+`main`: `857bafb` → **`4b9d68f`**. **Version 1 unchanged**, verified against the previous
+main and against the published baseline `9cb3119` before the push, and again after.
+3 commits, 1 touching the page.
+
+**What went live:** the **wormwood "researched, not added" card**, closing the
+asymmetry in which eight declined items carried a card and wormwood, also researched and
+declined, carried none. Two Animal rows with chips — the dwarf tapeworm study and the
+Peru goat study — plus prose citing the EU herbal monograph. **Sources 314, 315, 316**,
+each opened and confirmed the same day. Label 313 → 316. **Chip baseline moved
+77/90/74 → 77/92/74** in the same commit.
+
+**The decision is unchanged and still the user's:** wormwood off the protocol, sage the
+protocol item.
+
+**Artifacts updated to match** (fragments): tabs `1798593705-4098`,
+large text `1798593711-f57a`.
+
+**Nothing unpublished.** Thin worklist **15**.
+
+### Rule 17 blocked a bad commit on its first real outing
+
+The commit carrying this card was **refused** by `verify.sh && git commit` because two
+absence claims in the notes lacked check dates. Before rule 17 that chain ran the check
+beside the commit and pushed anyway — which is how CI went red on 2026-12-24. This time
+nothing reached the branch until the notes were fixed.
