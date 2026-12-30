@@ -2319,3 +2319,66 @@ Both now carry the `4cc66f7` state: the regrouped amounts paragraph and thyme's 
 `src/protocol-v2.html` and writes only `build/v2/tabs.html`, `build/v2/large.html` and
 `v2/index.html`. **No v1 path is read or written by the artifact path at all**, and the
 artifacts are not on GitHub, so nothing there changed either.
+
+## 2026-12-30 — Source 165 given its stated gap, and a rule-8 overclaim removed
+
+**Approved and applied on `new-additions`, NOT published.** Three changes: the peppermint
+*Trichinella* finding, Source 165's entry, and the thin-findings baseline. **No source
+added, no chip moved.** Bucket C: **15 → 14**.
+
+### The live page was asserting what it could not know
+
+The finding read *"The paper does not state how it was given."* **Nobody had read the
+paper — it is paywalled.** What was true is that the *abstract* does not state it; the
+full text may well do. **That is a claim about a document's negative space written
+without opening the document, which is exactly failure mode A.** It had been live since
+item 16's route pass.
+
+**Now:** "Only the summary of this paper can be read here, and it gives no amount, no
+route and no figures for the mouse work, so how much was used, whether it was swallowed,
+and how big either result was are all unknown." Rule 10's second limb, and it no longer
+speaks for the full text.
+
+### Correction to `change-list.md`: Source 165 is NOT unreachable [primary]
+
+`change-list.md` records **"paywalled, two attempts, treat as unavailable"**, and
+`animal-gut-ranking.md` calls its dose, route and percentages "unverifiable". **That is
+stale as of 2026-12-30.** The publisher's own abstract page opened on the first try
+(ScienceDirect, `S0304401725002742`) and gives:
+
+- **In vitro: 2.5%, 5% and 10% PEO, at 4 h and 24 h**, highest mortality and clearest
+  cuticular damage at **10% after 24 h**.
+- **In vivo: no dose, no route, no frequency, no mouse count, no percentages.** Only
+  "a significant reduction in parasite burden in the different stages of infection".
+- **Albendazole: a real comparison but a bare one** — "superior activity over albendazole
+  against invasive and encapsulated larvae", **no numbers**.
+
+**PubMed still answers WebFetch with a reCAPTCHA; the publisher's abstract page does not.
+Try the publisher before recording a source as unreachable.**
+
+### The dish figures were deliberately NOT added to the Animal finding
+
+2.5/5/10% belongs to the dish arm. **Putting it in an Animal finding is the precise trap
+`check-thin-findings.py` was written to catch** — dish numbers standing in for a missing
+animal dose, as Source 51 once did. The finding stays figure-free and says so.
+
+### NEW WORK ITEM — Source 167 carries the identical wording and was left alone
+
+A unique-match guard refused the edit because **"the page itself couldn't be opened here;
+the finding comes from the search summary" appears TWICE**: Source 165 and **Source 167**
+(peppermint leaf extract against *Schistosoma* in mice, PubMed 24767421). The edit was
+re-anchored on text unique to 165 and a post-edit assertion confirmed 167 survived.
+
+- **167 was not touched: it was not in the approval, and its abstract has not been opened.**
+- **Given 165, 167's "unavailable" status is also suspect.** The publisher's abstract
+  should be tried before anything is said about what that paper does or does not state.
+- **The guard earned its keep.** A plain find-and-replace would have rewritten a second
+  source entry silently. **Assert the match count before every page edit.**
+
+### Baseline lowered
+
+`check-thin-findings.py` **BASELINE 17 → 14**, so bucket C can no longer drift up to 17
+unnoticed. Comment records both steps. Never raise it.
+
+**OUTSTANDING: the two artifacts are stale again** (tabs `1798596348-0ae2`, large text
+`1798596354-9baf`) and `main` is still `4cc66f7`.
