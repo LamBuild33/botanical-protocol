@@ -3369,3 +3369,55 @@ recommendation about what the user should take.** The page already says a maximu
 safety ceiling, not a target. **If the review turns toward what the user personally should
 consume — rather than what the page should say — that is a question for their clinician or
 pharmacist, and the honest answer is to say so rather than to compute it.**
+
+## 2026-12-30 — Sage's calculator note: the 6 mg thujone limit is shared, not sage's alone
+
+**Approved and applied on `new-additions`, NOT published.** One note, in both the
+pre-rendered block and the calculator template. No amount, maximum, chip, count, link or
+source changed.
+
+**Prompted by the user disclosing that they had added wormwood to the drink.** Wormwood is
+not in the protocol — the page researched it and deliberately left it out — but the user
+added it anyway and was unsure whether they should have.
+
+**The problem it exposed:** the page caps sage at ⅛ tsp **because of thujone**, against the
+EMA's **6.0 mg per person per day, 2 weeks maximum**, and the calculator shows that
+eighth-teaspoon as **0.87 mg (range 0.12–2.5)** against the full 6 mg **as though nothing
+else contributed.** The page's own wormwood card already states that EMA requires wormwood
+products to declare their thujone content "**with daily thujone kept below 6.0 mg**" — **the
+same budget.** Nothing on the page connected the two.
+
+**The note now reads:** "…Thujone content varies widely by batch. **The 6 mg limit covers
+all thujone together, from every source, and this calculator counts only the sage — anything
+else holding thujone, wormwood most commonly, draws on the same daily allowance.** Daily use
+past 2 weeks is beyond the guidance."
+
+**Deliberately NOT done: wormwood was not added to the calculator.** It is not in the
+protocol, and listing it in the dosing tool would read as endorsement. **A shared-limit line
+warns without endorsing, and admits the tool's blind spot rather than hiding it.**
+
+### The gate flagged `tail`, and the reason is worth recording
+
+The edit was expected in `cards`. **It landed in `baked:list` and `tail`, +196 chars each.**
+Both are correct and fully accounted for:
+
+- **`baked:list`** — the pre-rendered calculator output that `prerender.js` writes back.
+- **`tail`** — **the calculator's JavaScript sits AFTER the sources list**, so the template
+  string is in `tail`, not `cards`.
+
+**196 chars is exactly the added text, twice.** Arithmetic closed before accepting it, and
+**the build was confirmed idempotent properly this time** — the files are byte-identical
+after a second build, checked against a copy rather than against git, which is what the
+first attempt got wrong.
+
+**Rule for future calculator edits: a change to an item's note touches `baked:list` AND
+`tail`, never `cards`.** The note exists in two places — the baked block and the JS template
+— and both must be edited or the next build silently reverts one.
+
+**OUTSTANDING: this is unpublished; artifacts in sync with `bb1e4d5`'s page.**
+
+**Still open for the user:** drop wormwood and taste, to settle bitterness and the thujone
+question together; **and read the wormwood product's declared thujone content**, which is the
+only way the combined total becomes knowable. **The stomach-stacking pass remains the next
+substantial piece** — four items list heartburn as their known effect and about eight list
+nausea or loose stools, each individually under threshold and never assessed together.
