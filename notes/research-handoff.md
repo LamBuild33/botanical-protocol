@@ -3254,3 +3254,46 @@ prolonged survival significantly, 0.4 mg/kg did not.** The card gives the effect
 not the threshold. **Offered to the user; small.**
 
 **OUTSTANDING: one page change unpublished; artifacts in sync with `5c1cd62`'s page.**
+
+## Published 2026-12-30 — merge `bb1e4d5` (fourteenth publish)
+
+`main`: `5c1cd62` → `25143fa` → **`bb1e4d5`** (merge of `new-additions` at `52ae12a`).
+**Source 216's endotoxin figures.** Version 1 untouched, verified three ways.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798630027-12f2` | **`1798631542-3277`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798630034-df5e` | **`1798631549-a65f`** |
+
+**Nothing unpublished. Everything in sync.** Thirteen checks passing. Baselines: thin **12**,
+paper-claims **0**, citation-hosts **1**, ledger **17/316**.
+
+**NOT applied, and deliberately:** Source 130's dose-response floor (2 and 10 mg/kg
+prolonged survival, 0.4 mg/kg did not). **The user's "Okay" did not clearly choose it, and
+it adds content rather than completing work in progress, so it was left.** Still open.
+
+### Standing state of the work, end of 2026-12-30
+
+**Thirteen checks. Three written today**, each closing a rule that existed and had never
+been measured: `check-paper-claims.py` (2 → 0), `check-citation-hosts.py` (7 → 1),
+`check-source-ledger.py` (new, 17/316 recorded).
+
+**Published today:** the amounts paragraph regrouped; thyme's mouse dose and its stated
+gap; Sources 165, 167, 202, 204, 205, 206, 216 corrected or given figures; eight links
+repointed off index services; 204 and 210's entries stating what cannot be reached.
+
+**Open, in the order a next session should take them:**
+1. **Source 210** — last index-service link, no publisher record, journal unindexed. Its
+   entry says so in full. **Whether the card belongs is a judgement call; removing it moves
+   the chip counts.**
+2. **Source 130's dose floor** — one sentence, already researched.
+3. **Extend `check-notes.sh`'s `AGG` list** to the five hosts `check-citation-hosts.py`
+   knows but it does not.
+4. **Thin worklist, 12** — and **206 counts as closed on a figure with no denominator**, so
+   12 flatters it.
+5. **Ledger coverage, 17 of 316** — fill a row whenever a source is opened. **Never from
+   memory.**
+
+**The lesson worth carrying, in one line: a rule without a check is a rule that has already
+drifted; you just have not measured it yet.** The page beat the records six times today,
+and the sixth was this session's own.
