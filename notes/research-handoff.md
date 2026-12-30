@@ -2723,3 +2723,53 @@ recorded above, of which **the source ledger is the one that matters**.
 
 **OUTSTANDING: four page changes unpublished** (206, 205, 192, 204) plus the new check;
 artifacts in sync with `f33fe61` only.
+
+## Published 2026-12-30 — merge `849ec55` (ninth publish)
+
+`main`: `4cc66f7` → `f33fe61` → **`849ec55`** (merge of `new-additions` at `2f8a81b`).
+**Four cards and the new check.** Thin worklist **12**; paper-claims **0**.
+
+**What went live:**
+- **192** — "the full paper was not read, and nothing in it states how the extract was
+  given" → the full paper could not be opened, so the route is unknown. **The claim about
+  the paper is gone.**
+- **204** — "The paper does not state how the extract was given" → "Only the summary can be
+  read here, and it gives no amount and does not say how the extract was given."
+- **205** — the missing amount stated, plus that **onion alone ranked best of the single
+  extracts but did not clear the worms**, which is the combination's one real argument.
+- **206** — **60 g each of onion and coconut extract**, with the basis stated as unknown.
+- **`check-paper-claims.py`**, wired into `verify.sh` at **BASELINE 0**. Nothing a reader
+  sees; the rule is now enforced rather than remembered.
+
+**Version 1 untouched**, same in-merge restore, verified three ways again (staged guard,
+`9cb3119..849ec55` diff over both files, `check-live-pages.sh` after the push).
+
+**Artifacts updated in the same pass:**
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798622737-9448` | **`1798624655-5f87`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798622745-a05f` | **`1798624661-2d0b`** |
+
+Both were still on the versions recorded for `f33fe61`, so nothing written by anyone else
+was overwritten; fragments rebuilt on a clean tree with **no git diff** before upload.
+
+**Nothing unpublished. Everything in sync.**
+
+### State of the eight "cited without being read in full"
+
+**All eight resolved or accounted for.** 165, 167, 192, 202, 204 reworded or given their
+figures; 205 and 206 handled as part of the same cluster; 285 was already read in full;
+290 already states every gap. **218 is the only one left with anything to gain, and it is
+a sharpening, not a defect** (62.41 ± 8.48% at 0.5% AC in place of "over half").
+
+### Remaining work, in order
+
+1. **218** — take the 62.41% figure.
+2. **Repoint 202, 204, 205** off index services (`read.qxmd.com`, `sindex.sdl.edu.sa`,
+   `agris.fao.org`) to their publishers; **210 and 216 are on the same backlog**. Changes
+   no text a reader sees.
+3. **The source ledger** — the one preventive measure that would stop the notes losing to
+   the page. Specified in the 2026-12-30 entry above.
+4. **The thin worklist, 12 remaining** — and note that **206 counts as closed while its
+   figure has no denominator**, so 12 overstates the real progress.
