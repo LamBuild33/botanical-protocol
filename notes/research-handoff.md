@@ -3704,3 +3704,16 @@ the "What you might feel" row, labeled as a stronger extract.
 adverse events" was true and hid the only thing being looked for. Caught before publishing.
 
 **OUTSTANDING: ginger's two page changes are unpublished.**
+
+## Published 2026-12-30 — merge `cf4ce44`
+
+`main`: `3cd256c` → **`cf4ce44`** (merge of `new-additions` at `33a848f`). **Ginger:** two
+unsupported heartburn claims removed, amount rests on Source 318, Sources 318-320 added.
+Version 1 untouched, verified three ways. All 13 checks pass.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798668249-325d` | **`1798670107-005f`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798668250-e83f` | **`1798670108-4e10`** |
+
+**No page change is unpublished.** Drink review: 2 of 14 done. **Next: garlic.**
