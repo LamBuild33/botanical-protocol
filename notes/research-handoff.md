@@ -2294,3 +2294,28 @@ afterwards (empty), and `check-live-pages.sh` against `origin/main` after the pu
 carry the 2026-12-29 wormwood state (tabs `1798593705-4098`, large text
 `1798593711-f57a`). Feed them the FRAGMENT — `build/v2/tabs.html` and
 `build/v2/large.html` — never the wrapped `v2/index.html`.
+
+### The two artifacts updated — 2026-12-29, resolves the OUTSTANDING note above
+
+Both now carry the `4cc66f7` state: the regrouped amounts paragraph and thyme's dose.
+
+| Artifact | Slug | Previous | Now |
+|---|---|---|---|
+| Botanical Protocol Tabs | `FxoxDM2hi34RgQvnJuQZwf` | `1798593705-4098` | **`1798596348-0ae2`** |
+| Botanical Protocol Large Text | `W2EPUe9pQ1b8DfUCyWCyLS` | `1798593711-f57a` | **`1798596354-9baf`** |
+
+**Checked before uploading, because overwriting an artifact is not reversible from here:**
+- **The fragments were current.** `scripts-v2/build.sh` was re-run on a clean tree and
+  produced **no git diff**, which proves `build/v2/tabs.html` and `build/v2/large.html`
+  match the published v2 byte for byte.
+- **Both artifacts still sat on the exact versions this file recorded** for the previous
+  publish, so nothing written by anyone else was overwritten. **That version check is
+  the cheap substitute for reading back 600 KB**, and it is worth repeating next time.
+- **Fragment form confirmed before upload:** both start at `<title>` and contain **zero**
+  `<!doctype>` or `<html>` tags. Read back afterwards: a single document, the server's
+  own wrapper then the fragment. **The 2026-12-24 double-wrapper fault did not recur.**
+
+**Version 1 was not involved and could not have been.** `scripts-v2/build.sh` reads
+`src/protocol-v2.html` and writes only `build/v2/tabs.html`, `build/v2/large.html` and
+`v2/index.html`. **No v1 path is read or written by the artifact path at all**, and the
+artifacts are not on GitHub, so nothing there changed either.
