@@ -3205,3 +3205,52 @@ each found more than the records claimed was there.
    denominator**, so 12 flatters the real position.
 5. **Ledger coverage, 16 of 316.** Fill a row whenever a source is opened; **never from
    memory.**
+
+## 2026-12-30 — Source 216 gains its figures; and a sixth page-versus-notes failure, this one mine
+
+**Applied on `new-additions`, NOT published.** One card, plus two ledger rows. No chip,
+count, link or entry changed.
+
+**216's card now reads:** "In a rat colitis model, charcoal did not reduce endotoxin in the
+blood: **32.7 pg/ml against 39.8 in the untreated rats. Two clay binders tested in the same
+experiment did work, cutting it to 4.2 and 5.3.**"
+
+**Opened at PMC before writing [primary-abstract]** — PMC1374100, open access. Figures:
+terra fullonica **4.2 (1.40)**, kaolin **5.29 (1.86)**, charcoal **32.7 (16.6)**, water
+**39.8 (12.6)** pg/ml, enteral, rats with hapten-induced colitis, **no p-value given for
+charcoal** and **no doses or duration**. **The mirrors that first surfaced these figures
+were right this time** — but they were Merck product pages and a citation-indexing site,
+**the same category that nearly cost a correct turmeric cap**, so the primary was opened
+first anyway. **Ledger row 216 upgraded `unknown` → `summary` / `pubmed`.**
+
+**Why this matters more than "charcoal didn't work":** two other binders in the **same
+experiment** cut endotoxin roughly eightfold. **Charcoal's failure is now a comparison, not
+an absence** — the strongest form that result can take.
+
+### THE SIXTH FAILURE IS THIS SESSION'S OWN, and it is the exact one being guarded against
+
+**Source 130's dose was reported here, twice, as "available, not applied".** It was already
+on the page, and more precisely than it was described:
+
+> "The dose was 10 mg per kg three times a day for seven days after infection, against
+> oseltamivir at 1 mg per kg twice a day for four days."
+
+**The error: the source ENTRY was read and the CARD was not.** The entry is a bare title, so
+"the page lacks the dose" looked true. **The user's own rule says: notes record research,
+only the page describes the page — grep the page before repeating any claim about what is on
+it.** It was broken twice, in consecutive replies, **in the session that built
+`check-paper-claims.py` for the same class of error.**
+
+- **Running total: the page has now been right and a record wrong six times.** Five were
+  inherited; **this one was made today.**
+- **The structural point stands and is reinforced:** the entry and the card are different
+  texts about the same source, and **a claim about "the page" must say which one it checked.**
+- **Nothing was published on the strength of the wrong claim** — it only ever appeared in
+  "remaining work" lists, which is where an unverified claim does least harm and still
+  wasted two rounds.
+
+**Still genuinely available on 130, NOT applied:** the dose-response floor — **2 and 10 mg/kg
+prolonged survival significantly, 0.4 mg/kg did not.** The card gives the effective dose but
+not the threshold. **Offered to the user; small.**
+
+**OUTSTANDING: one page change unpublished; artifacts in sync with `5c1cd62`'s page.**
