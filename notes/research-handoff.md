@@ -3297,3 +3297,75 @@ repointed off index services; 204 and 210's entries stating what cannot be reach
 **The lesson worth carrying, in one line: a rule without a check is a rule that has already
 drifted; you just have not measured it yet.** The page beat the records six times today,
 and the sixth was this session's own.
+
+---
+
+## START HERE — next session: review the amounts, item by item
+
+**Task set by the user on 2026-12-30:** *"I want to see if I need to modify dosages and look
+at them for each item we are using in the drink."* **This is a review and a decision, not a
+records repair.** A fresh chat was opened for it deliberately.
+
+### State at handover
+
+- **`main` = `bb1e4d59`, `new-additions` = `30b0c9d3`. Nothing unpublished. Both artifacts
+  in sync** (tabs `1798631542-3277`, large text `1798631549-a65f`).
+- **Thirteen checks, all passing.** Baselines: thin findings **12**, paper-claims **0**,
+  citation-hosts **1**, ledger coverage **17/316**.
+- **Version 1 is frozen at `9cb3119` and is not a reference for anything.**
+
+### The 22 items and where their amounts live
+
+The amounts table sits in the section headed by "Where these amounts come from". **Three
+items carry a weight-based daily maximum — turmeric, clove and sage — and those are the only
+three.** The rest carry a suggested amount only. **Read the table and the calculator before
+proposing anything: both were audited on 2026-12-29 and the page was right both times.**
+
+**What the 2026-12-29 audit already settled, so it should not be re-litigated blind:**
+- **Turmeric 3 g/tsp is CORRECT** — confirmed by the user at USDA FoodData Central (1 tsp
+  3 g, 1 tbsp 9.4 g, n=20 each). **Mirror sites that suggested 2.3 g were wrong.**
+- **The calculator's 5% curcumin and 15% eugenol constants are deliberate over-estimates**,
+  not errors. They make the maximums **stricter**, never looser. Measured figures are 3.14%
+  and 9.4–14.7%. **Lowering them would RAISE both maximums — that is the safety decision the
+  user has parked, and it is theirs, not research.**
+- **Turmeric's 3 g/tsp and its 5% constant move the maximum together.** Changing one without
+  the other shifts it. **Treat them as one decision.**
+- **Four claims on the page are deliberate inferences, not findings:** oregano oil, clove,
+  cinnamon's cassia guess, and black pepper's piperine-vs-BfR comparison. **Do not upgrade
+  them.**
+
+### How the user wants this worked
+
+**Their standing rules, which held all through 2026-12-29/30 and caught real errors:**
+1. **Report findings and get approval before editing the page. Every time.**
+2. **Open the primary before saying what it says — including before saying what it does not
+   say.** Three "unreachable" verdicts were overturned in one day; all three were search
+   failures. **The exact title in quotation marks worked every time paraphrases failed.**
+3. **Grep the page before repeating any claim about what is on it** — and **say which text
+   was checked, the card or the entry.** They are different, and reading the entry instead
+   of the card produced this session's own sixth page-versus-notes failure.
+4. **Append to records, never rewrite in place. Mark stale, don't strike through.**
+5. **Keep notes vocabulary off the page.**
+6. **`./scripts-v2/verify.sh` before and after every page edit, and gate the commit on it.**
+   **`gate.py snapshot` then `gate.py check <zones>` around edits — name EVERY zone a change
+   touches**; a URL swap on a source with an inline citation touches `cards` as well as
+   `sources`.
+7. **Assert the match count before every page edit.** It prevented three silent errors in one
+   day. **Never assume a source appears a fixed number of times** — one cited only in grouped
+   form has a single href.
+8. **Read remote tips with `git ls-remote`, never the local `origin/<branch>` pointer.**
+9. **Publishing: `merge --no-ff --no-commit`, restore v1 from the previous main tip, assert
+   the staged v1 against `9cb3119`, then commit.** No commit on `main` has ever carried the
+   wrong v1 since this was adopted. **Update both artifacts afterwards with the FRAGMENTS
+   (`build/v2/tabs.html`, `build/v2/large.html`), never the wrapped page** — and **check
+   first whether the page actually changed**, since re-uploading identical fragments wastes
+   two versions.
+10. **Plain language, bite-sized, jargon spelled out. One task at a time.**
+
+### A caution specific to this task
+
+**The amounts on the page describe what studies and regulators used. They are not a
+recommendation about what the user should take.** The page already says a maximum is a
+safety ceiling, not a target. **If the review turns toward what the user personally should
+consume — rather than what the page should say — that is a question for their clinician or
+pharmacist, and the honest answer is to say so rather than to compute it.**
