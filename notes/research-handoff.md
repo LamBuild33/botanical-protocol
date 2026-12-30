@@ -2382,3 +2382,47 @@ unnoticed. Comment records both steps. Never raise it.
 
 **OUTSTANDING: the two artifacts are stale again** (tabs `1798596348-0ae2`, large text
 `1798596354-9baf`) and `main` is still `4cc66f7`.
+
+## 2026-12-30 — Source 167: the dose was obtainable all along
+
+**Approved and applied on `new-additions`, NOT published.** Finding and source entry.
+No source added, no chip moved, no count changed (35.2% already put it in bucket A).
+
+**Read at the publisher's abstract, mirrored in UNESP's institutional repository
+[primary-abstract]** — Dejani et al. (2014), *Immunobiology* 219(8):627–632,
+doi 10.1016/j.imbio.2014.03.015:
+
+- **Group II: peppermint leaf crude extract, 100 mg/kg, DAILY.**
+- **Group III: praziquantel 500 mg/kg on days 1, 42 and 43** — a standard-drug arm.
+- **Route: not stated in the abstract**, by any wording.
+- Female Balb/c mice, **50 cercariae each**. Worm burden **−35.2%**; egg counts a
+  "significant decrease" in feces and intestine, **no figures**.
+
+### Three faults in one sentence, now fixed
+
+The page read: *"A modest result, and the paper does not state how the extract was given;
+the full text is paywalled."*
+
+1. **It denied a dose that the abstract states plainly.** 100 mg/kg daily — the exact
+   figure this worklist exists to recover, reachable without the full text.
+2. **Failure mode A again:** it spoke for a paper nobody had opened. Only the *abstract*
+   omits the route.
+3. **It called 35.2% "modest" while omitting the comparator the study itself ran.**
+   Praziquantel was in the design and absent from the card.
+
+**NOT claimed, and deliberately:** how praziquantel performed. **The abstract gives its
+dose, not its result**, so no outcome comparison was written.
+
+### The pattern is now confirmed twice over
+
+**165 and 167 were both recorded as unavailable and both opened on the first attempt.**
+**PubMed answers WebFetch with a reCAPTCHA; publishers and university repositories do
+not.** Recording a source as unreachable after trying PubMed alone is not a finding about
+the source — it is a finding about PubMed.
+
+**Six of the eight "cited without being read in full" remain: 192, 202, 204, 218, 285,
+290.** The user approved working through them. **Check each at the publisher or a
+university repository before repeating anything the page says about what they omit.**
+
+**OUTSTANDING: artifacts stale** (tabs `1798596348-0ae2`, large `1798596354-9baf`);
+`main` still `4cc66f7`; two page changes unpublished.
