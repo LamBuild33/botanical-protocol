@@ -2723,3 +2723,164 @@ recorded above, of which **the source ledger is the one that matters**.
 
 **OUTSTANDING: four page changes unpublished** (206, 205, 192, 204) plus the new check;
 artifacts in sync with `f33fe61` only.
+
+## Published 2026-12-30 — merge `849ec55` (ninth publish)
+
+`main`: `4cc66f7` → `f33fe61` → **`849ec55`** (merge of `new-additions` at `2f8a81b`).
+**Four cards and the new check.** Thin worklist **12**; paper-claims **0**.
+
+**What went live:**
+- **192** — "the full paper was not read, and nothing in it states how the extract was
+  given" → the full paper could not be opened, so the route is unknown. **The claim about
+  the paper is gone.**
+- **204** — "The paper does not state how the extract was given" → "Only the summary can be
+  read here, and it gives no amount and does not say how the extract was given."
+- **205** — the missing amount stated, plus that **onion alone ranked best of the single
+  extracts but did not clear the worms**, which is the combination's one real argument.
+- **206** — **60 g each of onion and coconut extract**, with the basis stated as unknown.
+- **`check-paper-claims.py`**, wired into `verify.sh` at **BASELINE 0**. Nothing a reader
+  sees; the rule is now enforced rather than remembered.
+
+**Version 1 untouched**, same in-merge restore, verified three ways again (staged guard,
+`9cb3119..849ec55` diff over both files, `check-live-pages.sh` after the push).
+
+**Artifacts updated in the same pass:**
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798622737-9448` | **`1798624655-5f87`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798622745-a05f` | **`1798624661-2d0b`** |
+
+Both were still on the versions recorded for `f33fe61`, so nothing written by anyone else
+was overwritten; fragments rebuilt on a clean tree with **no git diff** before upload.
+
+**Nothing unpublished. Everything in sync.**
+
+### State of the eight "cited without being read in full"
+
+**All eight resolved or accounted for.** 165, 167, 192, 202, 204 reworded or given their
+figures; 205 and 206 handled as part of the same cluster; 285 was already read in full;
+290 already states every gap. **218 is the only one left with anything to gain, and it is
+a sharpening, not a defect** (62.41 ± 8.48% at 0.5% AC in place of "over half").
+
+### Remaining work, in order
+
+1. **218** — take the 62.41% figure.
+2. **Repoint 202, 204, 205** off index services (`read.qxmd.com`, `sindex.sdl.edu.sa`,
+   `agris.fao.org`) to their publishers; **210 and 216 are on the same backlog**. Changes
+   no text a reader sees.
+3. **The source ledger** — the one preventive measure that would stop the notes losing to
+   the page. Specified in the 2026-12-30 entry above.
+4. **The thin worklist, 12 remaining** — and note that **206 counts as closed while its
+   figure has no denominator**, so 12 overstates the real progress.
+
+## 2026-12-30 — Three sources repointed off index services, and the backlog was undercounting
+
+**Approved and applied on `new-additions`, NOT published.** Links only — **no text a reader
+sees was changed**, and each source was repointed in **both** places it appears (its entry
+and its inline citation), which is why each swap moved two occurrences.
+
+| Source | Was | Now | Confirmed by |
+|---|---|---|---|
+| **202** | `read.qxmd.com` | `pubmed.ncbi.nlm.nih.gov/38604329/` | PMID in the old URL, confirmed in search |
+| **205** | `agris.fao.org` | `pubmed.ncbi.nlm.nih.gov/21110041/` | PubMed record read, *Parasitol Res* 108(4):1047–54 |
+| **216** | `researchgate.net` [aggregator] | `pmc.ncbi.nlm.nih.gov/articles/PMC1374100` | PMID 8432452, *Gut* 1993;34(1):51–5, **open access full text** |
+
+**House style supports this:** the page already cites PubMed 86 times, PMC 48 and other
+NCBI 22. These three now match rather than sitting on reader apps and catalogues.
+
+### THE BACKLOG WAS WRONG: seven sources cite index services, not three
+
+`change-list.md` records **"Three sources sit on aggregator domains and are cited: 210, 216
+and 285 before it was repointed."** **Counted properly on 2026-12-30 there were ten.** Three
+are now fixed; **seven remain, five of which no record had ever named:**
+
+| Source | Host | Note |
+|---|---|---|
+| **121** | `scilit.com` | Hennequin et al. (2000), *S. boulardii* fungemia and catheters — **never listed** |
+| **130** | `read.qxmd.com` | Shimizu et al. (2008), propolis against influenza in mice — **never listed** |
+| **190** | `agris.fao.org` | Imani-Baran et al. (2020), ajwain in donkeys — **never listed** |
+| **194** | `agris.fao.org` | Wahab et al. (2021), ajwain against *Candida* — **never listed** |
+| **218** | `boch.sciencegate.app` | Fauzi and Ng (2023) — **never listed, and read this session without noticing the host** |
+| **204** | `sindex.sdl.edu.sa` | **no DOI or PMID found in two searches** |
+| **210** | `researchgate.net` [aggregator] | **no publisher record found.** Only a citation naming the authors (Idan E, Ardalan N); *Systematic Reviews in Pharmacy* **is not indexed in PubMed** |
+
+**This is the same failure the whole session has been about, one level up: a count written
+once and trusted afterwards.** Nobody re-ran it. **A grep would have taken ten seconds**,
+and the honest fix is mechanical: **add a check that fails when any citation sits on a
+known index host**, so the number can never drift again. **Candidate for the next tooling
+pass, alongside the source ledger.**
+
+**204 and 210 may have no non-aggregator home reachable from here.** If so the honest
+options are to say so in the entry or to reconsider carding them at all — **210 especially,
+whose journal is not in PubMed and whose only located home is ResearchGate.** **Do not
+invent a publisher URL for either.**
+
+**Bonus available on 216, not applied:** its abstract gives the figures — **charcoal 32.7
+(16.6) pg/ml against water 39.8 (12.6)**, while terra fullonica and kaolin did reduce
+endotoxaemia. The entry's "charcoal was not effective" is right; the numbers would show
+*how* flatly.
+
+### Why the undercount survived: `check-notes.sh` only knows six hosts
+
+**`check-notes.sh` blocked the commit of the entry above** — correctly, because two rows
+named `researchgate.net` without an `[aggregator]` marker nearby. **Rule 17's gate worked
+on this very session's notes.**
+
+But the same run shows why nobody noticed seven aggregator citations on the page. Its
+`AGG` list holds only **researchgate, semanticscholar, academia, worldwidescience,
+`scilit.net` and altmetric** [aggregator] — naming them here, not citing them. So:
+
+- **`scilit.com` slips through** — the list has `.net`, and Source 121 is on `.com`.
+- **AGRIS, QxMD, the Saudi Digital Library and ScienceGate are not in the list at all**,
+  which is four of the seven.
+- **And the check reads the NOTES, not the page.** Nothing has ever grepped the page's own
+  citations for these hosts.
+
+**Two small fixes, neither applied — offered to the user:**
+1. **Extend `AGG`** with `scilit\.com`, `agris\.fao\.org`, `read\.qxmd\.com`,
+   `sindex\.sdl\.edu\.sa`, `sciencegate\.app`.
+2. **Add a page-side check** that fails when any citation on the page sits on a known index
+   host. **That is the one that would have caught all seven**, and it is the same shape as
+   `check-paper-claims.py`: a few lines, and the count can never drift again.
+
+## 2026-12-30 — NEW CHECK: `check-citation-hosts.py`, wired into `verify.sh`
+
+**Approved by the user. Tooling only; no page file touched.** The battery is now **twelve
+checks** — two of them written today, both aimed at faults that had been written down as
+rules and then not enforced.
+
+**What it does:** reads **the page** (not the notes) and fails when any source's link sits
+on an index service, reader app, catalogue or discovery layer. **BASELINE = 7**, the seven
+that remain after today's repointing.
+
+**It is deliberately the other half of `check-notes.sh`'s aggregator check**, which is a
+good check that could not have found this:
+
+| | `check-notes.sh` | `check-citation-hosts.py` |
+|---|---|---|
+| reads | the notes | **the page** |
+| host list | six names, one of them `scilit.net` | **29 names, `scilit.com` included** |
+| marker escape | `[aggregator]` nearby | none — a flagged link is a link to fix |
+
+**Verified four ways before wiring in:**
+1. **Against the live page: exactly the 7 found by hand** — 121, 130, 190, 194, 204, 210,
+   218. No others.
+2. **Against the built page:** same 7, so it works either side of the build.
+3. **Regression** with today's three repointings reverted in a scratch copy: **10, and it
+   FAILS.** **It would have caught the entire original set**, including the five no record
+   had ever named.
+4. **Not over-reaching: the page cites 103 distinct hosts and 7 are flagged.** Publishers,
+   PubMed, PMC, Europe PMC, `doi.org`, journals and EMA all pass untouched — the host list
+   excludes anything that serves the paper itself.
+
+**A flagged source is not a wrong source.** The paper may be real and correctly summarised.
+**What is wrong is the link**: it sends a reader to a page that is not the paper, and it is
+the exact shape of citation that let one study's abstract be read as another's on
+2026-12-23.
+
+**Still not done (offered earlier, still worth doing):** extend `check-notes.sh`'s own
+`AGG` list, which would catch `scilit.com` and the four hosts it has never known.
+
+**OUTSTANDING: one page change unpublished** (the three repointings) plus this check;
+artifacts in sync with `849ec55` only.
