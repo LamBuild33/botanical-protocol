@@ -2107,3 +2107,19 @@ divergence is the expected state, not a side effect to flag.
   runs inside `verify.sh` on every edit and every push. Frozen means verified frozen,
   not merely left alone.
 - **v1 is not a fallback or a reference for v2's wording.** It is a finished artefact.
+
+---
+
+## 2026-12-29 — title and subtitle: DECIDED, keep both as they are
+
+**The user's decision, 2026-12-29.** v2 keeps its title ("Botanical Protocol") and its
+subtitle ("A daily herbal routine: a spiced drink, supplements, and foods studied for
+fighting germs, calming inflammation, and supporting blood sugar and metabolism") word
+for word. **No page edit was made.** Task 1 of the 2026-12-29 START HERE block is closed.
+
+Reasons put to the user before they decided: "studied for" does not claim the routine
+works; the wording names no body site, which fits the body-wide scope; and the subtitle
+covers inflammation and blood sugar, which the five germ targets would leave out.
+
+**Next:** task 2, the dosages, starting with soft spot 2, the "ordinary food amounts"
+sentence. Findings and proposed wording go to the user before any page edit.
