@@ -2257,3 +2257,217 @@ the two it calls estimates, which turns out to be exactly the right distinction.
 **All four dosage soft spots from the 2026-12-29 START HERE block are now closed or
 resolved.** Soft spot 1 (the calculator's 5% curcumin and 15% eugenol constants) was never
 a defect either — it is a standing safety decision parked with the user.
+
+## Published 2026-12-29 — merge `4cc66f7` (seventh publish)
+
+`main`: `857bafb` → `4b9d68f` → **`4cc66f7`** (merge of `new-additions` at `d1a98a3`).
+4 commits, 2 touching the page.
+
+**What went live:**
+- **"Where these amounts come from" regrouped** into three groups covering all 22 items:
+  set by a study or regulator / from the product label / ordinary food amounts, plus a
+  line naming turmeric, clove and sage as the three with a regulator-based maximum.
+  Fixes four defects: the maximums went unmentioned, pomegranate peel was in neither
+  list, and oregano oil and propolis were in the wrong group.
+- **Thyme's Source 112 finding gained its dose** — thymol 50 mg/kg by gavage, three times
+  a day — and now states that no published figure gives the thymol content of ground
+  thyme, so the gap cannot be put as a number.
+
+**Version 1 unchanged, and this publish changed how that is guaranteed.** Previous
+merges carried the branch's unpublished rebuild of `index.html` and `large-text.html`
+onto `main` and restored them afterwards, which means a commit existed with the wrong
+v1 in it. **This merge restored v1 inside the merge, before committing:**
+
+    git merge --no-ff --no-commit <branch>
+    git checkout <main tip> -- index.html large-text.html
+    # guard: git diff --cached --quiet 9cb3119 -- index.html large-text.html
+    git commit
+
+**No commit on `main` has ever carried the wrong v1 as a result.** Verified three ways:
+the staged guard before committing, a diff of `9cb3119..4cc66f7` over both files
+afterwards (empty), and `check-live-pages.sh` against `origin/main` after the push.
+**Use this shape for every future publish.**
+
+**Nothing unpublished.** Thin worklist **15**.
+
+**OUTSTANDING: the two artifacts have NOT been updated for this publish.** They still
+carry the 2026-12-29 wormwood state (tabs `1798593705-4098`, large text
+`1798593711-f57a`). Feed them the FRAGMENT — `build/v2/tabs.html` and
+`build/v2/large.html` — never the wrapped `v2/index.html`.
+
+### The two artifacts updated — 2026-12-29, resolves the OUTSTANDING note above
+
+Both now carry the `4cc66f7` state: the regrouped amounts paragraph and thyme's dose.
+
+| Artifact | Slug | Previous | Now |
+|---|---|---|---|
+| Botanical Protocol Tabs | `FxoxDM2hi34RgQvnJuQZwf` | `1798593705-4098` | **`1798596348-0ae2`** |
+| Botanical Protocol Large Text | `W2EPUe9pQ1b8DfUCyWCyLS` | `1798593711-f57a` | **`1798596354-9baf`** |
+
+**Checked before uploading, because overwriting an artifact is not reversible from here:**
+- **The fragments were current.** `scripts-v2/build.sh` was re-run on a clean tree and
+  produced **no git diff**, which proves `build/v2/tabs.html` and `build/v2/large.html`
+  match the published v2 byte for byte.
+- **Both artifacts still sat on the exact versions this file recorded** for the previous
+  publish, so nothing written by anyone else was overwritten. **That version check is
+  the cheap substitute for reading back 600 KB**, and it is worth repeating next time.
+- **Fragment form confirmed before upload:** both start at `<title>` and contain **zero**
+  `<!doctype>` or `<html>` tags. Read back afterwards: a single document, the server's
+  own wrapper then the fragment. **The 2026-12-24 double-wrapper fault did not recur.**
+
+**Version 1 was not involved and could not have been.** `scripts-v2/build.sh` reads
+`src/protocol-v2.html` and writes only `build/v2/tabs.html`, `build/v2/large.html` and
+`v2/index.html`. **No v1 path is read or written by the artifact path at all**, and the
+artifacts are not on GitHub, so nothing there changed either.
+
+## 2026-12-30 — Source 165 given its stated gap, and a rule-8 overclaim removed
+
+**Approved and applied on `new-additions`, NOT published.** Three changes: the peppermint
+*Trichinella* finding, Source 165's entry, and the thin-findings baseline. **No source
+added, no chip moved.** Bucket C: **15 → 14**.
+
+### The live page was asserting what it could not know
+
+The finding read *"The paper does not state how it was given."* **Nobody had read the
+paper — it is paywalled.** What was true is that the *abstract* does not state it; the
+full text may well do. **That is a claim about a document's negative space written
+without opening the document, which is exactly failure mode A.** It had been live since
+item 16's route pass.
+
+**Now:** "Only the summary of this paper can be read here, and it gives no amount, no
+route and no figures for the mouse work, so how much was used, whether it was swallowed,
+and how big either result was are all unknown." Rule 10's second limb, and it no longer
+speaks for the full text.
+
+### Correction to `change-list.md`: Source 165 is NOT unreachable [primary]
+
+`change-list.md` records **"paywalled, two attempts, treat as unavailable"**, and
+`animal-gut-ranking.md` calls its dose, route and percentages "unverifiable". **That is
+stale as of 2026-12-30.** The publisher's own abstract page opened on the first try
+(ScienceDirect, `S0304401725002742`) and gives:
+
+- **In vitro: 2.5%, 5% and 10% PEO, at 4 h and 24 h**, highest mortality and clearest
+  cuticular damage at **10% after 24 h**.
+- **In vivo: no dose, no route, no frequency, no mouse count, no percentages.** Only
+  "a significant reduction in parasite burden in the different stages of infection".
+- **Albendazole: a real comparison but a bare one** — "superior activity over albendazole
+  against invasive and encapsulated larvae", **no numbers**.
+
+**PubMed still answers WebFetch with a reCAPTCHA; the publisher's abstract page does not.
+Try the publisher before recording a source as unreachable.**
+
+### The dish figures were deliberately NOT added to the Animal finding
+
+2.5/5/10% belongs to the dish arm. **Putting it in an Animal finding is the precise trap
+`check-thin-findings.py` was written to catch** — dish numbers standing in for a missing
+animal dose, as Source 51 once did. The finding stays figure-free and says so.
+
+### NEW WORK ITEM — Source 167 carries the identical wording and was left alone
+
+A unique-match guard refused the edit because **"the page itself couldn't be opened here;
+the finding comes from the search summary" appears TWICE**: Source 165 and **Source 167**
+(peppermint leaf extract against *Schistosoma* in mice, PubMed 24767421). The edit was
+re-anchored on text unique to 165 and a post-edit assertion confirmed 167 survived.
+
+- **167 was not touched: it was not in the approval, and its abstract has not been opened.**
+- **Given 165, 167's "unavailable" status is also suspect.** The publisher's abstract
+  should be tried before anything is said about what that paper does or does not state.
+- **The guard earned its keep.** A plain find-and-replace would have rewritten a second
+  source entry silently. **Assert the match count before every page edit.**
+
+### Baseline lowered
+
+`check-thin-findings.py` **BASELINE 17 → 14**, so bucket C can no longer drift up to 17
+unnoticed. Comment records both steps. Never raise it.
+
+**OUTSTANDING: the two artifacts are stale again** (tabs `1798596348-0ae2`, large text
+`1798596354-9baf`) and `main` is still `4cc66f7`.
+
+## 2026-12-30 — Source 167: the dose was obtainable all along
+
+**Approved and applied on `new-additions`, NOT published.** Finding and source entry.
+No source added, no chip moved, no count changed (35.2% already put it in bucket A).
+
+**Read at the publisher's abstract, mirrored in UNESP's institutional repository
+[primary-abstract]** — Dejani et al. (2014), *Immunobiology* 219(8):627–632,
+doi 10.1016/j.imbio.2014.03.015:
+
+- **Group II: peppermint leaf crude extract, 100 mg/kg, DAILY.**
+- **Group III: praziquantel 500 mg/kg on days 1, 42 and 43** — a standard-drug arm.
+- **Route: not stated in the abstract**, by any wording.
+- Female Balb/c mice, **50 cercariae each**. Worm burden **−35.2%**; egg counts a
+  "significant decrease" in feces and intestine, **no figures**.
+
+### Three faults in one sentence, now fixed
+
+The page read: *"A modest result, and the paper does not state how the extract was given;
+the full text is paywalled."*
+
+1. **It denied a dose that the abstract states plainly.** 100 mg/kg daily — the exact
+   figure this worklist exists to recover, reachable without the full text.
+2. **Failure mode A again:** it spoke for a paper nobody had opened. Only the *abstract*
+   omits the route.
+3. **It called 35.2% "modest" while omitting the comparator the study itself ran.**
+   Praziquantel was in the design and absent from the card.
+
+**NOT claimed, and deliberately:** how praziquantel performed. **The abstract gives its
+dose, not its result**, so no outcome comparison was written.
+
+### The pattern is now confirmed twice over
+
+**165 and 167 were both recorded as unavailable and both opened on the first attempt.**
+**PubMed answers WebFetch with a reCAPTCHA; publishers and university repositories do
+not.** Recording a source as unreachable after trying PubMed alone is not a finding about
+the source — it is a finding about PubMed.
+
+**Six of the eight "cited without being read in full" remain: 192, 202, 204, 218, 285,
+290.** The user approved working through them. **Check each at the publisher or a
+university repository before repeating anything the page says about what they omit.**
+
+**OUTSTANDING: artifacts stale** (tabs `1798596348-0ae2`, large `1798596354-9baf`);
+`main` still `4cc66f7`; two page changes unpublished.
+
+## 2026-12-30 — Source 202: the result was a partial negative, and the card reported nothing
+
+**Approved and applied on `new-additions`, NOT published.** Card and entry. No source
+added, no chip moved. Bucket C stays **14** (the card stated a gap before and still does).
+
+**Read at the abstract, via BVS/MEDLINE [abstract]** — Masoori et al. (2024), *Acta
+Tropica* 255:107201, doi 10.1016/j.actatropica.2024.107201:
+
+- **No mg/kg doses and no route, by any wording.** Only "various doses of ECT, mainly in
+  combination with MNZ for 7 days", with ECT also used "even for 14 days" in the toxicity
+  work.
+- **The cyst decrease is reported for cineole MAINLY IN COMBINATION with metronidazole,
+  and no cyst result is given for cineole alone.**
+- **In the dish, cineole alone needed 30.2 µg/mL against 8.5 µg/mL for the combination** —
+  roughly 3.5× weaker by itself.
+- **No in vivo figures at all**, only P < 0.001 and P < 0.05.
+
+**The card previously carried no result whatsoever** — "tested… alone and with
+metronidazole. Only the abstract was read." **A reader could only infer that cineole
+worked.** The honest reading is partly the opposite: the mouse benefit is reported for the
+pairing, not for cineole on its own. **An absent result is not a neutral absence when the
+study design makes the absence the finding.**
+
+**The 30.2 / 8.5 µg/mL figures were deliberately NOT added.** They are dish figures and
+the card is chipped Animal. **Same reasoning as Source 165 on 2026-12-30: dish numbers
+must not stand in for a missing animal dose.**
+
+### NEW WORK ITEM — Source 202 is cited on an aggregator domain
+
+Its link is **`read.qxmd.com`**, a reader app, not the publisher. **Rule 1 forbids citing
+an aggregator landing page.** The backlog named 210, 216 and 285-before-repointing as the
+aggregator-hosted citations; **202 belongs on that list and was missed.** The publisher is
+Elsevier, **doi 10.1016/j.actatropica.2024.107201**. Not repointed: the user approved a
+wording change, not a link change. **Offer it as its own small task.**
+
+**Still open from the eight:** 192 (primary genuinely unreachable — the journal page
+carries no abstract and the PDF is robots-disallowed; records contradict each other over
+whether it was ever read), 204 (abstract read, confirms the page, same overclaim to
+remove), 218 (abstract gives 62.41 ± 8.48% at 0.5% AC, sharper than the card's "over
+half"). **285 and 290 need nothing — the list of eight is stale for 285.**
+
+**FOUND IN PASSING — a dose for Source 206, a worklist item.** Chasing 204's sister papers
+turned up the sheep study's own abstract: fed for 8 days, **"containing each 60 g coconut
+and onion extract"**. **Not applied; 206 was not in scope.** Worth taking next.

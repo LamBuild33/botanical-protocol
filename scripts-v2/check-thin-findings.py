@@ -23,7 +23,9 @@ Exit:  0 at or below baseline, 1 above it.
 """
 import re, sys, html
 
-BASELINE = 17        # measured 2026-12-24; lower it as the list is worked down
+BASELINE = 14        # measured 2026-12-24 at 17; lowered to 14 on 2026-12-30, when
+                     # Source 165 was given its stated gap and bucket C fell to 14.
+                     # Lower it as the list is worked down; never raise it
 FILE = sys.argv[1] if len(sys.argv) > 1 else 'src/protocol-v2.html'
 GERM = {'Parasites', 'Bacteria', 'Viruses', 'Biofilm', 'Biofilms', 'Fungi'}
 
