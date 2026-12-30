@@ -3604,3 +3604,25 @@ Input 3, a declared thujone content, is still missing.
 
 **Next: ginger**, which the page says can add to peppermint's heartburn. Findings first.
 **OUTSTANDING: one page change unpublished; artifacts still match `d5374f6`.** Ledger 22/317.
+
+### Peppermint oil — AMOUNT CHANGED by the user, 2026-12-30: 3 to 4 drops, once a day
+
+**The heading above, "amount unchanged at 2 drops", is stale.** The user chose the middle
+option: one German single dose, once a day, up to 4 weeks. **Applied on `new-additions`,
+NOT published.** The assistant advised keeping 2 drops, having found no benefit from more;
+the user decided otherwise with that in front of them.
+
+- **The calculator starts at 4, the user's choice**, and warns above 4. The recipe line is now
+  fixed text ("3 to 4 drops") and no longer reads the calculator default, so **a future change
+  to the amount must edit both.**
+- **The full German dose (6-12 drops a day) was considered and not adopted.** At 0.05 mL a
+  drop, 12 drops is about 540 mg, the daily dose of the trial with 26.1% reflux, and that
+  trial excluded people with reflux disease [abstract].
+- **Pulegone plus menthofuran, our arithmetic** from Source 312's figure of about 100 mg in
+  1.2 mL: 4 drops about 17 mg, 12 drops about 50 mg, against 37.5 mg a day in Source 317.
+  Source 312 also accepts 75 mg for courses under a year. **Not on the page** [checked: 2026-12-30].
+- **"Start with 2 drops" and "leave it out for a few days if heartburn starts" are practical
+  suggestions, not findings.** The page cites no study for them.
+- "A cautious choice" now describes the 4-week limit only, not the amount.
+
+**OUTSTANDING: two page changes unpublished** (`b846bd0` and this). **Next: ginger.**
