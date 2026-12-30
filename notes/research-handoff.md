@@ -3013,3 +3013,32 @@ for, and the 2026-12-23 malaria error came from one like it.** The entry already
 for the user** — not because the finding is known to be wrong, but because **nothing about
 it can be checked.** **Removing the card is NOT a drafting decision: it would move the
 evidence chip counts, which `verify.sh` guards.**
+
+## 2026-12-30 — Sources 204 and 210 state their limitations
+
+**Approved and applied on `new-additions`, NOT published.** Two source entries. **No
+finding, chip, count or link changed, and no card was removed** — the user chose to state
+the limitation rather than drop either card.
+
+- **204:** "…lab-made extract. **No publisher or index record was located; the summary was
+  read through a library catalogue**"
+- **210:** "…summary only. **No publisher record could be found and the journal is not
+  indexed; the only reachable copy sits on a page that lists other papers beside it, so
+  nothing in this entry could be checked against the paper.**"
+
+**210's sentence is deliberately the blunter of the two**, because its problem is worse:
+nothing about that finding — figures, methods, or whether the paper says what the summary
+says — can be checked by anybody. **The wording is strong enough that a reader can discount
+the entry themselves**, which is better than the page deciding for them.
+
+**Neither sentence speaks for a paper nobody opened** — `check-paper-claims.py` passes, and
+the wording was written to stay on the right side of it: both describe what could not be
+*reached*, not what the papers *omit*.
+
+**Both remain on the citation-host list at baseline 2, correctly.** The entries now explain
+the link rather than excusing it. **204 is still worth another search** — its two sister
+papers are on PubMed and its own record probably is too. **210 is a standing judgement call
+for the user:** removing the card would move the evidence chip counts, so it is not a
+drafting decision.
+
+**OUTSTANDING: one page change unpublished; artifacts in sync with `d7ebe87` only.**
