@@ -3254,3 +3254,247 @@ prolonged survival significantly, 0.4 mg/kg did not.** The card gives the effect
 not the threshold. **Offered to the user; small.**
 
 **OUTSTANDING: one page change unpublished; artifacts in sync with `5c1cd62`'s page.**
+
+## Published 2026-12-30 — merge `bb1e4d5` (fourteenth publish)
+
+`main`: `5c1cd62` → `25143fa` → **`bb1e4d5`** (merge of `new-additions` at `52ae12a`).
+**Source 216's endotoxin figures.** Version 1 untouched, verified three ways.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798630027-12f2` | **`1798631542-3277`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798630034-df5e` | **`1798631549-a65f`** |
+
+**Nothing unpublished. Everything in sync.** Thirteen checks passing. Baselines: thin **12**,
+paper-claims **0**, citation-hosts **1**, ledger **17/316**.
+
+**NOT applied, and deliberately:** Source 130's dose-response floor (2 and 10 mg/kg
+prolonged survival, 0.4 mg/kg did not). **The user's "Okay" did not clearly choose it, and
+it adds content rather than completing work in progress, so it was left.** Still open.
+
+### Standing state of the work, end of 2026-12-30
+
+**Thirteen checks. Three written today**, each closing a rule that existed and had never
+been measured: `check-paper-claims.py` (2 → 0), `check-citation-hosts.py` (7 → 1),
+`check-source-ledger.py` (new, 17/316 recorded).
+
+**Published today:** the amounts paragraph regrouped; thyme's mouse dose and its stated
+gap; Sources 165, 167, 202, 204, 205, 206, 216 corrected or given figures; eight links
+repointed off index services; 204 and 210's entries stating what cannot be reached.
+
+**Open, in the order a next session should take them:**
+1. **Source 210** — last index-service link, no publisher record, journal unindexed. Its
+   entry says so in full. **Whether the card belongs is a judgement call; removing it moves
+   the chip counts.**
+2. **Source 130's dose floor** — one sentence, already researched.
+3. **Extend `check-notes.sh`'s `AGG` list** to the five hosts `check-citation-hosts.py`
+   knows but it does not.
+4. **Thin worklist, 12** — and **206 counts as closed on a figure with no denominator**, so
+   12 flatters it.
+5. **Ledger coverage, 17 of 316** — fill a row whenever a source is opened. **Never from
+   memory.**
+
+**The lesson worth carrying, in one line: a rule without a check is a rule that has already
+drifted; you just have not measured it yet.** The page beat the records six times today,
+and the sixth was this session's own.
+
+---
+
+## START HERE — next session: review the amounts, item by item
+
+**Task set by the user on 2026-12-30:** *"I want to see if I need to modify dosages and look
+at them for each item we are using in the drink."* **This is a review and a decision, not a
+records repair.** A fresh chat was opened for it deliberately.
+
+### State at handover
+
+- **`main` = `bb1e4d59`, `new-additions` = `30b0c9d3`. Nothing unpublished. Both artifacts
+  in sync** (tabs `1798631542-3277`, large text `1798631549-a65f`).
+- **Thirteen checks, all passing.** Baselines: thin findings **12**, paper-claims **0**,
+  citation-hosts **1**, ledger coverage **17/316**.
+- **Version 1 is frozen at `9cb3119` and is not a reference for anything.**
+
+### The 22 items and where their amounts live
+
+The amounts table sits in the section headed by "Where these amounts come from". **Three
+items carry a weight-based daily maximum — turmeric, clove and sage — and those are the only
+three.** The rest carry a suggested amount only. **Read the table and the calculator before
+proposing anything: both were audited on 2026-12-29 and the page was right both times.**
+
+**What the 2026-12-29 audit already settled, so it should not be re-litigated blind:**
+- **Turmeric 3 g/tsp is CORRECT** — confirmed by the user at USDA FoodData Central (1 tsp
+  3 g, 1 tbsp 9.4 g, n=20 each). **Mirror sites that suggested 2.3 g were wrong.**
+- **The calculator's 5% curcumin and 15% eugenol constants are deliberate over-estimates**,
+  not errors. They make the maximums **stricter**, never looser. Measured figures are 3.14%
+  and 9.4–14.7%. **Lowering them would RAISE both maximums — that is the safety decision the
+  user has parked, and it is theirs, not research.**
+- **Turmeric's 3 g/tsp and its 5% constant move the maximum together.** Changing one without
+  the other shifts it. **Treat them as one decision.**
+- **Four claims on the page are deliberate inferences, not findings:** oregano oil, clove,
+  cinnamon's cassia guess, and black pepper's piperine-vs-BfR comparison. **Do not upgrade
+  them.**
+
+### How the user wants this worked
+
+**Their standing rules, which held all through 2026-12-29/30 and caught real errors:**
+1. **Report findings and get approval before editing the page. Every time.**
+2. **Open the primary before saying what it says — including before saying what it does not
+   say.** Three "unreachable" verdicts were overturned in one day; all three were search
+   failures. **The exact title in quotation marks worked every time paraphrases failed.**
+3. **Grep the page before repeating any claim about what is on it** — and **say which text
+   was checked, the card or the entry.** They are different, and reading the entry instead
+   of the card produced this session's own sixth page-versus-notes failure.
+4. **Append to records, never rewrite in place. Mark stale, don't strike through.**
+5. **Keep notes vocabulary off the page.**
+6. **`./scripts-v2/verify.sh` before and after every page edit, and gate the commit on it.**
+   **`gate.py snapshot` then `gate.py check <zones>` around edits — name EVERY zone a change
+   touches**; a URL swap on a source with an inline citation touches `cards` as well as
+   `sources`.
+7. **Assert the match count before every page edit.** It prevented three silent errors in one
+   day. **Never assume a source appears a fixed number of times** — one cited only in grouped
+   form has a single href.
+8. **Read remote tips with `git ls-remote`, never the local `origin/<branch>` pointer.**
+9. **Publishing: `merge --no-ff --no-commit`, restore v1 from the previous main tip, assert
+   the staged v1 against `9cb3119`, then commit.** No commit on `main` has ever carried the
+   wrong v1 since this was adopted. **Update both artifacts afterwards with the FRAGMENTS
+   (`build/v2/tabs.html`, `build/v2/large.html`), never the wrapped page** — and **check
+   first whether the page actually changed**, since re-uploading identical fragments wastes
+   two versions.
+10. **Plain language, bite-sized, jargon spelled out. One task at a time.**
+
+### A caution specific to this task
+
+**The amounts on the page describe what studies and regulators used. They are not a
+recommendation about what the user should take.** The page already says a maximum is a
+safety ceiling, not a target. **If the review turns toward what the user personally should
+consume — rather than what the page should say — that is a question for their clinician or
+pharmacist, and the honest answer is to say so rather than to compute it.**
+
+## 2026-12-30 — Sage's calculator note: the 6 mg thujone limit is shared, not sage's alone
+
+**Approved and applied on `new-additions`, NOT published.** One note, in both the
+pre-rendered block and the calculator template. No amount, maximum, chip, count, link or
+source changed.
+
+**Prompted by the user disclosing that they had added wormwood to the drink.** Wormwood is
+not in the protocol — the page researched it and deliberately left it out — but the user
+added it anyway and was unsure whether they should have.
+
+**The problem it exposed:** the page caps sage at ⅛ tsp **because of thujone**, against the
+EMA's **6.0 mg per person per day, 2 weeks maximum**, and the calculator shows that
+eighth-teaspoon as **0.87 mg (range 0.12–2.5)** against the full 6 mg **as though nothing
+else contributed.** The page's own wormwood card already states that EMA requires wormwood
+products to declare their thujone content "**with daily thujone kept below 6.0 mg**" — **the
+same budget.** Nothing on the page connected the two.
+
+**The note now reads:** "…Thujone content varies widely by batch. **The 6 mg limit covers
+all thujone together, from every source, and this calculator counts only the sage — anything
+else holding thujone, wormwood most commonly, draws on the same daily allowance.** Daily use
+past 2 weeks is beyond the guidance."
+
+**Deliberately NOT done: wormwood was not added to the calculator.** It is not in the
+protocol, and listing it in the dosing tool would read as endorsement. **A shared-limit line
+warns without endorsing, and admits the tool's blind spot rather than hiding it.**
+
+### The gate flagged `tail`, and the reason is worth recording
+
+The edit was expected in `cards`. **It landed in `baked:list` and `tail`, +196 chars each.**
+Both are correct and fully accounted for:
+
+- **`baked:list`** — the pre-rendered calculator output that `prerender.js` writes back.
+- **`tail`** — **the calculator's JavaScript sits AFTER the sources list**, so the template
+  string is in `tail`, not `cards`.
+
+**196 chars is exactly the added text, twice.** Arithmetic closed before accepting it, and
+**the build was confirmed idempotent properly this time** — the files are byte-identical
+after a second build, checked against a copy rather than against git, which is what the
+first attempt got wrong.
+
+**Rule for future calculator edits: a change to an item's note touches `baked:list` AND
+`tail`, never `cards`.** The note exists in two places — the baked block and the JS template
+— and both must be edited or the next build silently reverts one.
+
+**OUTSTANDING: this is unpublished; artifacts in sync with `bb1e4d5`'s page.**
+
+**Still open for the user:** drop wormwood and taste, to settle bitterness and the thujone
+question together; **and read the wormwood product's declared thujone content**, which is the
+only way the combined total becomes knowable. **The stomach-stacking pass remains the next
+substantial piece** — four items list heartburn as their known effect and about eight list
+nausea or loose stools, each individually under threshold and never assessed together.
+
+---
+
+## PINNED — 2026-12-30 — does sage plus wormwood breach the shared 6 mg thujone limit?
+
+**Parked at the user's request. Not resolved. Everything established so far is below, so
+nobody has to redo it.**
+
+### The question
+
+The user **added wormwood to the drink**, which the page researched and deliberately left
+out. **Sage and wormwood draw on the same EMA thujone allowance: 6.0 mg per person per day,
+and it is NOT weight-based.** Whether the combination stays under it is unknown.
+
+### Established, sage side — from the page's own calculator
+
+Sage 0.7 g/tsp, essential oil 1–3% of herb, thujone 14–96% of that oil. At ⅛ tsp
+(**0.0875 g**):
+
+| Batch | Thujone |
+|---|---|
+| weak (1% oil, 14% thujone) | **0.12 mg** |
+| mid (2% oil, 50% thujone) | **0.87 mg** |
+| strong (3% oil, 96% thujone) | **2.5 mg** |
+
+**A 20-fold spread between a weak and a strong jar.** Headroom left for everything else is
+therefore **3.5 to 5.1 mg**, depending on which jar was bought.
+
+### Established, wormwood side — EMA monograph opened 2026-12-30 [primary]
+
+Source 316, EMA/HMPC/751490/2016 Corr. 1.
+
+- **It gives NO thujone content figure for the herb — no percentage, no mg per gram
+  [checked: 2026-12-30].** It requires the amount to be specified for each finished product,
+  and says **chemotypes with low thujone content should be preferred.** The regulator
+  therefore expects variation wide enough that the chemotype decides the answer.
+- **Posology, daily:** herbal tea **2–3 g** (single 1–1.5 g in 150 ml); powdered herb
+  **2.28 g** (single 0.76 g); expressed juice **10 ml** (single 5 ml); tincture 1:5 in 70%
+  ethanol **3 g** (single 1 g). Thujone **below 6.0 mg/day**. See a doctor if symptoms
+  persist past 2 weeks.
+
+**Implied, by our arithmetic and labelled as ours:** if 2.28 g of powdered herb must deliver
+under 6 mg, a compliant product holds under about **2.6 mg thujone per gram (≈0.26%)**; for
+the 3 g tea, nearer **0.2%**. **This is not a statement that wormwood contains 0.2% — it is
+the ceiling a compliant product must sit under**, which is why declaration is required.
+
+### The crux
+
+**The 6 mg budget is calibrated assuming wormwood is the only thujone source.** The
+monograph's doses are set so wormwood alone stays beneath it. **So a wormwood product that
+is fully compliant on its own, plus sage, can exceed 6 mg while both products remain within
+their own labelling.** Nothing on either label would reveal it.
+
+### The three inputs still missing — only the user has them
+
+1. **Form** — dried herb, powder, tincture, expressed juice or capsule.
+2. **Daily amount.**
+3. **The product's declared thujone content.** **Without this the total stays an estimate
+   even with 1 and 2**, which is exactly the gap the EU declaration rule exists to close.
+
+### Already done, and still unpublished
+
+**`c923c70` — sage's calculator note now says the 6 mg limit covers all thujone together,
+from every source, and that the calculator counts only the sage.** That change is on
+`new-additions` and **not published**: `main` is `bb1e4d5`. **Publishing it is the one
+concrete action outstanding from this thread.**
+
+### What the user is going to try
+
+**Remove wormwood as a single-variable test** — leave everything else unchanged for a few
+days and see whether the bitterness goes. It settles the bitterness question and removes the
+thujone question at the same time. **Olive leaf is the second suspect if bitterness
+persists; berberine was ruled out by the user's own experience of having taken it without
+trouble.**
+
+**A pharmacist reading the wormwood label is the step none of this substitutes for**, and it
+is the only route to input 3.
