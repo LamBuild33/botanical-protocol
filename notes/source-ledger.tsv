@@ -17,7 +17,7 @@ source	url	opened	date	how	note
 9	https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=6696	unknown			
 10	https://www.BFR.bund.de/cm/349/too-hot-isnt-healthy-foods-with-very-high-capsaicin-concentrations-can-damage-health.pdf	unknown			
 11	https://food.ec.europa.eu/system/files/2020-12/sci-com_scf_out120_en.pdf	unknown			
-12	https://www.nccih.nih.gov/health/garlic	unknown			
+12	https://www.nccih.nih.gov/health/garlic	fulltext	2026-12-30	publisher	NCCIH garlic page; supplements may increase bleeding; heartburn not mentioned
 13	https://www.ncbi.nlm.nih.gov/sites/books/NBK565886/	fulltext	2026-12-30	publisher	StatPearls; no heartburn threshold near 2 g, names more than 6 g; 4 g attributed to FDA
 14	https://www.nccih.nih.gov/health/turmeric	unknown			
 15	https://pubmed.ncbi.nlm.nih.gov/7784468/	unknown			
@@ -270,7 +270,7 @@ source	url	opened	date	how	note
 262	https://pmc.ncbi.nlm.nih.gov/articles/PMC12894154/	unknown			
 263	https://pmc.ncbi.nlm.nih.gov/articles/PMC13570692/	unknown			
 264	https://pubmed.ncbi.nlm.nih.gov/17918162/	unknown			
-265	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5052418/	unknown			
+265	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5052418/	fulltext	2026-12-30	publisher	PMC full text; 9 women (30%) heavy periods, not tied to a dose; 5 nosebleeds on 3 tablets; no placebo; abstract misstates the 30%
 266	https://www.drugs.com/npp/olive-leaf.html	unknown			
 267	https://www.drugs.com/drug-interactions/clove-with-warfarin-2548-0-2311-0.html?professional=1	unknown			
 268	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10888574/	unknown			
@@ -318,7 +318,7 @@ source	url	opened	date	how	note
 310	https://www.mdpi.com/2227-9059/14/12/3000	unknown			
 311	https://scijournals.onlinelibrary.wiley.com/doi/abs/10.1002/jsfa.3358	unknown			
 312	https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-mentha-x-piperita-l-folium-and-aetheroleum-revision-1_en.pdf	summary	2026-12-30	publisher	PART-READ: first 200,000 of 259,330 characters; market table lists Germany 100% oil 3-4 drops 2-3x daily (since 1978 and 1982), Hungary 6-12 drops daily; warnings and final posology section not reached
-313	https://lpi.oregonstate.edu/mic/food-beverages/garlic	unknown			
+313	https://lpi.oregonstate.edu/mic/food-beverages/garlic	summary	2026-12-30	publisher	PART-READ: first 100,000 of 126,877 characters; clove 2-4 g, allicin 2.5-4.5 mg/g confirmed
 314	https://pubmed.ncbi.nlm.nih.gov/28606189/	unknown			
 315	https://pmc.ncbi.nlm.nih.gov/articles/PMC12665296/	unknown			
 316	https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-artemisia-absinthium-l-herba-revision-1_en.pdf	unknown			
@@ -326,3 +326,5 @@ source	url	opened	date	how	note
 318	https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf	fulltext	2026-12-30	publisher	EMA final monograph rev 1, adopted 7 May 2025; 0.18-1 g 3x daily; heartburn common
 319	https://pubmed.ncbi.nlm.nih.gov/37690779/	fulltext	2026-12-30	user	full article PDF supplied by the user; concentrated extract, 84 mg gingerols+shogaols a day, about 65 g raw; heartburn named by 5 of about 27 as a guess reason, 0 on placebo; Supplemental Table 5 not seen
 320	https://pmc.ncbi.nlm.nih.gov/articles/PMC9170469	fulltext	2026-12-30	pubmed	umbrella review; OA withdrawals RR 2.33 (1.04-5.22) at 0.5-1 g/d; not indicated for reflux-prone
+321	https://pubmed.ncbi.nlm.nih.gov/17325296/	fulltext	2026-12-30	user	full article text supplied by the user; 4.0 g raw garlic, 6 d/wk, 26 weeks; odour 28/49 vs 0/48; heartburn 1 of 192, arm not stated
+322	https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-allium-sativum-l-bulbus_en.pdf	fulltext	2026-12-30	publisher	EMA final monograph, 18 July 2017; 7 days before surgery; saquinavir/ritonavir contraindicated; powders and extracts only, no fresh-clove dose

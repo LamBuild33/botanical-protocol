@@ -3717,3 +3717,30 @@ Version 1 untouched, verified three ways. All 13 checks pass.
 | Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798668250-e83f` | **`1798670108-4e10`** |
 
 **No page change is unpublished.** Drink review: 2 of 14 done. **Next: garlic.**
+
+## 2026-12-30 — Garlic done (3 of 14): amount unchanged at 1 clove, bleeding claim corrected
+
+**Approved and applied on `new-additions`, NOT published.** Amounts row, the "What you might
+feel" row, a new garlic caution, the cholesterol finding, Source 265's entry, Sources 321-322.
+
+**The amount rests on Source 321 (Gardner 2007) [primary], full text supplied by the user.**
+4.0 g of crushed RAW garlic, 6 days a week, 26 weeks, dummy-pill arm. Right material, right
+amount. Odour 28 of 49 against 0 of 48; wind 3 against 1; heartburn 1 person in the whole
+trial, arm not stated. Allicin potential about 15 mg, inside the page's 5 to 18 mg a clove.
+Limits: eaten in sandwiches, not blinded for taste, heart disease, diabetes, smokers and
+people on lipid or blood pressure drugs excluded.
+
+**A claim carded from an abstract was wrong.** The page said "30% taking three garlic tablets
+a day reported bleeding", which is Source 265's abstract. **Its full text ties the 30% to nine
+women with heavy periods, no dose group named**, plus five nosebleeds on three tablets. No
+placebo arm. Rule 10 again. Source 265 is now cited in the garlic caution only.
+
+**Safety gap closed:** Source 322 (EMA, 2017) [primary]: stop 7 days before surgery, care with
+blood thinners, contraindicated with saquinavir/ritonavir. It covers powders and extracts and
+gives no fresh-clove dose [checked: 2026-12-30].
+
+**The cholesterol finding was rats only; it now says one clove a day did nothing in people.**
+A sentence, not a new finding, so no chip was added and the counts stay 77/92/74.
+
+**OUTSTANDING: one page change unpublished.** Ledger 32/322. **The three heartburn items in the
+cup are done.** Still parked: the Ceylon cinnamon citation to Source 290.
