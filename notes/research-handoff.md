@@ -3862,3 +3862,17 @@ leads with Canada's 250 to 420 mg a day (Source 329), backed by the 500 mg a day
 
 **To raise with the user, not acted on:** other "Up to" limits on the page also rest on study
 length, turmeric's partly so.
+
+## Published 2026-12-30 — merge `ed030fd`
+
+`main`: `ff368f9` → **`ed030fd`** (merge of `new-additions` at `2933eec`). **Black pepper.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798673153-d4fc` | **`1798674489-5af0`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798673154-6964` | **`1798674490-810e`** |
+
+**No page change is unpublished.** Drink review: 5 of 14 done (peppermint oil, ginger, garlic,
+turmeric, black pepper). **Left:** clove (suggested next), Ceylon cinnamon, sage, thyme, fennel,
+lecithin, olive/coconut oil, black seed oil, olive leaf.
