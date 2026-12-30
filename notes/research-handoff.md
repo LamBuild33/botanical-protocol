@@ -3766,3 +3766,44 @@ untouched, verified three ways. All 13 checks pass.
 **No page change is unpublished.** Drink review: 3 of 14 done (peppermint oil, ginger, garlic).
 **Left:** turmeric, black pepper, clove, Ceylon cinnamon, sage, thyme, fennel, lecithin,
 olive/coconut oil, black seed oil, olive leaf.
+
+### PARKED 2026-12-30 — a column for the highest amount official guidance covers
+
+**The user's idea, explicitly not for now.** The page gives one serving as the suggested amount
+for ginger and peppermint oil and never says how much a day the sources allow. Discussed: a
+column in the second table, worded as "most covered by official guidance", kept apart from
+"Daily maximum", which means a safety limit. Ginger 3 g a day (Source 318). Peppermint: none for
+loose drops, since 12 drops may pass the 37.5 mg pulegone plus menthofuran limit. Thyme and
+fennel figures would need checking at the source. **Do not start without the user.**
+
+## Turmeric, drink item 4 of 14 — edited 2026-12-30, NOT PUBLISHED
+
+**Amount stays 1 tsp (about 3 g).** Base: guidance from Europe (Source 323), Germany (324) and the
+World Health Organization (325), all up to 3 g of powder a day. They may draw on each other, so say
+they agree, not that they prove it. Both 324 and 325 describe powder with at least 3% curcuminoids.
+
+**Closest trial: Kalhori 2022 (Source 326).** Plain ground root, 1 g before each of three meals,
+12 weeks, 21 finished on turmeric, no significant side effects. Small, all had fatty liver, no liver
+tests: used for stomach upset only, never for liver safety. The trial and Europe split the 3 g; the
+drink gives it at once, and the page now says so.
+
+**User rule for the remaining items:** the studies behind an amount should fit a general reader, not
+people whose condition causes the same symptoms.
+
+**Read and left out:**
+- Van Dau 1998, *Phytomedicine* 5(1):29-34, 6 g a day for 8 weeks in people with duodenal ulcers
+  (user-supplied PDF). Burning 15 on turmeric vs 8 on dummy; any side effect 20 vs 12, not
+  statistically different; liver tests no different; no healing benefit; powder listed at only 0.3%
+  curcumin. Left out because ulcers cause burning themselves.
+- Karger liver case, homemade turmeric and pepper drinks (about 5 months, amounts unknown): the user
+  found one case weak beside official guidance.
+- Nieman 2012, 2.8 g a day, 62 overweight women, 4 weeks: summary only seen, full article not obtained.
+- Tang 2008, turmeric and urinary oxalate (kidney stones): abstract only, not read.
+- No trial of plain powder above 3 g every day in generally well people was found in the searches run
+  [checked: 2026-12-30].
+
+**Page error fixed:** the old liver caution said the 57-year-old took curcumin; Source 262 lists the
+product only as turmeric. The case is no longer in the caution.
+
+**Open:** the "Up to 3 months" tag is on the amounts row only. The "How long to take them" table and
+the shopping list do not carry it yet [checked: 2026-12-30].
