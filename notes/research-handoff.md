@@ -2471,3 +2471,70 @@ half"). **285 and 290 need nothing — the list of eight is stale for 285.**
 **FOUND IN PASSING — a dose for Source 206, a worklist item.** Chasing 204's sister papers
 turned up the sheep study's own abstract: fed for 8 days, **"containing each 60 g coconut
 and onion extract"**. **Not applied; 206 was not in scope.** Worth taking next.
+
+## Published 2026-12-30 — merge `f33fe61` (eighth publish)
+
+`main`: `4b9d68f` → `4cc66f7` → **`f33fe61`** (merge of `new-additions` at `93b46bf`).
+**Three source corrections and the lowered baseline.** Thin worklist **14**.
+
+**What went live:**
+- **Source 165** (peppermint, *Trichinella*) — the unsupported "the paper does not state
+  how it was given" replaced with a gap the page can actually stand behind.
+- **Source 167** (peppermint, *Schistosoma*) — **the 100 mg/kg daily dose and the
+  praziquantel 500 mg/kg arm**, both obtainable from the abstract all along.
+- **Source 202** (cineole, *Giardia*) — the card reported no result at all; it now says the
+  mouse benefit is reported **mainly for the combination with metronidazole**, with no cyst
+  result for cineole alone.
+- `check-thin-findings.py` **BASELINE 17 → 14**.
+
+**Why these were published rather than batched further:** all three were corrections to
+claims the live page was making and we knew to be wrong — 167 was telling readers no dose
+existed while its abstract states one, and 202 left a reader to infer that cineole worked
+alone. **A correction to a live error is not a feature that can wait for a bigger batch.**
+
+**Version 1 untouched**, by the same in-merge restore established at `4cc66f7`:
+`merge --no-ff --no-commit`, `git checkout <main tip> -- index.html large-text.html`,
+staged guard against `9cb3119`, then commit. **Verified three ways again** (staged guard,
+`9cb3119..f33fe61` diff over both files, `check-live-pages.sh` after the push).
+
+**Artifacts updated in the same pass**, which clears the OUTSTANDING note:
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798596348-0ae2` | **`1798622737-9448`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798596354-9baf` | **`1798622745-a05f`** |
+
+Both were still on the versions recorded for the previous publish, so nothing written by
+anyone else was overwritten; fragments rebuilt on a clean tree with **no git diff**, and
+**zero** `<!doctype>`/`<html>` tags before upload.
+
+**Nothing unpublished. Everything in sync.**
+
+### Next, in the order the evidence favours
+
+1. **Source 206's dose is in hand** — the sheep abstract says the feed contained **"each
+   60 g coconut and onion extract"** over 8 days. **A worklist item that needs no new
+   hunt.**
+2. **Source 204 and 218** — 204's abstract is read and confirms the page, so only the
+   overclaim needs removing; 218 can take **62.41 ± 8.48% at 0.5% AC** in place of
+   "over half".
+3. **Source 202's aggregator link** (`read.qxmd.com` → doi 10.1016/j.actatropica.2024.107201).
+4. **Source 192** — **primary confirmed unreachable 2026-12-30**: the journal page carries
+   no abstract and the PDF is **robots-disallowed**. Records contradict each other over
+   whether it was ever read in full. **The card's route claim cannot be supported either
+   way and should be reworded.**
+
+### Onion and coconut: raised by the user 2026-12-30, NOT acted on
+
+The user observed the results look strong, and they do — all cestodes cleared from mice
+and rats, the three-farm sheep result with weight gain, coconut fluid clearing
+*T. taeniaeformis* from naturally infected cats. **The card's existing refusal still
+holds** (PEG/PC solvent extract that cannot be bought, kitchen onion with coconut oil
+untested, no human studies, no safety data), and the liver-fluke failure inside the animal
+while dying in the dish is **the same reach failure as cinnamon against *Ascaris***.
+
+**One caveat the card does NOT yet carry: these are substantially one research group.**
+Klimpel, Abdel-Ghaffar, Al-Rasheid, Aksu, Fischer, Strassen and Mehlhorn recur across the
+papers, at **consecutive page ranges in the same 2011 Parasitol Res issue** (108(4):1041–6
+and 1047–54). **A cluster from one lab, not independent replication.** Worth adding to the
+card as a candidate change, alongside the 60 g dose.
