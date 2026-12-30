@@ -2538,3 +2538,54 @@ Klimpel, Abdel-Ghaffar, Al-Rasheid, Aksu, Fischer, Strassen and Mehlhorn recur a
 papers, at **consecutive page ranges in the same 2011 Parasitol Res issue** (108(4):1041–6
 and 1047–54). **A cluster from one lab, not independent replication.** Worth adding to the
 card as a candidate change, alongside the 60 g dose.
+
+## 2026-12-30 — Source 206 gains the 60 g figure, with its basis stated as unknown
+
+**Approved and applied on `new-additions`, NOT published.** Card only, plus the baseline.
+No source added, no chip moved, no entry touched. Bucket C: **14 → 13**, baseline lowered
+to match.
+
+**Read at the publisher [primary-abstract]** — Parasitol Res 2011;108(4):1041–6,
+doi 10.1007/s00436-010-2169-3 (Springer):
+
+- **"containing each 60 g coconut and onion extract"** — 60 g of each.
+- **The basis is NOT stated.** The abstract does not say per animal, per day, or per batch,
+  and **nowhere says per animal per day.**
+- Mixed with **milk powder and/or PEG with propylene carbonate**. **8 days. Three farms.
+  Number of sheep not given.** Worm stages gone from feces, still absent at 9 and 20 days;
+  all treated animals gained considerably more weight.
+
+**This only half-closes the worklist item, and the card says so.** A dose with no
+denominator cannot be set against a human amount, which is the whole purpose of the
+worklist. **The card now carries the figure AND states that the basis is unknown**, rather
+than presenting 60 g as if it could be scaled. **Do not let the bucket count imply this one
+is finished.**
+
+**Confirmed at the primary rather than taken from the snippet that surfaced it.** The
+figure had appeared in a PubMed search summary on 2026-12-30; the publisher's own abstract
+was opened before anything was written. **The snippet was right, and would still have been
+the wrong thing to cite.**
+
+### NEW WORK ITEM — five sources cite index services, not publishers
+
+Rule 1 forbids citing a landing page that lists other papers beside the one meant.
+**Confirmed by reading the entries 2026-12-30:**
+
+| Source | Points at | Publisher available |
+|---|---|---|
+| **202** | `read.qxmd.com` | doi 10.1016/j.actatropica.2024.107201 |
+| **204** | `sindex.sdl.edu.sa` | Parasitol Res 2011;108(4), Abdel-Ghaffar et al. |
+| **205** | `agris.fao.org` | Parasitol Res 2011;108(4):1047–54, doi 10.1007/s00436-010-2168-4 |
+| **210, 216** | already on the backlog | not re-checked |
+
+**206 itself points at PubMed, which is fine** — a national index of its own records, not a
+page displaying other people's abstracts. **Repointing 202, 204 and 205 changes no text a
+reader sees** and the publisher pages for 202 and 205 were both opened this session.
+**Offered to the user; not done.**
+
+**Still open from the eight:** 204 (overclaim to remove), 218 (62.41 ± 8.48% at 0.5% AC
+available), 192 (primary unreachable, records contradictory). **Source 205 is also still
+in bucket C** and its own abstract may hold a dose, as 206's did.
+
+**OUTSTANDING: one page change unpublished; artifacts in sync with `f33fe61`, not with
+this.**
