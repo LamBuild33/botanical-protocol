@@ -23,9 +23,9 @@ Exit:  0 at or below baseline, 1 above it.
 """
 import re, sys, html
 
-BASELINE = 13        # measured 2026-12-24 at 17. Both steps down came on 2026-12-30:
-                     # to 14 when Source 165 was given its stated gap, then to 13 when
-                     # Source 206 gained the 60 g figure from the sheep abstract.
+BASELINE = 12        # measured 2026-12-24 at 17. Three steps down on 2026-12-30: to 14
+                     # when Source 165 was given its stated gap, to 13 when Source 206
+                     # gained the 60 g figure, to 12 when Source 205 stated its own gap.
                      # Lower it as the list is worked down; never raise it
 FILE = sys.argv[1] if len(sys.argv) > 1 else 'src/protocol-v2.html'
 GERM = {'Parasites', 'Bacteria', 'Viruses', 'Biofilm', 'Biofilms', 'Fungi'}

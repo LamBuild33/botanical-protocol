@@ -2589,3 +2589,44 @@ in bucket C** and its own abstract may hold a dose, as 206's did.
 
 **OUTSTANDING: one page change unpublished; artifacts in sync with `f33fe61`, not with
 this.**
+
+## 2026-12-30 — Source 205 states its gap; a wrong "correction" was nearly made first
+
+**Approved and applied on `new-additions`, NOT published.** Card only, plus the baseline.
+Bucket C: **13 → 12**.
+
+**Read at the abstract [abstract]** — Klimpel et al. (2011), *Parasitol Res*
+108(4):1047–54, doi 10.1007/s00436-010-2168-4. Springer's own page returned a client
+error; the abstract text was read through AGRIS and PubMed indexing.
+
+### The page was right and this session nearly broke it
+
+An index snippet reading **"best results were obtained in vivo and in vitro with PEG/PC
+extracts of the onion followed by the aqueous extract of coconut"** looked like evidence
+that the whipworm result came from **onion alone**, not the mixture the card credits.
+**Reading on settled it the other way:** "The complete elimination of worms in the in vivo
+experiments with T. muris was obtained when infected mice were treated with a **1:1
+mixture** of extracts of coconut and onion… and fed daily." The onion ranking is among
+**single** extracts; **only the mixture cleared them.**
+
+- **The card was accurate. Editing on the strength of the first snippet would have
+  introduced an error into a correct card.** Fifth time the page has beaten the record.
+- **A truncated snippet is not a short abstract.** Both AGRIS and PubMed cut mid-sentence
+  at exactly the clause that reverses the meaning. **Read to the end of the sentence.**
+
+### What 205 could and could not gain
+
+- **No amount exists to recover.** The abstract gives the extraction method, the 1:1 ratio,
+  daily feeding and the duration — **no quantity for the mice.**
+- **The route was never missing:** "fed" states it. No overclaim to remove.
+- **The 6 ml coconut-fluid figure belongs to a different arm** — a naturally infected cat
+  over 5 days, not the mouse whipworm experiment. **It does not transfer and was not used.**
+
+**Added instead:** that onion alone ranked best of the single extracts but did not clear
+the worms, which is the one real argument the combination has, plus "The summary gives no
+amount." **Rule 10's second limb.**
+
+**Source 205 still points at `agris.fao.org`** — on the repointing list with 202 and 204.
+
+**OUTSTANDING: two page changes unpublished** (206, 205); artifacts in sync with
+`f33fe61` only.
