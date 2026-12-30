@@ -3498,3 +3498,13 @@ trouble.**
 
 **A pharmacist reading the wormwood label is the step none of this substitutes for**, and it
 is the only route to input 3.
+
+### Published 2026-12-30 — `main` `bb1e4d5` → `d5374f6`
+
+Sage's shared-thujone-limit note is now live. Version 1 restored from `bb1e4d5` inside the
+merge and **verified three ways: the staged guard against `9cb3119`, a post-push diff, and
+`check-live-pages.sh`.** All 13 checks pass.
+
+Both artifacts updated from the fragments: tabs `1798666664-6239`, large text
+`1798666672-7895`. **Nothing outstanding on the branch; `new-additions` and `main` agree on
+every page file.**
