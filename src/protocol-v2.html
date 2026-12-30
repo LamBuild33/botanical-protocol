@@ -348,7 +348,7 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
       <li><strong>Probiotics (S. boulardii):</strong> skip it if you have a weak immune system, a central line (a tube into a vein), or a serious illness. Swallow the capsules whole, and don't open them near anyone who is seriously ill, since the yeast can spread through the air. <span class="cite">Sources 119, 120, 121, 127</span></li>
       <li><strong>Papaya seeds:</strong> not in pregnancy (seed extract caused miscarriage in rats). Men trying to conceive should skip them (in animals, daily seed extract stopped sperm production after about 2 to 3 months, and it recovered after stopping). Not for young children without a doctor. <span class="cite">Sources 137, 138</span></li>
       <li><strong>Peppermint oil:</strong> use only food-grade oil, and only the drops listed, since it is very strong and high amounts can be toxic. Capsules are coated to protect the stomach; loose oil in the drink is more likely to cause heartburn, and the ginger can add to that. Skip it if you have gallbladder disease, a hiatal hernia, or bad reflux. Europe&rsquo;s medicines agency also rules out peppermint oil capsules for people with liver disease, bile duct problems or a lack of stomach acid. Not in pregnancy, and never for young children. <span class="cite">Sources 162, 163, 164, 317</span></li>
-      <li><strong>Garlic:</strong> Europe&rsquo;s medicines agency says to stop it for 7 days before surgery because of bleeding risk, and to be careful with blood thinners. Do not take it with the HIV medicines saquinavir or ritonavir, since it can weaken the treatment. <span class="cite">Sources 265, 322</span></li>
+      <li><strong>Garlic:</strong> Europe&rsquo;s medicines agency says to stop it for 7 days before surgery because of bleeding risk, and to be careful with blood thinners. Do not take it with the HIV medicines saquinavir or ritonavir, since it can weaken the treatment. <span class="cite">Source 322</span></li>
       <li><strong>Pomegranate peel:</strong> use the fruit peel only, never the root or stem bark, which contain stronger compounds that can harm nerves. The NIH's herbal agency says large amounts of the peel may not be safe, and pomegranate may change how the liver handles some medicines. Wash the peel well first. <span class="cite">Sources 152, 153</span></li>
     </ul>
     <h3>Medicines and blood thinners</h3>
@@ -1106,7 +1106,7 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
         <div class="lim">No limit set for food garlic.</div>
         
         <p class="note">Garlic supplements may increase bleeding risk.</p>
-        <a class="src" href="#sources" onclick="var d=document.getElementById('sources');d.open=true;d.scrollIntoView({behavior:'smooth'});return false;">Source 12</a></div></div><div class="lgrp">Right after the drink</div><div class="row">
+        <a class="src" href="#sources" onclick="var d=document.getElementById('sources');d.open=true;d.scrollIntoView({behavior:'smooth'});return false;">Source 12, 265</a></div></div><div class="lgrp">Right after the drink</div><div class="row">
       <div class="left">
         <div class="name">Berberine <span class="tag">Up to 3 months</span></div>
         <div class="compound">Checked as: Berberine</div>
@@ -1761,7 +1761,7 @@ a.src, .rlist a.src { display: inline-block; padding: 8px 6px; margin: -8px -6px
       }
       case "garlic":
         return { status: "food", label: "Food amount", est: `${fmt(amt)} clove${amt === 1 ? "" : "s"}`,
-          limit: `No limit set for food garlic.`, note: `Garlic supplements may increase bleeding risk.`, src: "12" };
+          limit: `No limit set for food garlic.`, note: `Garlic supplements may increase bleeding risk.`, src: "12, 265" };
       case "coconut": {
         const olive = $("#oiltype").value === "olive";
         return { status: "food", label: "Food amount", est: `${fmt(amt)} tbsp ${olive ? "olive oil" : "coconut oil"}`,

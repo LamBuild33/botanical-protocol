@@ -3744,3 +3744,11 @@ A sentence, not a new finding, so no chip was added and the counts stay 77/92/74
 
 **OUTSTANDING: one page change unpublished.** Ledger 32/322. **The three heartburn items in the
 cup are done.** Still parked: the Ceylon cinnamon citation to Source 290.
+
+### Same day — Source 265 moved out of the garlic caution
+
+**The user asked whether it was relevant there. It was not.** It had been placed there mainly to
+satisfy the every-source-cited check. A tablet study with no placebo arm beside an EMA warning
+made weak evidence look like support for it. The caution now cites Source 322 alone; 265 is cited
+in the calculator's note about garlic *supplements*, which is what it tested. **Cite a source where
+it bears on the claim, not where the check needs it.**
