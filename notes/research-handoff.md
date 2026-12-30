@@ -3812,3 +3812,18 @@ the shopping list do not carry it yet [checked: 2026-12-30].
 
 Closes the "Open" item above: "Up to 3 months" is now also in "How long to take them"
 (Sources 14, 326) and the shopping list. Still not published.
+
+## Published 2026-12-30 — merge `ff368f9`
+
+`main`: `055e78d` → **`ff368f9`** (merge of `new-additions` at `8208f0e`). **Turmeric.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording in
+the turmeric sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798670820-0a9f` | **`1798673153-d4fc`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798670821-f1c8` | **`1798673154-6964`** |
+
+**No page change is unpublished.** Drink review: 4 of 14 done (peppermint oil, ginger, garlic,
+turmeric). **Left:** black pepper (suggested next), clove, Ceylon cinnamon, sage, thyme, fennel,
+lecithin, olive/coconut oil, black seed oil, olive leaf.
