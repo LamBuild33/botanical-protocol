@@ -18,7 +18,7 @@ source	url	opened	date	how	note
 10	https://www.BFR.bund.de/cm/349/too-hot-isnt-healthy-foods-with-very-high-capsaicin-concentrations-can-damage-health.pdf	unknown			
 11	https://food.ec.europa.eu/system/files/2020-12/sci-com_scf_out120_en.pdf	unknown			
 12	https://www.nccih.nih.gov/health/garlic	unknown			
-13	https://www.ncbi.nlm.nih.gov/sites/books/NBK565886/	unknown			
+13	https://www.ncbi.nlm.nih.gov/sites/books/NBK565886/	fulltext	2026-12-30	publisher	StatPearls; no heartburn threshold near 2 g, names more than 6 g; 4 g attributed to FDA
 14	https://www.nccih.nih.gov/health/turmeric	unknown			
 15	https://pubmed.ncbi.nlm.nih.gov/7784468/	unknown			
 16	https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels	unknown			
@@ -34,7 +34,7 @@ source	url	opened	date	how	note
 26	https://fdc.nal.usda.gov/	fulltext	2026-12-29	user	USDA FoodData Central measures table, read by the user in a browser: 1 tsp 3 g, 1 tbsp 9.4 g, n=20 each
 27	https://www.law.cornell.edu/cfr/text/21/part-184/subpart-B	unknown			
 28	https://onlinelibrary.wiley.com/doi/abs/10.1002/ptr.4944	unknown			
-29	https://cot.food.gov.uk/sites/default/files/2025-05/Statement%20on%20Ginger%20in%20the%20Maternal%20Diet_Final%20SO%20ACCV.pdf	unknown			
+29	https://cot.food.gov.uk/sites/default/files/2025-05/Statement%20on%20Ginger%20in%20the%20Maternal%20Diet_Final%20SO%20ACCV.pdf	fulltext	2026-12-30	publisher	COT statement PDF; para 39: 25.4% ginger vs 23.8% vitamin B6, effects lumped; no dose tied to heartburn; "well tolerated" not found
 30	https://www.bfr.bund.de/cm/349/high-capsaicin-levels-can-harbour-health-risks.pdf	unknown			
 31	https://mobil.bfr.bund.de/cm/349/curcumin-in-food-supplements-acceptable-daily-intake-may-be-exceeded.pdf	unknown			
 32	https://pubmed.ncbi.nlm.nih.gov/1096596/	unknown			
@@ -323,3 +323,6 @@ source	url	opened	date	how	note
 315	https://pmc.ncbi.nlm.nih.gov/articles/PMC12665296/	unknown			
 316	https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-artemisia-absinthium-l-herba-revision-1_en.pdf	unknown			
 317	https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-mentha-x-piperita-l-aetheroleum-revision-1_en.pdf	fulltext	2026-12-30	publisher	EMA final monograph rev 1; coated capsules, lozenges, spray only; drops not mentioned; contraindicated in liver disease, cholangitis, achlorhydria, gallstones, other biliary disorders
+318	https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf	fulltext	2026-12-30	publisher	EMA final monograph rev 1, adopted 7 May 2025; 0.18-1 g 3x daily; heartburn common
+319	https://pubmed.ncbi.nlm.nih.gov/37690779/	summary	2026-12-30	search-result	abstract seen in search results (PubMed, QUT repository, publisher); full text not reachable; mild events not stated
+320	https://pmc.ncbi.nlm.nih.gov/articles/PMC9170469	fulltext	2026-12-30	pubmed	umbrella review; OA withdrawals RR 2.33 (1.04-5.22) at 0.5-1 g/d; not indicated for reflux-prone

@@ -3641,3 +3641,43 @@ and verified three ways: staged guard against `9cb3119`, the same diff on the co
 | Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798666672-7895` | **`1798668250-e83f`** |
 
 **No page change is unpublished.** Drink review: 1 of 14 done. **Next: ginger.**
+
+## 2026-12-30 — Ginger done (2 of 14): amount unchanged at 1/2 tsp, two false claims removed
+
+**Approved and applied on `new-additions`, NOT published.** Amounts row, calculator, the
+"What you might feel" row, Source 29's entry, and new Sources 318-320.
+
+**Two claims the page made were not in the source they cited.** Both date from the page's
+first version (`02d673d`, 2026-10-20), so version 1 carries them too and stays as it is.
+- *"Heartburn became more common around 2 g a day"*, cited to Source 29. **The COT statement
+  ties heartburn to no amount** [checked: 2026-12-30]. StatPearls (Source 13) names more than
+  6 g. Likely misread from Chittumma 2007 (1.95 g a day); that is a guess, no record says so.
+- *"About 1 in 4 had minor effects at 1.95 g"* omitted the comparator: **25.4% on ginger,
+  23.8% on vitamin B6** (p = 0.795), and lumped sedation, heartburn and arrhythmia.
+- **The page was wrong here, not the notes.** The usual "default to the page" rule did not
+  hold; only opening the source found it.
+
+**What the amount rests on now:** Source 319 (healthy adults, 1.2 g a day, 14 days, 51
+people) [abstract], because it is closest to 1/2 tsp and had a dummy-pill group. Source 318
+(EMA monograph, May 2025) [primary] for the common-effects rate. Source 320 (umbrella review)
+[primary] for the arthritis withdrawals and the reflux caution.
+
+**Read and deliberately NOT on the page** [checked: 2026-12-30]:
+- PMC12137165: 1,080 mg a day, 47 people with indigestion, heartburn in 6 (12.8%), no
+  comparison group [primary]. The user's call: a note, not the base.
+- PMC3995184, pooled pregnancy trials: heartburn RR 5.03 against placebo, CI 0.89-28.61, not
+  significant, 1 to 2.5 g a day [primary].
+- PubMed 20420113: 1 g powder in 14 healthy men, more valve relaxation on swallowing, resting
+  pressure unchanged [abstract].
+
+**The user does not want items cross-referenced in each other's rows.** Ginger's row is about
+ginger only. Combined stomach effects are a separate question, for after the 14 items.
+
+### NEW WORK ITEM — a likely wrong citation on the Ceylon cinnamon card, NOT touched
+The *Giardia* finding says ginger beat cinnamon against *Cryptosporidium* and cites **Source
+290, a ginger / ginseng / sage study.** `notes/cinnamon-audit.md` line 81 describes the
+intended one (90 mice, 14 vs 19). **Check whether that study is in the list at all.** The
+target check cannot see this: link and number agree with each other.
+
+**OUTSTANDING: one page change unpublished.** Ledger 27/320. **Next in the drink: garlic,
+the last heartburn item in the cup.**
