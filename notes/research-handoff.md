@@ -2025,3 +2025,68 @@ The commit carrying this card was **refused** by `verify.sh && git commit` becau
 absence claims in the notes lacked check dates. Before rule 17 that chain ran the check
 beside the commit and pushed anyway — which is how CI went red on 2026-12-24. This time
 nothing reached the branch until the notes were fixed.
+
+---
+
+# START HERE — next session, 2026-12-29
+
+**Two tasks, in this order. The first is a decision, not research.**
+
+## 1. The title and subtitle — decide, do not rewrite unasked
+
+Current, identical in both versions:
+
+- **Title / `<title>`:** Botanical Protocol
+- **Subtitle:** "A daily herbal routine: a spiced drink, supplements, and foods studied
+  for fighting germs, calming inflammation, and supporting blood sugar and metabolism"
+- Then a how-it-works line, then the education-only disclaimer.
+
+**The user wants to decide whether to keep them as they are.** Put the exact text in
+front of them first. Points worth raising, none of them a recommendation:
+
+- The subtitle says **"studied for"**, which is accurate and does not claim the routine
+  works. Any rewrite must keep that distinction.
+- It names **four aims** — germs, inflammation, blood sugar, metabolism — while the
+  research section is organised around **five germ targets**. Worth asking whether the
+  subtitle should match that framing or stay broader.
+- Scope changed in December: targets anywhere in the body, items taken by mouth as pill
+  or powder. The subtitle does not mention where in the body, which is now consistent.
+- Version 1 shares the title. **`main`'s version 1 must not be touched**, so if the
+  title changes, it changes in v2 only and the two pages diverge. Flag that before,
+  not after.
+
+## 2. The dosages, again
+
+Where the amounts stand after the 24 and 29 December work:
+
+- **Item 16 is closed.** Every one of the ten kitchen items now either states what is in
+  the cup or says why no figure is possible. See
+  `notes/item16-pepper-clove-turmeric.md` and `notes/item16-ginger-cinnamon-oregano.md`.
+- **Anchored with a figure:** turmeric (94 mg curcumin/tsp), clove (49–77 mg eugenol per
+  ¼ tsp), black pepper (46 mg piperine per ½ tsp, with its BfR comparison labelled an
+  inference on the user's ruling), oregano oil (165 mg carvacrol per 2 softgels),
+  garlic (5–18 mg allicin per clove), sage (2.5 mg thujone per ⅛ tsp).
+- **Established as un-anchorable:** ginger (no limit, gingerol varies more than
+  tenfold), Ceylon cinnamon (no current cinnamaldehyde ADI — 1.25 is a superseded 1967
+  conditional figure, 0.7 was temporary and lapsed).
+- **Carriers, nothing to anchor:** lecithin and the oil. The page already says so.
+
+**Known soft spots in the amounts, all unresolved and all the user's call:**
+
+1. **The calculator's two unsourced constants.** It assumes **5% curcumin** where
+   Source 2 measures 3.14%, and **15% eugenol** where Source 25 gives 9.4–14.7%. Both
+   are deliberate over-estimates and the page now says so, but neither 5% nor 15%
+   appears in any source. **Lowering them would RAISE both maximums** — a
+   safety-relevant change, not to be made without the user.
+2. **The page-level sentence in "Where these amounts come from"** still groups all ten
+   spices as "ordinary food amounts … not worked out from the studies". Four of them
+   are now capped by a regulator limit, so that sentence is incomplete.
+3. **Thyme makes two comparisons the page cannot support** — "far higher than the
+   thymol in ¾ tsp of thyme" and "cannot be set against your ¾ tsp" — with **no
+   thymol-per-gram figure anywhere on the page**, which elsewhere it says varies widely.
+4. **USDA grams per teaspoon were never opened at the primary.** `fdc.nal.usda.gov` is
+   a JavaScript app and `api.nal.usda.gov` refused the request; the figures came from
+   mirrors that agree and match the calculator. Flagged, not asserted.
+
+**Do not** move cards between evidence groups, upgrade any of the four deliberate
+inferences, or touch version 1.
