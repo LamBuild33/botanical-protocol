@@ -167,9 +167,9 @@ source	url	opened	date	how	note
 159	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10011320/	unknown			
 160	https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/s12906-016-1207-9.pdf	unknown			
 161	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9055998/	unknown			
-162	https://www.nccih.nih.gov/health/peppermint-oil	unknown			
+162	https://www.nccih.nih.gov/health/peppermint-oil	fulltext	2026-12-30	publisher	NCCIH page; heartburn, nausea, abdominal pain, dry mouth; no dose figures
 163	https://drugs.com/food-interactions/peppermint-oil.html	unknown			
-164	https://www.aafp.org/pubs/afp/issues/2007/0401/p1027.html	unknown			
+164	https://www.aafp.org/pubs/afp/issues/2007/0401/p1027.html	fulltext	2026-12-30	publisher	AAFP article; 0.2-0.4 mL 3x daily coated; no loose-oil dose given
 165	https://pubmed.ncbi.nlm.nih.gov/41352258/	summary	2026-12-30	publisher	ScienceDirect abstract; in vitro 2.5/5/10%, no in vivo dose, route or figures
 166	https://digibug.ugr.es/bibtex/handle/10481/101476	unknown			
 167	https://pubmed.ncbi.nlm.nih.gov/24767421/	summary	2026-12-30	repository	publisher abstract via UNESP; 100 mg/kg daily, praziquantel 500 mg/kg, route not stated
@@ -262,7 +262,7 @@ source	url	opened	date	how	note
 254	https://link.springer.com/article/10.1007/s11418-013-0773-0	unknown			
 255	https://www.mdpi.com/1420-3049/24/7/1364	unknown			
 256	https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-cucurbita-pepo-l-semen_en.pdf	unknown			
-257	https://www.drugs.com/npp/peppermint.html	unknown			
+257	https://www.drugs.com/npp/peppermint.html	fulltext	2026-12-30	publisher	Drugs.com monograph; Nee 2021 180 mg 3x daily, reflux 26.1% vs 11.5%; no loose-oil dose given
 258	https://link.springer.com/article/10.1007/BF02936952	unknown			
 259	https://pmc.ncbi.nlm.nih.gov/articles/PMC2631561/	unknown			
 260	https://www.thieme-connect.com/products/ejournals/pdf/10.1055/a-1497-6241.pdf	unknown			
@@ -317,8 +317,9 @@ source	url	opened	date	how	note
 309	https://eprints.whiterose.ac.uk/id/eprint/190294/3/APT-1040-2022R1%20CLEAN.pdf	unknown			
 310	https://www.mdpi.com/2227-9059/14/12/3000	unknown			
 311	https://scijournals.onlinelibrary.wiley.com/doi/abs/10.1002/jsfa.3358	unknown			
-312	https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-mentha-x-piperita-l-folium-and-aetheroleum-revision-1_en.pdf	unknown			
+312	https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-mentha-x-piperita-l-folium-and-aetheroleum-revision-1_en.pdf	summary	2026-12-30	publisher	PART-READ: first 200,000 of 259,330 characters; market table lists Germany 100% oil 3-4 drops 2-3x daily (since 1978 and 1982), Hungary 6-12 drops daily; warnings and final posology section not reached
 313	https://lpi.oregonstate.edu/mic/food-beverages/garlic	unknown			
 314	https://pubmed.ncbi.nlm.nih.gov/28606189/	unknown			
 315	https://pmc.ncbi.nlm.nih.gov/articles/PMC12665296/	unknown			
 316	https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-artemisia-absinthium-l-herba-revision-1_en.pdf	unknown			
+317	https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-mentha-x-piperita-l-aetheroleum-revision-1_en.pdf	fulltext	2026-12-30	publisher	EMA final monograph rev 1; coated capsules, lozenges, spray only; drops not mentioned; contraindicated in liver disease, cholangitis, achlorhydria, gallstones, other biliary disorders
