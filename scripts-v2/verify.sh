@@ -47,6 +47,7 @@ run "source and built page agree" bash -c '
 say ""; say "=== records ==="
 run "version 1 untouched on origin/main" bash scripts-v2/check-live-pages.sh
 run "notes hygiene" bash scripts-v2/check-notes.sh
+run "page and source ledger agree" python3 scripts-v2/check-source-ledger.py
 
 echo ""
 if [ $FAILED -eq 0 ]; then echo "ALL CHECKS PASS"; else echo "SOMETHING FAILED — do not commit"; fi

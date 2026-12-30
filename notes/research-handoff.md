@@ -3089,3 +3089,73 @@ a card** — so the swap shortened text in both zones. **Arithmetic closed to th
 
 **OUTSTANDING: two page changes unpublished (the 204/210 entries, and this); artifacts in
 sync with `d7ebe87` only.**
+
+## Published 2026-12-30 — merge `5c1cd62` (twelfth publish)
+
+`main`: `33dcb61` → `d7ebe87` → **`5c1cd62`** (merge of `new-additions` at `7ea699b`).
+**204 repointed to PubMed 21107861; 210's entry states what cannot be checked.**
+Citation-hosts **1**. Version 1 untouched, verified three ways.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798628597-1e36` | **`1798630027-12f2`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798628606-566d` | **`1798630034-df5e`** |
+
+**Nothing unpublished. Everything in sync.** Baselines: thin **12**, paper-claims **0**,
+citation-hosts **1**.
+
+## 2026-12-30 — THE SOURCE LEDGER: `notes/source-ledger.tsv` + `check-source-ledger.py`
+
+**Approved by the user. Notes and tooling only; no page file touched.** The battery is now
+**thirteen checks**, three of them written today.
+
+**`notes/source-ledger.tsv` — 316 rows, one per source:**
+`source | url | opened | date | how | note`
+
+- **`opened`**: `fulltext` | `summary` | `none` | **`unknown`**
+- **`how`**: `publisher` | `pubmed` | `repository` | `catalogue` | `index-record` |
+  `search-result` | `user`
+- **`search-result` is deliberately weaker than `publisher`**: the text was seen inside a
+  search result and the document itself was never fetched. **Today's work used both, and
+  the difference matters.**
+
+**300 of 316 rows say `unknown`, and that is the point.** Only the **16** this session
+opened itself are filled. **Backfilling the rest from memory would invent verification
+history**, which `check-notes.sh` already forbids. **The coverage figure is a trend, never
+a failure — it can only improve by opening documents.**
+
+Filled: **26** (USDA, by the user), **107, 108** (EMA), **112** (Frontiers full text),
+**165, 167, 202, 204, 205, 206** (abstracts at publisher, repository, catalogue or index),
+**192** (`none` — the journal's own web page holds no abstract and its PDF is
+robots-disallowed [checked: 2026-12-30]), and
+**121, 130, 190, 194, 218** (`search-result`, the weaker grade).
+
+### Rule 2 is the load-bearing one
+
+**The ledger's URL must be byte-identical to the page's.** So **repointing a link now
+requires updating the ledger, and editing the ledger requires the page to match.** Neither
+can drift quietly — **which is exactly how "three sources sit on aggregator domains" stayed
+on the record while the real number was ten.**
+
+**Tested against the live page and three induced faults:**
+
+| Induced fault | Caught |
+|---|---|
+| ledger URL for 204 changed to a wrong address | **FAIL, both URLs printed** |
+| row 57 deleted | **FAIL, "on the page but not in the ledger: [57]"** |
+| `opened` set to `skimmed` | **FAIL, names the line and the allowed values** |
+
+### Why this was the measure worth building
+
+**Five times the page has been right and the notes wrong**, and each time the notes had no
+check that could have caught it. The page carries `verify.sh`, the gate, chip counts and
+citation checks; the records carried `check-notes.sh` alone, which **reads only `notes/*.md`
+and so could not see the page at all.** The ledger is the first thing that makes a record
+*about* a source falsifiable: **a claim that something was read now has a row, a date and a
+grade, and the URL it refers to cannot change underneath it.**
+
+**The ledger is a `.tsv` on purpose** — `check-notes.sh` scans only `notes/*.md`, so 316
+URLs do not distort its marker-coverage trend or trip its aggregator check on 210's link.
+
+**OUTSTANDING: this is unpublished.** Nothing a reader sees changed, so publishing is not
+urgent — but `verify.sh` now fails without the ledger, so the two must travel together.
