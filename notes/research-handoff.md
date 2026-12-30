@@ -3042,3 +3042,50 @@ for the user:** removing the card would move the evidence chip counts, so it is 
 drafting decision.
 
 **OUTSTANDING: one page change unpublished; artifacts in sync with `d7ebe87` only.**
+
+## 2026-12-30 — Source 204 WAS on PubMed all along; the sentence added hours earlier was false
+
+**Approved and applied on `new-additions`, NOT published.** Citation-hosts **2 → 1**.
+
+**PMID 21107861** [primary-record], doi 10.1007/s00436-010-2167-5, *Parasitol Res* 2011
+Apr;**108(4):979–84** — Abdel-Ghaffar, Semmler, Al-Rasheid, Strassen, Fischer, Aksu,
+Klimpel, Mehlhorn, Cairo University. **Confirmed twice**: the PubMed record itself and the
+Springer chapter's reference list, which gives the same pages and DOI. Source 204 now points
+there; **"(abstract only)" stays, because the full text still has not been read.**
+
+### The sentence written at 11:00 was false by 11:20, and was DELETED, not softened
+
+It read **"No publisher or index record was located"**. One existed, on PubMed, the whole
+time. **Two earlier searches used paraphrases of the title; the exact title in quotation
+marks found it as the first result.**
+
+- **Deleted outright, per the user's standing rule** — not reworded to "none was found",
+  not left with a hedge. The claim was wrong, so it is gone.
+- **Three "unreachable" verdicts have now been overturned in one day: 165, 167 and 204.**
+  **Every one was a search failure, not a source failure.** The honest form of the claim is
+  **"I did not find a record"**, never "no record exists" — and this session wrote the
+  stronger version even while documenting the same mistake in others.
+- **Method that worked, three times out of three: the exact title, in quotation marks.**
+  Paraphrases, author-plus-keyword and DOI-fragment searches all failed on this paper.
+
+### The gate flagged a zone the edit had not named, and it was right to
+
+`gate.py check sources` reported **cards -69 chars ** UNEXPECTED **.** The cause was not a
+stray edit: **Source 204's URL appears twice — in its entry AND in an inline citation inside
+a card** — so the swap shortened text in both zones. **Arithmetic closed to the character:**
+
+| Zone | Delta | Accounted for by |
+|---|---|---|
+| cards | **−69** | one URL occurrence (109 → 40 chars) |
+| sources | **−161** | one URL occurrence (−69) plus the deleted 92-char sentence |
+
+- **Checked rather than waved through.** A one-character discrepancy in the first estimate
+  turned out to be a miscount of the deleted sentence, not a mystery edit.
+- **Rule for future link work: name every zone a URL swap touches.** A source with an inline
+  citation touches `cards` as well as `sources`; one cited only in grouped form touches
+  `sources` alone.
+
+**Only Source 210 remains on the citation-host list — the one genuine dead end.**
+
+**OUTSTANDING: two page changes unpublished (the 204/210 entries, and this); artifacts in
+sync with `d7ebe87` only.**
