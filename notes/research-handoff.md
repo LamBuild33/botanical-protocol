@@ -2630,3 +2630,58 @@ amount." **Rule 10's second limb.**
 
 **OUTSTANDING: two page changes unpublished** (206, 205); artifacts in sync with
 `f33fe61` only.
+
+## 2026-12-30 — NEW CHECK: `check-paper-claims.py`, wired into `verify.sh`
+
+**Approved by the user as the highest-value preventive measure.** Tooling only; no page
+file touched. The battery is now **ten checks**.
+
+**What it catches: an admission of not reading sitting in the same block as a claim about
+what THE PAPER omits.** Not the phrasing — the pair. That distinction is the whole design:
+
+| Form | Verdict |
+|---|---|
+| "Only the summary could be read — the full paper is paywalled." | **fine**, admission alone |
+| "The summary gives no amount." | **fine**, claim scoped to what was read |
+| "The paper does not say why." (paper was read) | **fine**, no admission present |
+| "the full paper was not read, **and nothing in it states** how it was given" | **FAIL** |
+
+**A blunt ban on "the full paper is paywalled" would have been useless** — the page carries
+about sixteen such sentences and nearly all are the correct, honest form. Checking the
+pair is what lets the page keep saying the true thing while it stops saying the
+unsupported one.
+
+**Verified three ways before wiring in:**
+1. **Against the live page: exactly 2 hits, 192 and 204** — the two known remaining
+   defects, with replacement wording already drafted above. No false positives among the
+   legitimate paywall sentences.
+2. **Against the built page:** same result, so the check works either side of the build.
+3. **Regression against today's pre-fix wording** — 165's and 167's old sentences restored
+   in a scratch copy: **4 hits, and it FAILS.** **It would have caught both before they
+   went live.**
+4. A synthetic new violation also fails the battery, so the ratchet holds.
+
+**BASELINE = 2, and unlike `check-thin-findings.py` this baseline is NOT acceptable debt.**
+A thin finding is thin; these are wrong. **Lower it to 0 when 192 and 204 are reworded and
+keep it there.**
+
+### The other three measures proposed, NOT built
+
+The user approved the first only. Recorded so they are not lost:
+
+2. **Make "unreachable" name its routes.** "Paywalled, two attempts" was wrong twice today
+   because both attempts were PubMed. Require the form **unreachable via pubmed / doi /
+   repository**, listing what was actually tried. **And store the DOI for every source** —
+   most entries carry only a PubMed link, the one route that blocks automated reading.
+3. **Give the notes the checks the page has.** A machine-readable ledger, one row per
+   source: link, DOI, **what was actually opened** (nothing / summary / full text), date,
+   and what it is claimed to omit. A check then compares the page's claims against it.
+   **This is what would make rule 1 enforceable rather than aspirational, and it is the
+   reason the notes have lost to the page five times.**
+4. **Widen `check-thin-findings.py`** beyond Animal-chip germ findings; the same gap can sit
+   on any card.
+
+**Three habits this session earned, for the rules file:** assert the match count before
+every page edit (it caught Source 167); when the page and the notes disagree **the page
+wins** until proven otherwise (5–0); **read to the end of the sentence** — both indexes
+truncated at exactly the clause that reversed the meaning.

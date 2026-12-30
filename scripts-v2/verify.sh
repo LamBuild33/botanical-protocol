@@ -35,6 +35,7 @@ run "sources list: label matches, every entry closed" python3 scripts-v2/check-s
 run "every entry cited, all four citation forms" python3 scripts-v2/check-citations-complete.py
 run "each citation names the entry its link points at" python3 scripts-v2/check-citation-targets.py
 run "thin animal findings at or below baseline" python3 scripts-v2/check-thin-findings.py
+run "no claim about a paper the page admits it never opened" python3 scripts-v2/check-paper-claims.py
 run "no notes vocabulary visible to a reader" bash -c '
   c=$(grep -o "\[primary\]\|\[abstract\]\|\[aggregator\]\|\[secondary\]\|checked:" src/protocol-v2.html v2/index.html | wc -l)
   echo "leaks: $c"; [ "$c" = "0" ] || { echo "FAIL  notes vocabulary on the page"; exit 1; }'
