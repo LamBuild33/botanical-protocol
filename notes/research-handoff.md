@@ -2426,3 +2426,48 @@ university repository before repeating anything the page says about what they om
 
 **OUTSTANDING: artifacts stale** (tabs `1798596348-0ae2`, large `1798596354-9baf`);
 `main` still `4cc66f7`; two page changes unpublished.
+
+## 2026-12-30 — Source 202: the result was a partial negative, and the card reported nothing
+
+**Approved and applied on `new-additions`, NOT published.** Card and entry. No source
+added, no chip moved. Bucket C stays **14** (the card stated a gap before and still does).
+
+**Read at the abstract, via BVS/MEDLINE [abstract]** — Masoori et al. (2024), *Acta
+Tropica* 255:107201, doi 10.1016/j.actatropica.2024.107201:
+
+- **No mg/kg doses and no route, by any wording.** Only "various doses of ECT, mainly in
+  combination with MNZ for 7 days", with ECT also used "even for 14 days" in the toxicity
+  work.
+- **The cyst decrease is reported for cineole MAINLY IN COMBINATION with metronidazole,
+  and no cyst result is given for cineole alone.**
+- **In the dish, cineole alone needed 30.2 µg/mL against 8.5 µg/mL for the combination** —
+  roughly 3.5× weaker by itself.
+- **No in vivo figures at all**, only P < 0.001 and P < 0.05.
+
+**The card previously carried no result whatsoever** — "tested… alone and with
+metronidazole. Only the abstract was read." **A reader could only infer that cineole
+worked.** The honest reading is partly the opposite: the mouse benefit is reported for the
+pairing, not for cineole on its own. **An absent result is not a neutral absence when the
+study design makes the absence the finding.**
+
+**The 30.2 / 8.5 µg/mL figures were deliberately NOT added.** They are dish figures and
+the card is chipped Animal. **Same reasoning as Source 165 on 2026-12-30: dish numbers
+must not stand in for a missing animal dose.**
+
+### NEW WORK ITEM — Source 202 is cited on an aggregator domain
+
+Its link is **`read.qxmd.com`**, a reader app, not the publisher. **Rule 1 forbids citing
+an aggregator landing page.** The backlog named 210, 216 and 285-before-repointing as the
+aggregator-hosted citations; **202 belongs on that list and was missed.** The publisher is
+Elsevier, **doi 10.1016/j.actatropica.2024.107201**. Not repointed: the user approved a
+wording change, not a link change. **Offer it as its own small task.**
+
+**Still open from the eight:** 192 (primary genuinely unreachable — the journal page
+carries no abstract and the PDF is robots-disallowed; records contradict each other over
+whether it was ever read), 204 (abstract read, confirms the page, same overclaim to
+remove), 218 (abstract gives 62.41 ± 8.48% at 0.5% AC, sharper than the card's "over
+half"). **285 and 290 need nothing — the list of eight is stale for 285.**
+
+**FOUND IN PASSING — a dose for Source 206, a worklist item.** Chasing 204's sister papers
+turned up the sheep study's own abstract: fed for 8 days, **"containing each 60 g coconut
+and onion extract"**. **Not applied; 206 was not in scope.** Worth taking next.
