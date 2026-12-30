@@ -2884,3 +2884,97 @@ the exact shape of citation that let one study's abstract be read as another's o
 
 **OUTSTANDING: one page change unpublished** (the three repointings) plus this check;
 artifacts in sync with `849ec55` only.
+
+## Published 2026-12-30 — merge `33dcb61` (tenth publish)
+
+`main`: `f33fe61` → `849ec55` → **`33dcb61`** (merge of `new-additions` at `d965499`).
+**Three links repointed and the citation-host check.** Baselines: thin **12**, paper-claims
+**0**, citation-hosts **7**.
+
+**What went live:**
+- **202 → PubMed 38604329**, **205 → PubMed 21110041**, **216 → PMC1374100** (open access).
+  **Links only; no text a reader sees changed.** Each repointed in both places.
+- **`check-citation-hosts.py`**, wired into `verify.sh`. **Twelve checks now.**
+
+**Version 1 untouched**, same in-merge restore, verified three ways again.
+
+**Artifacts updated in the same pass:**
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798624655-5f87` | **`1798627979-fe1b`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798624661-2d0b` | **`1798627987-3288`** |
+
+Both still on the versions recorded for `849ec55`; fragments rebuilt on a clean tree with
+**no git diff** before upload.
+
+**Nothing unpublished. Everything in sync.**
+
+### Two checks written today, both for rules that already existed
+
+**Neither check found a new KIND of fault.** Rule 1 and rule 10's second limb were both
+already written down. **What was missing was enforcement**, and in both cases the drift was
+invisible precisely because the rule existed — somebody had written it, so everybody
+assumed it held.
+
+- `check-paper-claims.py` — **opened at 2, closed at 0 the same day.**
+- `check-citation-hosts.py` — **opened at 7, after a recorded backlog of "three".**
+
+**The lesson to carry: a rule without a check is a rule that has already drifted; you just
+have not measured it yet.** Both scripts took under an hour. **The remaining unmeasured
+rules are worth the same treatment** — the source ledger is the biggest.
+
+### Remaining work
+
+1. **Five flagged links probably repointable with a search each:** 121 (Scilit), 130
+   (QxMD), 190 and 194 (AGRIS), 218 (ScienceGate). **Then lower the host baseline.**
+2. **204 and 210 may have no publisher record reachable.** If so, say it in the entry or
+   stop carding them. **Never invent a URL.**
+3. **218's figure** — 62.41 ± 8.48% at 0.5% AC, in place of "over half".
+4. **216's figures** — charcoal 32.7 pg/ml against water 39.8, while terra fullonica and
+   kaolin did reduce endotoxaemia.
+5. **Extend `check-notes.sh`'s `AGG` list** — it still cannot see `scilit.com`, AGRIS, QxMD,
+   the Saudi Digital Library or ScienceGate.
+6. **The source ledger.** Still the one measure that would stop the notes losing to the
+   page a sixth time.
+7. **Thin worklist, 12** — and 206 still counts as closed on a figure with no denominator.
+
+## 2026-12-30 — Five more links repointed; citation-host baseline 7 → 2
+
+**Approved and applied on `new-additions`, NOT published.** Links only — **no text a reader
+sees changed.**
+
+| Source | Was | Now | Confirmed by |
+|---|---|---|---|
+| **121** | Scilit [aggregator] | `doi.org/10.1007/s100960050003` | *Eur J Clin Microbiol Infect Dis* 2000;19(1):16–20, Springer Nature |
+| **130** | QxMD reader | `pubmed.ncbi.nlm.nih.gov/18610553/` | PMID in the old URL, **confirmed against the PubMed record** — *Antivir Chem Chemother* 2008;19(1):7–13 |
+| **190** | AGRIS | `pubmed.ncbi.nlm.nih.gov/31557509/` | MEDLINE mdl-31557509, *J Ethnopharmacol* 248:112249 |
+| **194** | AGRIS | `pubmed.ncbi.nlm.nih.gov/32233667/` | abstract matched word for word; doi 10.1080/14786419.2020.1731738 |
+| **218** | ScienceGate | `doi.org/10.52494/bysj2389` | **two independent records agree** on doi, journal, 2023, 9(2):37–47 |
+
+**Only 204 and 210 remain, and both may have no publisher record reachable.**
+
+### The guard fired again, on a case nobody had anticipated
+
+**The first attempt aborted: Source 121's URL appears ONCE, not twice.** Every other source
+repointed today appeared in two places — its entry and its inline citation. **121 has no
+inline citation of its own: it is cited only in grouped form**, "Sources 119, 120, 121,
+127" and "Source 114, 119, 120, 121, 149", which are plain text and `#sources` anchors
+carrying no href.
+
+- **Nothing was written, because the assertion ran before the write.** Second attempt used
+  per-source counts and recorded what each was.
+- **This is the third time today a match-count assertion has prevented a silent error**
+  (Source 167's duplicate wording, the `BASELINE` line with no trailing period, and now
+  this). **Assert the count; never assume a source appears a fixed number of times.**
+- **Worth knowing for any future link work:** a source cited only inside a grouped citation
+  has exactly one href on the whole page.
+
+### Available sharpening found in passing, NOT applied
+
+**Source 130's abstract carries the dose the entry lacks:** the propolis extracts were
+**given by mouth at 10 mg/kg, three times daily for seven days after infection**, and
+AF-08's reduction in lung virus yields **matched oseltamivir at 1 mg/kg twice daily**. The
+entry currently names neither the dose nor the drug comparison.
+
+**OUTSTANDING: one page change unpublished; artifacts in sync with `33dcb61` only.**
