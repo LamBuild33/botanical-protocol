@@ -3421,3 +3421,80 @@ question together; **and read the wormwood product's declared thujone content**,
 only way the combined total becomes knowable. **The stomach-stacking pass remains the next
 substantial piece** — four items list heartburn as their known effect and about eight list
 nausea or loose stools, each individually under threshold and never assessed together.
+
+---
+
+## PINNED — 2026-12-30 — does sage plus wormwood breach the shared 6 mg thujone limit?
+
+**Parked at the user's request. Not resolved. Everything established so far is below, so
+nobody has to redo it.**
+
+### The question
+
+The user **added wormwood to the drink**, which the page researched and deliberately left
+out. **Sage and wormwood draw on the same EMA thujone allowance: 6.0 mg per person per day,
+and it is NOT weight-based.** Whether the combination stays under it is unknown.
+
+### Established, sage side — from the page's own calculator
+
+Sage 0.7 g/tsp, essential oil 1–3% of herb, thujone 14–96% of that oil. At ⅛ tsp
+(**0.0875 g**):
+
+| Batch | Thujone |
+|---|---|
+| weak (1% oil, 14% thujone) | **0.12 mg** |
+| mid (2% oil, 50% thujone) | **0.87 mg** |
+| strong (3% oil, 96% thujone) | **2.5 mg** |
+
+**A 20-fold spread between a weak and a strong jar.** Headroom left for everything else is
+therefore **3.5 to 5.1 mg**, depending on which jar was bought.
+
+### Established, wormwood side — EMA monograph opened 2026-12-30 [primary]
+
+Source 316, EMA/HMPC/751490/2016 Corr. 1.
+
+- **It gives NO thujone content figure for the herb — no percentage, no mg per gram
+  [checked: 2026-12-30].** It requires the amount to be specified for each finished product,
+  and says **chemotypes with low thujone content should be preferred.** The regulator
+  therefore expects variation wide enough that the chemotype decides the answer.
+- **Posology, daily:** herbal tea **2–3 g** (single 1–1.5 g in 150 ml); powdered herb
+  **2.28 g** (single 0.76 g); expressed juice **10 ml** (single 5 ml); tincture 1:5 in 70%
+  ethanol **3 g** (single 1 g). Thujone **below 6.0 mg/day**. See a doctor if symptoms
+  persist past 2 weeks.
+
+**Implied, by our arithmetic and labelled as ours:** if 2.28 g of powdered herb must deliver
+under 6 mg, a compliant product holds under about **2.6 mg thujone per gram (≈0.26%)**; for
+the 3 g tea, nearer **0.2%**. **This is not a statement that wormwood contains 0.2% — it is
+the ceiling a compliant product must sit under**, which is why declaration is required.
+
+### The crux
+
+**The 6 mg budget is calibrated assuming wormwood is the only thujone source.** The
+monograph's doses are set so wormwood alone stays beneath it. **So a wormwood product that
+is fully compliant on its own, plus sage, can exceed 6 mg while both products remain within
+their own labelling.** Nothing on either label would reveal it.
+
+### The three inputs still missing — only the user has them
+
+1. **Form** — dried herb, powder, tincture, expressed juice or capsule.
+2. **Daily amount.**
+3. **The product's declared thujone content.** **Without this the total stays an estimate
+   even with 1 and 2**, which is exactly the gap the EU declaration rule exists to close.
+
+### Already done, and still unpublished
+
+**`c923c70` — sage's calculator note now says the 6 mg limit covers all thujone together,
+from every source, and that the calculator counts only the sage.** That change is on
+`new-additions` and **not published**: `main` is `bb1e4d5`. **Publishing it is the one
+concrete action outstanding from this thread.**
+
+### What the user is going to try
+
+**Remove wormwood as a single-variable test** — leave everything else unchanged for a few
+days and see whether the bitterness goes. It settles the bitterness question and removes the
+thujone question at the same time. **Olive leaf is the second suspect if bitterness
+persists; berberine was ruled out by the user's own experience of having taken it without
+trouble.**
+
+**A pharmacist reading the wormwood label is the step none of this substitutes for**, and it
+is the only route to input 3.
