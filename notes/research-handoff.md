@@ -3508,3 +3508,56 @@ merge and **verified three ways: the staged guard against `9cb3119`, a post-push
 Both artifacts updated from the fragments: tabs `1798666664-6239`, large text
 `1798666672-7895`. **Nothing outstanding on the branch; `new-additions` and `main` agree on
 every page file.**
+
+---
+
+## START HERE — next session, 2026-12-31 — the user wants to discuss DIRECTION
+
+**No task is queued. The user ended 2026-12-30 by saying they want to talk about where this
+goes next, not to be handed a task. Ask what they want before proposing work.** What follows
+is the state and the honest menu, not a recommendation.
+
+### State
+
+**`main` and `new-additions` both at `6d8a795`, agreeing on every page file. Nothing
+unpublished.** All 13 checks pass. Artifacts in sync: tabs `1798666664-6239`, large text
+`1798666672-7895`. Version 1 (`index.html`, `large-text.html`) byte-identical to `9cb3119`
+and **must stay that way — it is finished for good.** Title and subtitle were DECIDED on
+2026-12-29: keep both as they are. **Do not reopen that.**
+
+Counts: thin-findings bucket C **12**; ledger `opened` recorded for **17 of 316**;
+index-service citations **1** (Source 210, the baseline).
+
+### The menu, grouped by what kind of thing it is
+
+**A — the user's own body, the only thread with a live question in it**
+1. **Bitterness and stomach-stacking.** The page covers each item against its own trouble
+   threshold, but **never assesses the combination**: four items list heartburn (peppermint
+   oil, ginger, raw garlic, oregano oil) and about eight list nausea or loose stools.
+   **Bitterness is not addressed on the page at all** except as a squash-seed safety signal.
+2. **The wormwood pin above.** Blocked on three inputs only the user has.
+3. **Olive leaf's card has never been read.** A thyme-versus-olive-leaf ranking was withdrawn
+   on 2026-12-30 for exactly this reason. **The withdrawal stands until the card is read.**
+
+**B — honesty of the record, the thread that has produced every real error**
+4. **Ledger coverage, 17 of 316.** Fill a row **only when a source is opened, never from
+   memory.** This is the slow cure for the page-versus-notes drift that was wrong six times.
+5. **Source 210**, the last index-service citation. **Whether the card belongs is the user's
+   judgement call, because removing it moves the frozen chip counts (77/92/74).**
+6. **Thin worklist, 12.** Note that **206 counts as closed on a figure with no denominator**,
+   which is thinner than the bucket implies.
+
+**C — tooling, cheap and dull**
+7. Extend `check-notes.sh`'s `AGG` list to `scilit.com`, `agris.fao.org`, `read.qxmd.com`,
+   `sindex.sdl.edu.sa`, `sciencegate.app`. **`check-citation-hosts.py` already covers these
+   for the page; `check-notes.sh` does not cover them for the notes.**
+8. Source 130's dose-response floor (2 and 10 mg/kg prolonged survival, 0.4 mg/kg did not) —
+   researched, **not applied, and the user has never clearly chosen it.**
+
+### The lesson this session paid for, worth re-reading before proposing anything
+
+**A rule without a check is a rule that has already drifted; you just haven't measured it
+yet.** `check-paper-claims.py` opened at 2 violations. `check-citation-hosts.py` opened at
+**10 against a recorded backlog of "three"** — five of them had never been named in any
+record. **If a direction is proposed that relies on care rather than a check, say so out
+loud.**
