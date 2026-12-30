@@ -3159,3 +3159,49 @@ URLs do not distort its marker-coverage trend or trip its aggregator check on 21
 
 **OUTSTANDING: this is unpublished.** Nothing a reader sees changed, so publishing is not
 urgent — but `verify.sh` now fails without the ledger, so the two must travel together.
+
+## Published 2026-12-30 — merge `25143fa` (thirteenth publish)
+
+`main`: `d7ebe87` → `5c1cd62` → **`25143fa`** (merge of `new-additions` at `7ab00d8`).
+**The source ledger and its check. No page file changed.**
+
+**The artifacts were deliberately NOT updated, and that is correct.** `src/protocol-v2.html`
+and `v2/index.html` are byte-identical to `5c1cd62`, so the fragments the artifacts carry
+are already current. **Checked before deciding, not assumed** — a diff of the two page files
+across the merge is empty. **Re-uploading unchanged fragments would have burned two artifact
+versions for nothing.**
+
+Version 1 untouched, verified three ways. Battery: **thirteen checks**, all passing.
+Baselines: thin **12**, paper-claims **0**, citation-hosts **1**, ledger coverage **16/316**.
+
+**Nothing unpublished. Everything in sync.**
+
+### Where this leaves the project
+
+**Three checks were added today, and all three closed a rule that already existed but had
+never been measured:**
+
+| Check | Rule it enforces | Opened at | Now |
+|---|---|---|---|
+| `check-paper-claims.py` | rule 10's second limb | 2 | **0** |
+| `check-citation-hosts.py` | rule 1 | 7 | **1** |
+| `check-source-ledger.py` | page and record must agree | n/a | **passing, 16/316 recorded** |
+
+**The standing lesson, earned five times over: a rule without a check is a rule that has
+already drifted; you just have not measured it yet.** Each script took under an hour, and
+each found more than the records claimed was there.
+
+### Remaining work
+
+1. **Source 210** — the last index-service link, no publisher record, journal not indexed.
+   Its entry now says so in full. **Whether the card belongs on the page at all is a
+   judgement call for the user; removing it would move the chip counts.**
+2. **Two sharpenings ready:** Source 130's dose (10 mg/kg orally, 3x daily for 7 days,
+   matching oseltamivir at 1 mg/kg twice daily) and **216's figures** (charcoal 32.7 pg/ml
+   against water 39.8, while terra fullonica and kaolin did reduce endotoxaemia).
+3. **Extend `check-notes.sh`'s `AGG` list** — still blind to `scilit.com`, AGRIS, QxMD, the
+   Saudi Digital Library and ScienceGate, which `check-citation-hosts.py` now knows.
+4. **The thin worklist, 12** — and **206 still counts as closed on a figure with no
+   denominator**, so 12 flatters the real position.
+5. **Ledger coverage, 16 of 316.** Fill a row whenever a source is opened; **never from
+   memory.**
