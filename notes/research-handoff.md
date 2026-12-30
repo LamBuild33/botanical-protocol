@@ -1997,3 +1997,263 @@ two cautions; **the ginger / H. pylori finding corrected**.
 tabs `1798149253-c1b0`, large text `1798149259-0b20`.
 
 **Nothing unpublished.** Thin worklist **15**.
+
+## Published 2026-12-29 — merge `4b9d68f` (sixth publish)
+
+`main`: `857bafb` → **`4b9d68f`**. **Version 1 unchanged**, verified against the previous
+main and against the published baseline `9cb3119` before the push, and again after.
+3 commits, 1 touching the page.
+
+**What went live:** the **wormwood "researched, not added" card**, closing the
+asymmetry in which eight declined items carried a card and wormwood, also researched and
+declined, carried none. Two Animal rows with chips — the dwarf tapeworm study and the
+Peru goat study — plus prose citing the EU herbal monograph. **Sources 314, 315, 316**,
+each opened and confirmed the same day. Label 313 → 316. **Chip baseline moved
+77/90/74 → 77/92/74** in the same commit.
+
+**The decision is unchanged and still the user's:** wormwood off the protocol, sage the
+protocol item.
+
+**Artifacts updated to match** (fragments): tabs `1798593705-4098`,
+large text `1798593711-f57a`.
+
+**Nothing unpublished.** Thin worklist **15**.
+
+### Rule 17 blocked a bad commit on its first real outing
+
+The commit carrying this card was **refused** by `verify.sh && git commit` because two
+absence claims in the notes lacked check dates. Before rule 17 that chain ran the check
+beside the commit and pushed anyway — which is how CI went red on 2026-12-24. This time
+nothing reached the branch until the notes were fixed.
+
+---
+
+# START HERE — next session, 2026-12-29
+
+**Two tasks, in this order. The first is a decision, not research.**
+
+## 1. The title and subtitle — decide, do not rewrite unasked
+
+Current, identical in both versions:
+
+- **Title / `<title>`:** Botanical Protocol
+- **Subtitle:** "A daily herbal routine: a spiced drink, supplements, and foods studied
+  for fighting germs, calming inflammation, and supporting blood sugar and metabolism"
+- Then a how-it-works line, then the education-only disclaimer.
+
+**The user wants to decide whether to keep them as they are.** Put the exact text in
+front of them first. Points worth raising, none of them a recommendation:
+
+- The subtitle says **"studied for"**, which is accurate and does not claim the routine
+  works. Any rewrite must keep that distinction.
+- It names **four aims** — germs, inflammation, blood sugar, metabolism — while the
+  research section is organised around **five germ targets**. Worth asking whether the
+  subtitle should match that framing or stay broader.
+- Scope changed in December: targets anywhere in the body, items taken by mouth as pill
+  or powder. The subtitle does not mention where in the body, which is now consistent.
+- ~~Version 1 shares the title, so a change would make the two pages diverge.~~
+  **[STALE 2026-12-29 — see the correction below this block.]**
+
+## 2. The dosages, again
+
+Where the amounts stand after the 24 and 29 December work:
+
+- **Item 16 is closed.** Every one of the ten kitchen items now either states what is in
+  the cup or says why no figure is possible. See
+  `notes/item16-pepper-clove-turmeric.md` and `notes/item16-ginger-cinnamon-oregano.md`.
+- **Anchored with a figure:** turmeric (94 mg curcumin/tsp), clove (49–77 mg eugenol per
+  ¼ tsp), black pepper (46 mg piperine per ½ tsp, with its BfR comparison labelled an
+  inference on the user's ruling), oregano oil (165 mg carvacrol per 2 softgels),
+  garlic (5–18 mg allicin per clove), sage (2.5 mg thujone per ⅛ tsp).
+- **Established as un-anchorable:** ginger (no limit, gingerol varies more than
+  tenfold), Ceylon cinnamon (no current cinnamaldehyde ADI — 1.25 is a superseded 1967
+  conditional figure, 0.7 was temporary and lapsed).
+- **Carriers, nothing to anchor:** lecithin and the oil. The page already says so.
+
+**Known soft spots in the amounts, all unresolved and all the user's call:**
+
+1. **The calculator's two unsourced constants.** It assumes **5% curcumin** where
+   Source 2 measures 3.14%, and **15% eugenol** where Source 25 gives 9.4–14.7%. Both
+   are deliberate over-estimates and the page now says so, but neither 5% nor 15%
+   appears in any source. **Lowering them would RAISE both maximums** — a
+   safety-relevant change, not to be made without the user.
+2. **The page-level sentence in "Where these amounts come from"** still groups all ten
+   spices as "ordinary food amounts … not worked out from the studies". Four of them
+   are now capped by a regulator limit, so that sentence is incomplete.
+3. **Thyme makes two comparisons the page cannot support** — "far higher than the
+   thymol in ¾ tsp of thyme" and "cannot be set against your ¾ tsp" — with **no
+   thymol-per-gram figure anywhere on the page**, which elsewhere it says varies widely.
+4. **USDA grams per teaspoon were never opened at the primary.** `fdc.nal.usda.gov` is
+   a JavaScript app and `api.nal.usda.gov` refused the request; the figures came from
+   mirrors that agree and match the calculator. Flagged, not asserted.
+
+**Do not** move cards between evidence groups, upgrade any of the four deliberate
+inferences, or touch version 1.
+
+### CORRECTION, same day — v1 is frozen, and that is not a constraint on v2
+
+**The user's instruction, 2026-12-29: "we only work on v2; v1 will never be changed."**
+
+The stale bullet above treated the two pages diverging as something to weigh before
+changing v2's title. **It is not a cost.** Version 1 is finished and frozen for good, so
+divergence is the expected state, not a side effect to flag.
+
+**What this does and does not change:**
+
+- **v2's title and subtitle are decided on v2's merits alone.** Do not raise v1 as a
+  reason to keep or change them.
+- **The guard stays exactly as it is.** `check-live-pages.sh` compares `index.html` and
+  `large-text.html` on `origin/main` against the published baseline `9cb3119`, and it
+  runs inside `verify.sh` on every edit and every push. Frozen means verified frozen,
+  not merely left alone.
+- **v1 is not a fallback or a reference for v2's wording.** It is a finished artefact.
+
+---
+
+## 2026-12-29 — title and subtitle: DECIDED, keep both as they are
+
+**The user's decision, 2026-12-29.** v2 keeps its title ("Botanical Protocol") and its
+subtitle ("A daily herbal routine: a spiced drink, supplements, and foods studied for
+fighting germs, calming inflammation, and supporting blood sugar and metabolism") word
+for word. **No page edit was made.** Task 1 of the 2026-12-29 START HERE block is closed.
+
+Reasons put to the user before they decided: "studied for" does not claim the routine
+works; the wording names no body site, which fits the body-wide scope; and the subtitle
+covers inflammation and blood sugar, which the five germ targets would leave out.
+
+**Next:** task 2, the dosages, starting with soft spot 2, the "ordinary food amounts"
+sentence. Findings and proposed wording go to the user before any page edit.
+
+## 2026-12-29 — dosage soft spot 2 CLOSED: the "ordinary food amounts" sentence
+
+**Approved wording applied to v2, on `new-additions`, NOT published.** The paragraph
+"Where these amounts come from" is now three groups covering all 22 items. No amount,
+maximum, source, chip or research card changed. No study was reopened: the wording only
+repeats what the page's own table and calculator say.
+
+What was wrong, each read from the page on 2026-12-29:
+
+- **The regulator-based maximums went unmentioned** for turmeric, clove and sage.
+- **Pomegranate peel was in neither list**, so 21 of 22 items were covered.
+- **Oregano oil** was called a food amount; its row says to follow the label.
+- **Propolis** was said to be at or below a studied amount; its row says to follow the
+  label, and the calculator says a liquid extract is not the same measure as the dry
+  extract studied.
+
+**Correction to the START HERE block above:** soft spot 2 says four spices are capped by
+a regulator limit. **The page caps three: turmeric, clove and sage.** Ceylon cinnamon is
+compared with Germany's cassia limit and black pepper with BfR's piperine figure, but
+neither has a maximum in the table.
+
+**Narrowing of soft spot 3 (thyme), for whoever takes it next:** only "far higher than
+the thymol in ¾ tsp of thyme" asserts a size and needs a figure. "Cannot be set against
+your ¾ tsp" says a comparison is impossible, and gives its reason. Not acted on.
+
+**Still open:** soft spots 1 (the 5% and 15% constants), 3 (thyme) and 4 (USDA grams per
+teaspoon).
+
+## 2026-12-29 — dosage soft spot 3 CLOSED: thyme's Source 112 comparison now carries its dose
+
+**Approved wording applied to the Source 112 finding on v2, `new-additions`, NOT
+published.** No source added, so no renumbering. Chips unchanged. The thin-findings
+worklist is unchanged at 15 — this finding was already in bucket A, carrying 70% and
+day 9.
+
+**Source 112 opened in full [primary].** Zhang et al. (2018), Frontiers in Microbiology.
+**Thymol 50 mg/kg of body weight by oral gavage, three doses the day before infection,
+then at 8-h intervals for 5 days after** — about 150 mg/kg/day. Survival 70% at day 9
+confirmed, matching what the page already said.
+- **A flaw found and NOT carded:** the methods state n=15 per group for survival while
+  the Figure 2 legend states n=10. **The paper disagrees with itself on group size.**
+  Offered to the user as a separate optional addition in sage's pattern; not taken, to
+  keep one task at a time. **Open if anyone wants it.**
+
+**The thyme half has no publishable figure. Four documents opened to establish that
+[checked: 2026-12-29]:**
+
+| Document | What it gives | Why it cannot anchor the comparison |
+|---|---|---|
+| **EMA assessment report (Source 108, already cited)** [primary] | herb: min 1.2% essential oil with **min 40% thymol + carvacrol** | a floor, and the two compounds **combined**, not thymol alone |
+| **EMA monograph (Source 107, already cited)** [primary] | tea dose only | **states no thymol figure at all** |
+| **Molecules 2020, PMC7037148** [primary] | thymol **per gram of herb**, 0.066–0.246 mg/g | ***T. mongolicus* and *T. przewalskii*** — Chinese species, not culinary *T. vulgaris*. **Rule 4: related species do not transfer** |
+| **Raal et al. 2024, Proc. Est. Acad. Sci.** [primary] | 22 commercial ***T. vulgaris*** samples: oil **3–28 mL/kg**, thymol **0.9–71.2% of the oil** (avg 49.1%) | right species, but **oil content and thymol share are reported separately; thymol per gram of herb is never given** |
+
+**Multiplying the last row is our own arithmetic and the spread defeats it:** at an oil
+density of about 0.93 g/mL, ¾ tsp (about 1.05 g) works out at **0.03 mg to 18 mg of
+thymol — roughly 600-fold.** Five of the 22 samples failed the Ph. Eur. minimum oil
+content. **A range that wide on the page would read as precision and carry none**, and
+the page already says thymol content varies widely from batch to batch.
+
+**The claim was true and is now carried honestly.** Against the strongest sample, and
+with the mouse dose divided by 12.3 for species scaling, the mice still took **about 46
+times more thymol per kg of body weight**; against the weakest, tens of thousands of
+times. **The page states the mouse dose and says plainly that the thyme side has no
+number** — rule 10's second limb, figures or a stated gap, never silence.
+
+**The second thyme sentence was already correct and was NOT touched.** "It cannot be set
+against your ¾ tsp of ground thyme" on Source 111 asserts no size; it says a comparison
+is impossible and gives the reason — the study dosed 1 mL of extract at four strengths
+rather than by body weight.
+
+**Still open:** soft spots 1 (the calculator's 5% curcumin and 15% eugenol constants) and
+4 (USDA grams per teaspoon never opened at the primary).
+
+## 2026-12-29 — dosage soft spot 4 CLOSED: Source 26 opened at the primary, and 3.0 g is right
+
+**No page file touched. Records only.**
+
+**The user opened FoodData Central themselves and reported the turmeric measures table**,
+which closes a gap no session could close from inside the tooling:
+
+| Amount | Measure | Average weight | n |
+|---|---|---|---|
+| 1 | tsp | **3 g** | 20 |
+| 1 | tbsp | **9.4 g** | 20 |
+
+- **The calculator's `amt * 3.0` for turmeric is correct and stays.** No change to the
+  turmeric maximum, which remains 1¼ tsp at 68 kg.
+- **USDA is internally consistent.** Three teaspoons is 9 g against a measured
+  tablespoon of 9.4 g — ordinary variation for a powder, not a contradiction.
+- **Each figure is an average of 20 weighings**, which is better grounding than the page
+  claims for it.
+- **Not recorded: which dataset the entry sits in** (SR Legacy or Foundation Foods). Asked
+  for, not reported back. Minor, and nothing on the page depends on it.
+
+### The near-miss, and it is a new shape of the old failure
+
+**Before the user looked, the copies had me doubting a correct page.** Searching for
+corroboration turned up a teaspoon of 3.0 g but a **tablespoon of 6.8–7 g** in several
+places that each credit USDA. Three teaspoons is 9 g, so those cannot both be right, and
+the arithmetic pointed at a teaspoon nearer 2.3 g — which would have meant the turmeric
+maximum was wrongly strict. **USDA says 9.4 g. The copies were wrong, the page was right.**
+
+- **This is failure mode B's cousin, from the other side:** not a claim about the page
+  copied from a snapshot, but a claim about a *source* assembled from documents that
+  merely quote it. **Several mirrors agreeing is not verification of anything**, because
+  they are not independent — they are re-publications of one database, and at least one
+  re-published it wrongly.
+- **Fourth time the page has been right and the notes or the research process wrong.**
+  The standing lesson holds: default to the page.
+- **The practical rule this adds: where a figure can only be reached through copies, say
+  so and leave it, or ask the user to open the primary in a browser.** The JavaScript app
+  that blocks automated reading does not block a person.
+
+### What remains mirror-only [checked: 2026-12-29]
+
+**Clove 2.1 g and sage 0.7 g were NOT opened at the primary.** Both are corroborated
+across several independent-looking copies and both are internally consistent (sage's
+tablespoon is exactly 3 × its teaspoon), so neither is doubted — but neither has been
+read at FoodData Central. **If anyone is there anyway, these are two quick lookups.**
+Ginger 1.8 g, black pepper 2.3 g and thyme 1.4 g are in the same position. Ceylon
+cinnamon and fennel are already labelled estimates on the page and are not USDA figures.
+
+### Does the page need changing? No
+
+**The page's claim is now verified true**: "Grams per teaspoon are household measures from
+the USDA food database." The page also already distinguishes the measured figures from
+the two it calls estimates, which turns out to be exactly the right distinction.
+**A wording change was offered to the user and is optional, not a defect fix.**
+
+**All four dosage soft spots from the 2026-12-29 START HERE block are now closed or
+resolved.** Soft spot 1 (the calculator's 5% curcumin and 15% eugenol constants) was never
+a defect either — it is a standing safety decision parked with the user.
