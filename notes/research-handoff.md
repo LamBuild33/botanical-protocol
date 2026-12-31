@@ -4315,3 +4315,56 @@ the "NOT PUBLISHED" wording in the propolis section above.
   single strength.
 - Funded by the Cranberry Marketing Committee.
 - Oregano oil softgels are now taken with the slurry too, swallowed whole (user's decision, 2026-12-31).
+
+## Published 2026-12-31 — merge `36ec1b6`
+
+`main`: `75a0c69` → **`36ec1b6`** (merge of `new-additions` at `fdf27a3`). **Berberine (one a day) and oregano
+oil taken with the drink; cranberry 2 cups mixed, through the day; no evening steps.** Version 1 untouched,
+verified. All checks pass. This supersedes the "NOT PUBLISHED" wording in the two sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798704171-1b41` | **`1798706581-1686`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798704172-5bd8` | **`1798706582-c176`** |
+
+**No page change is unpublished.** Next suggested: oregano oil (amount, stomach effects, medicines).
+
+## 2026-12-31 — oregano oil, NOT PUBLISHED
+
+- User asked for a more reliable, relevant and accessible study, then approved the change "if the research is
+  sufficient". Judged sufficient for a safety limit, not for stomach effects.
+- **Tamburlin 2021 (source 388), open access, read in part:** 100 mg/day oregano oil, 60 kg adult, 2 weeks at most
+  (estragole), adults only, not with liver disease. Quotes Synadiet (French list) 150 mg/day at 70 kg. The 100 mg was
+  limited by p-cymene, not carvacrol. *Origanum compactum*, not *O. vulgare*. Authors say doses are product specific.
+  Pierre Fabre authors.
+- Label (source 96): 275 mg oil and 165 mg carvacrol per 2 softgels; 1-2 softgels a day with food, 2 to 4 weeks;
+  digestive discomfort on an empty stomach. One softgel = 137.5 mg oil, 82.5 mg carvacrol. Own arithmetic.
+- Page now: 1 softgel (was 2), 2 weeks at most, new caution and allergy entries, stomach row rewritten.
+  The old row's "heartburn, nausea, loose stools" cited source 9 only; replaced by what sources 96 and 389 say.
+- Not on the page: a 77-year-old on acenocoumarol whose INR reached 6.42 after a week of daily oregano tea [checked: 2026-12-31]
+  (PubMed 39793412, abstract) - tea, not oil. Carvacrol asthma trial (PMC5745537), 1.2 mg/kg/day for 2 months;
+  side effects not mentioned.
+- No placebo-controlled trial of oregano oil in healthy adults reporting stomach effects found. [checked: 2026-12-31]
+
+## 2026-12-31 — oregano oil stomach effects, NOT PUBLISHED
+
+- User asked for deeper research on doses that upset the stomach, then approved four changes ("Go").
+- No study giving a frequency or a starting dose for stomach upset from oregano oil was found. [checked: 2026-12-31]
+- **Corrects the section above:** heartburn, nausea and loose stools ARE supported, by LiverTox (source 391), at
+  undefined "higher doses". Restored, with vomiting and constipation.
+- Source 392 (PMC6448546): 30 healthy adults, 1 or 2 mg/kg/day carvacrol, symptoms asked for, stomach not mentioned.
+- Source 39 (Force 2000) read in full at ResearchGate: 200 mg three times a day with meals, emulsified; 13 of 14
+  finished, no reason for the other; side effects not mentioned; paid for by the maker, Biotics Research. Several
+  websites say it reported no side effects; the paper does not.
+- LiverTox: no published liver injury; supplement amounts are an abortifacient. Pregnancy caution strengthened.
+- User could not open the full phase I paper (source 390) with the .edu account; summary only.
+- Dismissed: a "10-15% of users" figure on pepguide.io, with no study seen behind it.
+
+## 2026-12-31 — carvacrol trial in veterans, read in full, not added to the page
+
+- Khazdair and Boskabady 2019, Respiratory Medicine 150:21-29 (doi 10.1016/j.rmed.2019.01.020). PDF from the user.
+- Veterans with lung damage from sulfur mustard; 1.2 mg/kg/day carvacrol or dummy, three doses a day, 2 months, on top
+  of inhalers, oral steroids and theophylline. 26 randomized; 21 analysed (10 carvacrol, 11 dummy).
+- Stopped early: 1 of 12 on carvacrol, 3 of 14 on dummy. No reasons given.
+- Side effects in these patients not mentioned; it only cites the earlier healthy-adult work as well tolerated. [checked: 2026-12-31]
+- No change to the page suggested: patients with a condition, on medicines, split doses, carvacrol alone.

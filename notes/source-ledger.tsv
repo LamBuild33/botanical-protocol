@@ -44,7 +44,7 @@ source	url	opened	date	how	note
 36	https://onlinelibrary.wiley.com/doi/10.1155/2018/8716910	unknown			
 37	https://pubmed.ncbi.nlm.nih.gov/16495278/	unknown			
 38	https://pubmed.ncbi.nlm.nih.gov/36178801/	unknown			
-39	https://pubmed.ncbi.nlm.nih.gov/10815019/	unknown			
+39	https://pubmed.ncbi.nlm.nih.gov/10815019/	fulltext	2026-12-31	repository	read at ResearchGate; side effects not mentioned
 40	https://pubmed.ncbi.nlm.nih.gov/24779581/	unknown			
 41	https://pubmed.ncbi.nlm.nih.gov/17374894/	unknown			
 42	https://pubmed.ncbi.nlm.nih.gov/15720571/	unknown			
@@ -393,3 +393,8 @@ source	url	opened	date	how	note
 385	https://pmc.ncbi.nlm.nih.gov/articles/PMC13516377/	summary	2026-12-30	repository	partial read: first 100,000 characters, includes the risk tables
 386	https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=809c6386-0039-42ff-a03e-e42733e229b8	fulltext	2026-12-30	publisher	
 387	https://pubmed.ncbi.nlm.nih.gov/20201775/	summary	2026-12-30	pubmed	abstract read
+388	https://www.sciencedirect.com/science/article/pii/S0278691521006360	summary	2026-12-31	publisher	partial read: oregano section, tables 4 and 5, most of the discussion
+389	https://medlineplus.gov/druginfo/natural/644.html	fulltext	2026-12-31	publisher	
+390	https://pubmed.ncbi.nlm.nih.gov/30486682/	summary	2026-12-30	pubmed	abstract read
+391	https://www.ncbi.nlm.nih.gov/books/NBK591556/	fulltext	2026-12-31	publisher	
+392	https://pmc.ncbi.nlm.nih.gov/articles/PMC6448546/	fulltext	2026-12-31	repository	side effect passages read; stomach not mentioned
