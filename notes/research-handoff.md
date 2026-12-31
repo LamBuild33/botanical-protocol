@@ -3941,3 +3941,19 @@ people. Rompelberg 1996 (Source 335), 150 mg of eugenol a day, sits close to 1/2
 The user's call: no study supports waiting a week, so the page should not suggest it. The row now
 gives 1/4 tsp as the suggested amount and 1/2 tsp as the most, with no timing. Supersedes the
 "after a week" wording above.
+
+## Published 2026-12-30 — merge `d707f02`
+
+`main`: `806ef34` → **`d707f02`** (merge of `new-additions` at `646c58a`). **Clove.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording in
+the clove sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798675607-881a` | **`1798676272-dc37`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798675608-9b4d` | **`1798676273-0bc9`** |
+
+**No page change is unpublished.** Drink review: 6 of 14 done (peppermint oil, ginger, garlic,
+turmeric, black pepper, clove). **Left:** Ceylon cinnamon (suggested next; its Giardia finding seems
+to cite the wrong source, 290), sage, thyme, fennel, lecithin, olive/coconut oil, black seed oil,
+olive leaf.
