@@ -3998,3 +3998,15 @@ wording in the cinnamon sections above.
 turmeric, black pepper, clove, Ceylon cinnamon). **Left:** sage (suggested next), thyme, fennel,
 lecithin, olive/coconut oil, black seed oil, olive leaf. Also open: the ginger stomach row includes
 a trial of a stronger extract; ask the user whether to make it powder only.
+
+### Same day — ginger stomach row now powder and official guidance only, NOT PUBLISHED
+
+Same rule as cinnamon. The 1/2 tsp amount is unchanged.
+- **Both trial claims in the old row were extracts.** Crichton 2023 (Source 319), and the arthritis
+  quit rate (Source 320, from Bartels 2015). Both moved to the ginger card, labelled as extracts.
+- Bartels 2015 itself was not read: the journal site kept repeating its human check. Trials traced
+  separately: Bliddal, Altman, Wigler (Source 346), Haghighi and Zakeri. All used extracts. The list
+  of five is from the trials' own papers, not from Bartels' table.
+- Row now rests on the EMA figure (318; one list covering powder and two tinctures), a 1 g a day
+  powder trial (345, summary only) and Black 2010 (344, 2 g a day, spice company funding).
+- Human chip count goes 82 to 84, changed on purpose in verify.sh.
