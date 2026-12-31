@@ -4271,3 +4271,13 @@ the heart medicines section above.
 | Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798688305-a783` | **`1798703408-8dbd`** |
 
 **No page change is unpublished.** Next suggested: oregano oil, then the other items outside the drink.
+
+## 2026-12-30 — propolis moved into the slurry, pumpkin seed grinding, NOT PUBLISHED
+
+- User's decision: propolis goes in the slurry; pumpkin seeds are ground and go in the smoothie (they already did).
+- Propolis goes in with the splash of water, not the oils: the product is extract in glycerin (Source 145).
+  The rinse tip is our own advice.
+- No study of propolis mixed with these spices and oils was found. [checked: 2026-12-30]
+- Heat: a preprint compared propolis at 60°C and 120°C; read as a search preview only, so not on the page.
+- Also fixed: the amounts table listed pumpkin seeds under "With lunch"; now with the other smoothie items.
+- Seen, not changed: the same table lists cranberry juice under "Right after the drink"; elsewhere it is mid-afternoon.
