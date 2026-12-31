@@ -33,7 +33,7 @@ source	url	opened	date	how	note
 25	https://pmc.ncbi.nlm.nih.gov/articles/PMC3819475/	unknown			
 26	https://fdc.nal.usda.gov/	fulltext	2026-12-29	user	USDA FoodData Central measures table, read by the user in a browser: 1 tsp 3 g, 1 tbsp 9.4 g, n=20 each
 27	https://www.law.cornell.edu/cfr/text/21/part-184/subpart-B	unknown			
-28	https://onlinelibrary.wiley.com/doi/abs/10.1002/ptr.4944	unknown			
+28	https://onlinelibrary.wiley.com/doi/abs/10.1002/ptr.4944	summary	2026-12-30	search-result	abstract seen in search results
 29	https://cot.food.gov.uk/sites/default/files/2025-05/Statement%20on%20Ginger%20in%20the%20Maternal%20Diet_Final%20SO%20ACCV.pdf	fulltext	2026-12-30	publisher	COT statement PDF; para 39: 25.4% ginger vs 23.8% vitamin B6, effects lumped; no dose tied to heartburn; "well tolerated" not found
 30	https://www.bfr.bund.de/cm/349/high-capsaicin-levels-can-harbour-health-risks.pdf	unknown			
 31	https://mobil.bfr.bund.de/cm/349/curcumin-in-food-supplements-acceptable-daily-intake-may-be-exceeded.pdf	unknown			
@@ -276,7 +276,7 @@ source	url	opened	date	how	note
 268	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10888574/	unknown			
 269	https://www.ncbi.nlm.nih.gov/books/NBK623885/	fulltext	2026-12-30	publisher	cloud browser; coumarin figures are for coumarin as a medicine
 270	https://amjcaserep.com/abstract/full/idArt/892804	fulltext	2026-12-30	publisher	type and dose of cinnamon not stated
-271	https://jppt.kglmeridian.com/view/journals/jppt/30/5/article-p580.xml	unknown			
+271	https://jppt.kglmeridian.com/view/journals/jppt/30/5/article-p580.xml	fulltext	2026-12-30	publisher	mostly children; 12/114 v 3/102 any side effect; no year-long trial; no bloating or loose stools
 272	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11837798/	unknown			
 273	https://www.sciencedirect.com/science/article/abs/pii/S2222180814604497	unknown			
 274	https://mjmr.journals.ekb.eg/article_313327_49226dc9ea8857fa117da0b9ba7f5a73.pdf	unknown			
@@ -369,3 +369,8 @@ source	url	opened	date	how	note
 361	https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-olea-europaea-l-folium-first-version_en.pdf	fulltext	2026-12-30	publisher	plain leaf only
 362	https://medsafe.govt.nz/profs/PUArticles/Sep2015/OliveLeaf.htm	fulltext	2026-12-30	publisher	flagged as over five years old
 363	https://orbi.uliege.be/handle/2268/292991	summary	2026-12-30	repository	abstract only
+364	http://jmp.ir/article-1-190-en.html	summary	2026-12-30	publisher	abstract page
+365	https://medlineplus.gov/druginfo/natural/901.html	fulltext	2026-12-30	publisher	
+366	https://pmc.ncbi.nlm.nih.gov/articles/PMC11022303/	fulltext	2026-12-30	repository	
+367	https://pubmed.ncbi.nlm.nih.gov/38844000/	summary	2026-12-30	search-result	abstract and highlights seen in search results; full report not opened
+368	https://pmc.ncbi.nlm.nih.gov/articles/PMC10086143/	fulltext	2026-12-30	repository	

@@ -4162,3 +4162,19 @@ the olive leaf section above.
 **No page change is unpublished.** Drink review: 11 of 14 done. **Left:** lecithin, olive/coconut oil,
 black seed oil. Then: the lead round, and combined stomach effects. Parked papers: Ghaffari 2020
 (fennel) and the 621-person olive leaf trial; the user could not get access to either.
+
+### Same day — black seed oil changes made, NOT PUBLISHED
+
+Approved by the user. **1/2 tsp once a day** (was 1 tsp once a day).
+- The trial behind the amount gave 2.5 mL TWICE a day (Sources 28, 364). The page gave the day's total in
+  one go. The user takes it once a day, so the page now gives one of the trial's two doses.
+- "No regulator has set a human limit" removed. A search preview of Health Canada's page showed 1 to 5 g
+  of oil a day and no more than 2.5 g at once. It would not load for Claude or the user, so Health Canada
+  is not on the page. https://webprod.hc-sc.gc.ca/nhpid-bdipsn/atReq?atid=nigella.sativa&lang=eng [checked: 2026-12-30]
+- Cautions added: pregnancy and breastfeeding, medicines, bleeding and surgery, blood pressure, kidneys,
+  and a "get help" line for dark urine or bad muscle pain.
+- Stomach row rebuilt. Source 271 is a review of trials mostly in children and did not support "up to a
+  year, about as often as with dummy oil".
+- Not on the page: a study of four people in which 2.5 g of black seed twice a day slowed CYP2D6 and [checked: 2026-12-30]
+  CYP3A4 (PubMed 20201775). It would not open; Source 365 covers interactions.
+- The mouse Cryptosporidium line now says the study amount is about three times the drink's.
