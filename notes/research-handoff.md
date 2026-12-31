@@ -4314,3 +4314,4 @@ the "NOT PUBLISHED" wording in the propolis section above.
 - 35% of 480 mL = 168 mL, about 2/3 cup pure juice and 1 1/3 cups water. Own arithmetic. It treats shop juice as
   single strength.
 - Funded by the Cranberry Marketing Committee.
+- Oregano oil softgels are now taken with the slurry too, swallowed whole (user's decision, 2026-12-31).
