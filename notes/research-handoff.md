@@ -4197,3 +4197,15 @@ the black seed oil sections above.
 
 **No page change is unpublished.** Drink review: 12 of 14 done. **Left:** lecithin, olive/coconut oil.
 Then: the lead round, and combined stomach effects.
+
+## 2026-12-30 — lecithin and olive/coconut oil (items 13 and 14), NOT PUBLISHED
+
+- Oil decided first, because it sets the lecithin. Olive oil 1 tbsp is the main choice; 1 tbsp coconut oil
+  INSTEAD is the alternative (user's decision).
+- Coconut trial (Source 370): 23 of 32 had loose stools at 30 mL a day. No trial of 15 mL a day found. [checked: 2026-12-30]
+- Olive oil trial PMC5986505 (30 mL over three meals) says nothing on side effects either way, so not on the page. [checked: 2026-12-30]
+- Lecithin 1 tbsp to 1 tsp. Own arithmetic: 17.3 mL oil x 1.2/19.02 = about 1.1 g. Soy lecithin with xanthan and
+  a high-speed blender, so 1 tsp leaves room. Raise it if oil floats when the user makes the drink.
+- Results of the 15 g/day soy lecithin gut trial (NCT03842514) were not found. [checked: 2026-12-30]
+- PMC11576272: 18 g sunflower lecithin at one breakfast, 18 adults, side effects not mentioned. Not on the page. [checked: 2026-12-30]
+- Removed "It helps turmeric absorb just as well" from the oil note: Sources 245 and 246 disagree.
