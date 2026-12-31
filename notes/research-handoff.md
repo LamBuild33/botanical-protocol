@@ -4258,3 +4258,27 @@ Still to come: the lead round, and combined stomach effects.
 - The woman's 250 mg (384) is per supplement; her daily total is not stated in the report.
 - Source 383: amiodarone, which also lengthens QT, was given during treatment. It confuses the picture.
 - Source 387 used black seed, not stated to be the oil, at 5 g a day in 4 people.
+
+## Published 2026-12-30 — merge `a7c5141`
+
+`main`: `f520496` → **`a7c5141`** (merge of `new-additions` at `aa866c1`). **Berberine and heart medicine
+cautions.** Version 1 untouched, verified. All checks pass. This supersedes the "NOT PUBLISHED" wording in
+the heart medicines section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798688304-45d9` | **`1798703407-28de`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798688305-a783` | **`1798703408-8dbd`** |
+
+**No page change is unpublished.** Next suggested: oregano oil, then the other items outside the drink.
+
+## 2026-12-30 — propolis moved into the slurry, pumpkin seed grinding, NOT PUBLISHED
+
+- User's decision: propolis goes in the slurry; pumpkin seeds are ground and go in the smoothie (they already did).
+- Propolis goes in with the splash of water, not the oils: the product is extract in glycerin (Source 145).
+  The rinse tip is our own advice.
+- No study of propolis mixed with these spices and oils was found. [checked: 2026-12-30]
+- Heat: a preprint compared propolis at 60°C and 120°C; read as a search preview only, so not on the page.
+- Also fixed: the amounts table listed pumpkin seeds under "With lunch"; now with the other smoothie items.
+- Seen, not changed: the same table lists cranberry juice under "Right after the drink"; elsewhere it is mid-afternoon.
+- 2026-12-31: cranberry juice moved to its own "Mid-afternoon" group in the amounts table (user approved).
