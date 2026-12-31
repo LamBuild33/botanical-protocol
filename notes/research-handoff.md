@@ -4234,3 +4234,27 @@ out the same way), then combined stomach effects.
 - PREMOTE (PMC7538905): 600 mg twice a day before meals; more stomach side effects than placebo, counts only in
   its supplement. Not on the page. [checked: 2026-12-30]
 - "Up to 3 months" now reads as trial length, not a proven limit.
+
+## Published 2026-12-30 — merge `f520496`
+
+`main`: `6edaab6` → **`f520496`** (merge of `new-additions` at `e2376aa`). **Berberine.** Version 1 untouched,
+verified. All checks pass. This supersedes the "NOT PUBLISHED" wording in the berberine section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798686784-0708` | **`1798688304-45d9`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798686785-5fd5` | **`1798688305-a783`** |
+
+**No page change is unpublished.** Drink items 14 of 14 done; berberine done. Not yet reviewed the same way:
+oregano oil, cranberry juice, propolis, papaya seeds, pomegranate peel, S. boulardii, pumpkin seeds.
+Still to come: the lead round, and combined stomach effects.
+
+## 2026-12-30 — berberine and heart medicines, NOT PUBLISHED
+
+- Asked by the user: berberine with heart medicines such as metoprolol.
+- Added: heart rhythm caution (Sources 383, 384), heart medicines caution (382, 385, 386, 387), a fainting /
+  irregular heartbeat / slow pulse line under Stop and get help, and short notes on both calculator entries.
+- No study giving people berberine and metoprolol together was found. [checked: 2026-12-30]
+- The woman's 250 mg (384) is per supplement; her daily total is not stated in the report.
+- Source 383: amiodarone, which also lengthens QT, was given during treatment. It confuses the picture.
+- Source 387 used black seed, not stated to be the oil, at 5 g a day in 4 people.
