@@ -4328,3 +4328,20 @@ verified. All checks pass. This supersedes the "NOT PUBLISHED" wording in the tw
 | Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798704172-5bd8` | **`1798706582-c176`** |
 
 **No page change is unpublished.** Next suggested: oregano oil (amount, stomach effects, medicines).
+
+## 2026-12-31 — oregano oil, NOT PUBLISHED
+
+- User asked for a more reliable, relevant and accessible study, then approved the change "if the research is
+  sufficient". Judged sufficient for a safety limit, not for stomach effects.
+- **Tamburlin 2021 (source 388), open access, read in part:** 100 mg/day oregano oil, 60 kg adult, 2 weeks at most
+  (estragole), adults only, not with liver disease. Quotes Synadiet (French list) 150 mg/day at 70 kg. The 100 mg was
+  limited by p-cymene, not carvacrol. *Origanum compactum*, not *O. vulgare*. Authors say doses are product specific.
+  Pierre Fabre authors.
+- Label (source 96): 275 mg oil and 165 mg carvacrol per 2 softgels; 1-2 softgels a day with food, 2 to 4 weeks;
+  digestive discomfort on an empty stomach. One softgel = 137.5 mg oil, 82.5 mg carvacrol. Own arithmetic.
+- Page now: 1 softgel (was 2), 2 weeks at most, new caution and allergy entries, stomach row rewritten.
+  The old row's "heartburn, nausea, loose stools" cited source 9 only; replaced by what sources 96 and 389 say.
+- Not on the page: a 77-year-old on acenocoumarol whose INR reached 6.42 after a week of daily oregano tea [checked: 2026-12-31]
+  (PubMed 39793412, abstract) - tea, not oil. Carvacrol asthma trial (PMC5745537), 1.2 mg/kg/day for 2 months;
+  side effects not mentioned.
+- No placebo-controlled trial of oregano oil in healthy adults reporting stomach effects found. [checked: 2026-12-31]
