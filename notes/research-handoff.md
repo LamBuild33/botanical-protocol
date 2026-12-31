@@ -4368,3 +4368,37 @@ verified. All checks pass. This supersedes the "NOT PUBLISHED" wording in the tw
 - Stopped early: 1 of 12 on carvacrol, 3 of 14 on dummy. No reasons given.
 - Side effects in these patients not mentioned; it only cites the earlier healthy-adult work as well tolerated. [checked: 2026-12-31]
 - No change to the page suggested: patients with a condition, on medicines, split doses, carvacrol alone.
+
+## Published 2026-12-31 — merge `517cbd4`
+
+`main`: `36ec1b6` → **`517cbd4`** (merge of `new-additions` at `910d0dc`). **Oregano oil: one softgel, 2 weeks at most,
+new cautions, stomach effects from LiverTox.** Version 1 untouched, verified. All checks pass. Live page confirmed.
+This supersedes the "NOT PUBLISHED" wording in the oregano sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798706581-1686` | **`1798759582-f6f0`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798706582-c176` | **`1798759583-c29a`** |
+
+**No page change is unpublished.** Next suggested: propolis.
+
+## 2026-12-31 — propolis, NOT PUBLISHED
+
+- **Page error found and fixed:** the propolis stomach row gave "no side effects in 96% of 2,245 patients at up to 20 g".
+  That is the EMA pumpkin seed figure (source 140). It is not in source 132. Added in commit `ad55162`; live until published.
+- Amount unchanged: 1 serving. Label says 1 to 2. The product's extract is Promunel (leaflet, source 398), as in the
+  source 146 trial (400 mg/day, 200 mg twice). Liquid strength is not on the label, so amounts cannot be matched.
+  One seller of Promunel liquid gives 12 mg polyphenols in 20 drops; capsules 400 mg = 48 mg. Not used on the page.
+- "Up to 12 weeks" removed (study length, not a limit). Health Canada: check with a practitioner beyond one month.
+- New sources 393-398. Zhu 2018 (24 months, 830 mg/day): abstract only; the user is reading the full paper.
+- Asama 2021 (PMC7929669), 24 weeks: 53 events, none judged related; total extract not stated; bee company authors. Not on page.
+- Warfarin: mouse study (397) shows weaker effect. The rat study (Kolayli 2022, Progress in Nutrition) contradicts itself:
+  INR 4.6 with propolis against 4.86 without at day 8, abstract says synergy, conclusion says no interaction. Not used.
+  This corrects what the user was told ("one raised warfarin's effect").
+
+## 2026-12-31 — Zhu 2018 propolis trial read in full (PDF from the user)
+
+- Supersedes "abstract only" above. 830 mg/day in 6 capsules, 24 months; 35 randomized per group, 5 lost in each, no reasons.
+- "Clinical adverse events" covers lab tests only: ALT, AST, GGT, uric acid, creatinine normal. Stomach and allergy not
+  mentioned. [checked: 2026-12-31]
+- Excluded heart, lung, liver, kidney and blood disease. Brazilian green propolis from Yamada Bee Company; Yamada grant.
