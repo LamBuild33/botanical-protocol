@@ -3862,3 +3862,48 @@ leads with Canada's 250 to 420 mg a day (Source 329), backed by the 500 mg a day
 
 **To raise with the user, not acted on:** other "Up to" limits on the page also rest on study
 length, turmeric's partly so.
+
+## Published 2026-12-30 — merge `ed030fd`
+
+`main`: `ff368f9` → **`ed030fd`** (merge of `new-additions` at `2933eec`). **Black pepper.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798673153-d4fc` | **`1798674489-5af0`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798673154-6964` | **`1798674490-810e`** |
+
+**No page change is unpublished.** Drink review: 5 of 14 done (peppermint oil, ginger, garlic,
+turmeric, black pepper). **Left:** clove (suggested next), Ceylon cinnamon, sage, thyme, fennel,
+lecithin, olive/coconut oil, black seed oil, olive leaf.
+
+## Long pepper sentence corrected 2026-12-30 — NOT PUBLISHED
+
+The user asked whether long pepper is similar to black pepper. **Still researched, not added.** The
+card said it "would double the piperine already in the cup", which did not fit the card's own figure
+of about half the piperine of black pepper. Now: "would add more piperine to the cup without a shown
+benefit". Traditional powder amounts (1 to 3 g a day) came from herbal websites only, no official
+source seen [checked: 2026-12-30].
+
+## Clove, drink item 6 of 14 — page error corrected 2026-12-30, NOT PUBLISHED
+
+**The INR 13.2 case was never about clove.** The page said clove with warfarin reached INR 13.2.
+Source 267 is a page with several sections; the 13.2 case sits in its multivitamin section: a woman
+on warfarin who had stopped a multivitamin containing vitamin K. Confirmed at the original, Kurnik
+2003, *Ann Pharmacother* 37:1603-6 (PubMed 14565795). The clove section says no bleeding cases have
+been reported. Caution and source entry corrected; the caution itself stays, on lab evidence.
+**Stale:** the two earlier mentions of an "INR 13.2 case" for clove in this file are wrong.
+
+**Research so far, nothing else changed:**
+- Amount: 1/4 tsp is about 0.5 g. Khan 2006 (FASEB J abstract; USDA page): 36 people with type 2
+  diabetes, 0, 1, 2 or 3 g of cloves a day for 30 days; glucose 225 to 150 on clove, no change on
+  dummy, no difference between doses. Never found as a full paper [checked: 2026-12-30].
+- Eugenol: 1/4 tsp holds 47 to 79 mg. Ten healthy men took 150 mg a day for 7 days (Rompelberg 1996,
+  abstract); no indication of harm in blood chemistry.
+- Liver: LiverTox (NBK551727, read): harm is from overdose, 10 to 30 mL of clove oil, mostly young
+  children, with clotting problems. Not from normal amounts.
+- Stomach: no human figures for clove powder found [checked: 2026-12-30].
+- Official daily amount for clove powder: none confirmed. WHO volume 2 clove chapter not readable; a
+  website gives 0.5 to 2 g for the Ayurvedic Pharmacopoeia.
+
+**Suggested, not approved:** add clove to the blood sugar caution; warn never to swap in clove oil.
