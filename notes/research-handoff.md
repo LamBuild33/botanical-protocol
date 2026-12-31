@@ -4395,3 +4395,10 @@ This supersedes the "NOT PUBLISHED" wording in the oregano sections above.
 - Warfarin: mouse study (397) shows weaker effect. The rat study (Kolayli 2022, Progress in Nutrition) contradicts itself:
   INR 4.6 with propolis against 4.86 without at day 8, abstract says synergy, conclusion says no interaction. Not used.
   This corrects what the user was told ("one raised warfarin's effect").
+
+## 2026-12-31 — Zhu 2018 propolis trial read in full (PDF from the user)
+
+- Supersedes "abstract only" above. 830 mg/day in 6 capsules, 24 months; 35 randomized per group, 5 lost in each, no reasons.
+- "Clinical adverse events" covers lab tests only: ALT, AST, GGT, uric acid, creatinine normal. Stomach and allergy not
+  mentioned. [checked: 2026-12-31]
+- Excluded heart, lung, liver, kidney and blood disease. Brazilian green propolis from Yamada Bee Company; Yamada grant.
