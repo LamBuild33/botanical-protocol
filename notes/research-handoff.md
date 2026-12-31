@@ -4183,3 +4183,17 @@ Approved by the user. **1/2 tsp once a day** (was 1 tsp once a day).
 The man was healthy, so the caution no longer reads as if only people with kidney problems are at risk.
 Added confusion and drowsiness to the warning signs, and an outside-lab testing tip. Amount kept at
 1/2 tsp (about 2.3 g against his 2 g): one case, product never analysed.
+
+## Published 2026-12-30 — merge `ce41698`
+
+`main`: `0215df9` → **`ce41698`** (merge of `new-additions` at `42ff7ca`). **Black seed oil.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording in
+the black seed oil sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798680746-c319` | **`1798681410-cbe8`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798680747-7b1c` | **`1798681411-6375`** |
+
+**No page change is unpublished.** Drink review: 12 of 14 done. **Left:** lecithin, olive/coconut oil.
+Then: the lead round, and combined stomach effects.
