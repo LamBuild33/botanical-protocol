@@ -4039,3 +4039,17 @@ Four changes, approved by the user. **1/8 tsp stays, 1/4 tsp maximum.**
   (page would not load; a search preview says dried leaf is for tea), extract trials.
 - No trial of daily sage powder found [checked: 2026-12-30].
 - The seizure advice is the page's own caution and says so.
+
+## Published 2026-12-30 — merge `57cd04d`
+
+`main`: `9783cfd` → **`57cd04d`** (merge of `new-additions` at `3de7e74`). **Sage.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording in
+the sage section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798677674-9928` | **`1798678274-7f7d`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798677675-4fd7` | **`1798678275-48a5`** |
+
+**No page change is unpublished.** Drink review: 8 of 14 done. **Next: thyme.** Left after it:
+fennel, lecithin, olive/coconut oil, black seed oil, olive leaf.
