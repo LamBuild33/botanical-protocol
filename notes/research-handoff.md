@@ -3941,3 +3941,44 @@ people. Rompelberg 1996 (Source 335), 150 mg of eugenol a day, sits close to 1/2
 The user's call: no study supports waiting a week, so the page should not suggest it. The row now
 gives 1/4 tsp as the suggested amount and 1/2 tsp as the most, with no timing. Supersedes the
 "after a week" wording above.
+
+## Published 2026-12-30 — merge `d707f02`
+
+`main`: `806ef34` → **`d707f02`** (merge of `new-additions` at `646c58a`). **Clove.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording in
+the clove sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798675607-881a` | **`1798676272-dc37`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798675608-9b4d` | **`1798676273-0bc9`** |
+
+**No page change is unpublished.** Drink review: 6 of 14 done (peppermint oil, ginger, garlic,
+turmeric, black pepper, clove). **Left:** Ceylon cinnamon (suggested next; its Giardia finding seems
+to cite the wrong source, 290), sage, thyme, fennel, lecithin, olive/coconut oil, black seed oil,
+olive leaf.
+
+### Same day — Ceylon cinnamon changes made, NOT PUBLISHED
+
+Six changes, approved by the user. **1/2 tsp (about 1.3 g) stays.**
+- Amount row now rests on Borzoei 2018 (Source 337, plain ground bark, 1.5 g a day), Commission E
+  (338, 2 to 4 g a day) and the EMA monograph (339, tea, 0.5 to 1 g up to 4 times a day).
+  **Weak point:** Borzoei's methods do not name the species. A review of the same team's sister paper
+  says C. verum; that review was seen as a search preview only.
+- Stomach row added: Sources 337, 340, 341. The last two used extracts, so they set no amount.
+- **Wrong source fixed:** the cinnamon Cryptosporidium line cited Source 290, which tested ginger,
+  ginseng and sage. Now Fawzy 2019 (342). Source 290 stays, cited on the sage card.
+- **0.2% figure removed:** it was for coumarin given as a medicine, not cinnamon. The statin case now
+  says type and dose were not stated.
+- Cautions added: pregnancy, breastfeeding, ulcer, allergy (338, 339, 343); blood sugar (341, not
+  significant without the adjustment for starting levels).
+- Sources 176, 177 and 178 opened; all three match the page.
+
+### Same day — cinnamon stomach row is now powder only, NOT PUBLISHED
+
+The user's point: extract trials do not show what the powder feels like. The "What you might feel"
+row now rests on the ground bark trial alone (Source 337). Supersedes the stomach row line above.
+- The two extract trials (340, 341) moved to the cinnamon research card, labelled as extracts. Human
+  chip count goes 80 to 82, changed on purpose in verify.sh.
+- The blood sugar caution keeps 341; it is a safety warning and says it was an extract.
+- **To raise later:** the ginger row also includes a trial of a stronger extract.

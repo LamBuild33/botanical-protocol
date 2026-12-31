@@ -181,9 +181,9 @@ source	url	opened	date	how	note
 173	https://www.ema.europa.eu/en/documents/scientific-guideline/public-statement-use-herbal-medicinal-products-containing-estragole_en.pdf-0	unknown			
 174	https://www.mdpi.com/2304-8158/11/18/2828	unknown			
 175	https://oehha.ca.gov/media/downloads/crnr/estragf.pdf	unknown			
-176	https://www.bfr.bund.de/cm/349/faq-on-coumarin-in-cinnamon-and-other-foods.pdf	unknown			
-177	https://pubmed.ncbi.nlm.nih.gov/23627682/	unknown			
-178	https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/commission-finds-fraud-and-potential-safety-issues-cinnamon-eu-market-2025-09-24_en	unknown			
+176	https://www.bfr.bund.de/cm/349/faq-on-coumarin-in-cinnamon-and-other-foods.pdf	fulltext	2026-12-30	publisher	limit, cassia average and 2 g per 60 kg confirmed
+177	https://pubmed.ncbi.nlm.nih.gov/23627682/	summary	2026-12-30	pubmed	traces only in C. verum confirmed
+178	https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/commission-finds-fraud-and-potential-safety-issues-cinnamon-eu-market-2025-09-24_en	fulltext	2026-12-30	publisher	9% of 44 Ceylon-labelled samples confirmed
 179	https://pmc.ncbi.nlm.nih.gov/articles/PMC4345092	unknown			
 180	https://pmc.ncbi.nlm.nih.gov/articles/PMC9218191	unknown			
 181	https://pmc.ncbi.nlm.nih.gov/articles/PMC8901936	unknown			
@@ -274,8 +274,8 @@ source	url	opened	date	how	note
 266	https://www.drugs.com/npp/olive-leaf.html	unknown			
 267	https://www.drugs.com/drug-interactions/clove-with-warfarin-2548-0-2311-0.html?professional=1	fulltext	2026-12-30	publisher	opened in the cloud browser; clove entry rated minor, no bleeding cases reported; the INR 13.2 case on this page belongs to multivitamins, not clove
 268	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10888574/	unknown			
-269	https://www.ncbi.nlm.nih.gov/books/NBK623885/	unknown			
-270	https://amjcaserep.com/abstract/full/idArt/892804	unknown			
+269	https://www.ncbi.nlm.nih.gov/books/NBK623885/	fulltext	2026-12-30	publisher	cloud browser; coumarin figures are for coumarin as a medicine
+270	https://amjcaserep.com/abstract/full/idArt/892804	fulltext	2026-12-30	publisher	type and dose of cinnamon not stated
 271	https://jppt.kglmeridian.com/view/journals/jppt/30/5/article-p580.xml	unknown			
 272	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11837798/	unknown			
 273	https://www.sciencedirect.com/science/article/abs/pii/S2222180814604497	unknown			
@@ -295,7 +295,7 @@ source	url	opened	date	how	note
 287	https://www.mdpi.com/2306-7381/13/8/832	unknown			
 288	https://pmc.ncbi.nlm.nih.gov/articles/PMC10182196/	unknown			
 289	https://onlinelibrary.wiley.com/doi/10.1002/ptr.1146	unknown			
-290	https://journals.ekb.eg/article_79528.html	unknown			
+290	https://journals.ekb.eg/article_79528.html	summary	2026-12-30	publisher	ginger, ginseng and sage; cinnamon not tested
 291	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12033017/	unknown			
 292	https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1523-5378.2000.00014.x	unknown			
 293	https://herbmedpharmacol.com/PDF/jhp-9-55.pdf	unknown			
@@ -342,3 +342,10 @@ source	url	opened	date	how	note
 334	https://www.ars.usda.gov/research/publications/publication/?seqNo115=187308	summary	2026-12-30	repository	conference abstract; no full paper found; weights and side effects not mentioned
 335	https://journals.sagepub.com/doi/10.1177/096032719601500205	summary	2026-12-30	publisher	abstract only; plasma alpha-class GST lower on eugenol, P<0.05
 336	https://www.ncbi.nlm.nih.gov/books/NBK551727/	fulltext	2026-12-30	publisher	opened in the cloud browser; last updated 28 Oct 2019
+337	https://pmc.ncbi.nlm.nih.gov/articles/PMC5755995/	fulltext	2026-12-30	pubmed	cloud browser; n=42 per arm; species not named in methods; conclusion says 12 weeks, methods 8
+338	https://www.herbalgram.org/resources/commission-e-monographs/monograph-approved-herbs/cinnamon-bark/	fulltext	2026-12-30	repository	cloud browser; monograph dated 1 Feb 1990
+339	https://www.ema.europa.eu/en/documents/herbal-monograph/community-herbal-monograph-cinnamomum-verum-js-presl-cortex_en.pdf	fulltext	2026-12-30	publisher	tea only; no separate powder dose
+340	https://pmc.ncbi.nlm.nih.gov/articles/PMC5745724/	fulltext	2026-12-30	pubmed	quits at 85 mg and 250 mg extract, equal to about 1 g and 3 g raw
+341	https://pmc.ncbi.nlm.nih.gov/articles/PMC11759401/	fulltext	2026-12-30	pubmed	FBS adjusted p=0.036; unadjusted 5.87, p=0.225; raw equivalent not stated
+342	https://jesp.journals.ekb.eg/article_68076.html	summary	2026-12-30	publisher	abstract only; replaces 290 on the cinnamon card, 290 did not test cinnamon
+343	https://www.pharmacompass.com/pAssets/pdf/pubchem/cinnamomum-verum-j-s.pdf	fulltext	2026-12-30	repository	section 5.13; copy, EMA file link failed
