@@ -4183,3 +4183,29 @@ Approved by the user. **1/2 tsp once a day** (was 1 tsp once a day).
 The man was healthy, so the caution no longer reads as if only people with kidney problems are at risk.
 Added confusion and drowsiness to the warning signs, and an outside-lab testing tip. Amount kept at
 1/2 tsp (about 2.3 g against his 2 g): one case, product never analysed.
+
+## Published 2026-12-30 — merge `ce41698`
+
+`main`: `0215df9` → **`ce41698`** (merge of `new-additions` at `42ff7ca`). **Black seed oil.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording in
+the black seed oil sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798680746-c319` | **`1798681410-cbe8`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798680747-7b1c` | **`1798681411-6375`** |
+
+**No page change is unpublished.** Drink review: 12 of 14 done. **Left:** lecithin, olive/coconut oil.
+Then: the lead round, and combined stomach effects.
+
+## 2026-12-30 — lecithin and olive/coconut oil (items 13 and 14), NOT PUBLISHED
+
+- Oil decided first, because it sets the lecithin. Olive oil 1 tbsp is the main choice; 1 tbsp coconut oil
+  INSTEAD is the alternative (user's decision).
+- Coconut trial (Source 370): 23 of 32 had loose stools at 30 mL a day. No trial of 15 mL a day found. [checked: 2026-12-30]
+- Olive oil trial PMC5986505 (30 mL over three meals) says nothing on side effects either way, so not on the page. [checked: 2026-12-30]
+- Lecithin 1 tbsp to 1 tsp. Own arithmetic: 17.3 mL oil x 1.2/19.02 = about 1.1 g. Soy lecithin with xanthan and
+  a high-speed blender, so 1 tsp leaves room. Raise it if oil floats when the user makes the drink.
+- Results of the 15 g/day soy lecithin gut trial (NCT03842514) were not found. [checked: 2026-12-30]
+- PMC11576272: 18 g sunflower lecithin at one breakfast, 18 adults, side effects not mentioned. Not on the page. [checked: 2026-12-30]
+- Removed "It helps turmeric absorb just as well" from the oil note: Sources 245 and 246 disagree.
