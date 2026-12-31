@@ -3907,3 +3907,37 @@ been reported. Caution and source entry corrected; the caution itself stays, on 
   website gives 0.5 to 2 g for the Ayurvedic Pharmacopoeia.
 
 **Suggested, not approved:** add clove to the blood sugar caution; warn never to swap in clove oil.
+
+## Published 2026-12-30 — merge `806ef34`
+
+`main`: `ed030fd` → **`806ef34`** (merge of `new-additions` at `5ee4277`). **The clove and warfarin
+correction, and the long pepper sentence.** Version 1 untouched, verified three ways. All 13 checks
+pass. This supersedes the "not published" wording in those two sections.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798674489-5af0` | **`1798675607-881a`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798674490-810e` | **`1798675608-9b4d`** |
+
+**No page change is unpublished.** Clove review still open: the two suggested additions (blood sugar
+caution, clove oil warning) and the amounts and stomach rows await the user.
+
+### Same day — clove changes made, NOT PUBLISHED
+
+**User's direction: use the most suitable trial amount and raise the dose.** Now: start 1/4 tsp, up
+to 1/2 tsp after a week if the stomach is fine and weight allows. 1/2 tsp is about 1 g, the lowest
+amount in Khan 2006 (Source 334). 2 g and 3 g pass the eugenol limit (2.5 mg per kg) for most
+people. Rompelberg 1996 (Source 335), 150 mg of eugenol a day, sits close to 1/2 tsp (99 to 154 mg).
+- **The one-week step is a cautious choice, not a finding.** The page says so.
+- **The 1/2 tsp cap is the page's own.** The table shows the lower of it and the weight limit;
+  under about 139 lb the weight limit is lower.
+- **The trial used fixed amounts, not amounts by weight;** the weight limit is separate. The user
+  asked for that to be clear.
+- Cautions added: blood sugar (334), never clove oil (336). Calculator step is now 1/8 tsp.
+- No stomach row: no human figures for clove powder found [checked: 2026-12-30].
+
+### Same day — clove one-week step removed
+
+The user's call: no study supports waiting a week, so the page should not suggest it. The row now
+gives 1/4 tsp as the suggested amount and 1/2 tsp as the most, with no timing. Supersedes the
+"after a week" wording above.
