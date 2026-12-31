@@ -4112,3 +4112,38 @@ Approved by the user. **1/4 tsp to start, up to 1/2 tsp, 2 weeks at most.**
   Source 352 also mentions spotting and two cases of vaginal bleeding in postmenopausal women on
   capsules of 30% fennel standardised to anethole, so an extract-type product and not plain powder.
 - Canada's sweet fennel monograph would not load; whether its amount covers swallowed powder is open.
+
+## Published 2026-12-30 — merge `caddda1`
+
+`main`: `395df68` → **`caddda1`** (merge of `new-additions` at `120f48b`). **Fennel.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording in
+the fennel section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798679257-f42e` | **`1798679993-3a74`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798679258-57cb` | **`1798679995-8704`** |
+
+**No page change is unpublished.** Drink review: 10 of 14 done. **Next: lecithin.** Left after it:
+olive/coconut oil, black seed oil, olive leaf. Then: the lead round, and combined stomach effects.
+Parked: the Ghaffari 2020 fennel trial.
+
+### Same day — olive leaf changes made, NOT PUBLISHED
+
+Approved by the user, who chose olive leaf ahead of lecithin. **500 mg a day stays.** This item is an
+extract on the page, so extract trials are the right ones to set its amount.
+- **Best match:** Source 356, 77 healthy, overweight adults, 500 mg a day (83.5 mg oleuropein), 8 weeks.
+- **"Up to 8 weeks" removed everywhere for this item.** It was only one trial's length. Trials at 500 mg
+  a day ran 8 and 14 weeks (356, 360); 250 mg a day ran 6 months (363).
+- Label tip changed from milligrams of leaf extract to about 80 mg of oleuropein a serving.
+- Stomach row rebuilt: "nausea, indigestion" were not in Source 266.
+- Heart disease and kidney caution added from 361, which covers plain leaf only.
+- **Blood pressure, corrected during the work.** The user was told not to count on an effect at 500 mg.
+  The 621-person trial used 250 mg twice a day, which IS 500 mg (359, a German summary). It lowered the
+  top number by 6.4 points. The summary calls that the gap against the dummy group; another secondary
+  account gives 6.4 from baseline against 1.5 on dummy, so the page does not say which. [checked: 2026-12-30]
+- Not opened: the 621-person trial itself (PubMed 40990594, rate-limited twice; the journal site showed a
+  bot check, left alone). Filip 2015, 250 mg a day for 12 months, would not open and is not on the page. [checked: 2026-12-30]
+- A blog's "15% against 9% had stomach symptoms" for the knee trial looks like shares of EVENTS (7 of 47,
+  6 of 67), not of people. Not used.
+- A 24-week pilot in 31 adults with type 2 diabetes exists; dose not checked.

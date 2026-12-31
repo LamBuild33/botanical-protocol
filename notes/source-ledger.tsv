@@ -271,7 +271,7 @@ source	url	opened	date	how	note
 263	https://pmc.ncbi.nlm.nih.gov/articles/PMC13570692/	unknown			
 264	https://pubmed.ncbi.nlm.nih.gov/17918162/	unknown			
 265	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5052418/	fulltext	2026-12-30	publisher	PMC full text; 9 women (30%) heavy periods, not tied to a dose; 5 nosebleeds on 3 tablets; no placebo; abstract misstates the 30%
-266	https://www.drugs.com/npp/olive-leaf.html	unknown			
+266	https://www.drugs.com/npp/olive-leaf.html	fulltext	2026-12-30	publisher	lists stomach ache and headache (n=3) and acne (n=1); no nausea or indigestion
 267	https://www.drugs.com/drug-interactions/clove-with-warfarin-2548-0-2311-0.html?professional=1	fulltext	2026-12-30	publisher	opened in the cloud browser; clove entry rated minor, no bleeding cases reported; the INR 13.2 case on this page belongs to multivitamins, not clove
 268	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10888574/	unknown			
 269	https://www.ncbi.nlm.nih.gov/books/NBK623885/	fulltext	2026-12-30	publisher	cloud browser; coumarin figures are for coumarin as a medicine
@@ -361,3 +361,11 @@ source	url	opened	date	how	note
 353	https://www.ema.europa.eu/en/documents/herbal-comments/overview-comments-received-european-union-herbal-monographs-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-fructus-foeniculum-vulgare-miller-subsp-vulgare-var-dulce-mill-batt-trab-fructus_en.pdf	fulltext	2026-12-30	user	PDF attached by the user; all 32 pages of text read; annex pictures not read
 354	https://ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-dulce-miller-thellung_en.pdf	fulltext	2026-12-30	publisher	marked superseded; powder 400 mg x3, max 2 g
 355	https://fr.arkopharma.com/products/arkogelules-fenouil	fulltext	2026-12-30	publisher	maker product page in French; supplement
+356	https://link.springer.com/content/pdf/10.1007/s00394-020-02397-9.pdf	fulltext	2026-12-30	publisher	supplement tables not read; group of allergy case not stated
+357	https://www.olivelife.gr/wp-content/uploads/2021/08/Olive-Olea-europaea-leaf-extract-effective-in-patients-with-stage-1-hypertension-Comparison-with-Captopril.pdf	fulltext	2026-12-30	repository	copy on an olive company site; vertigo 5.9% is a share of events, not people
+358	https://pmc.ncbi.nlm.nih.gov/articles/PMC5486627/	fulltext	2026-12-30	repository	actual intake estimated nearer 95 mg oleuropein; about 70% compliance
+359	https://link.springer.com/article/10.1007/s15006-026-5805-2	fulltext	2026-12-30	publisher	secondary summary in German; trial paper itself (PubMed 40990594) not opened
+360	https://cris.tau.ac.il/en/publications/olive-leaf-extract-as-a-hypoglycemic-agent-in-both-human-diabetic/	summary	2026-12-30	repository	abstract only
+361	https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-olea-europaea-l-folium-first-version_en.pdf	fulltext	2026-12-30	publisher	plain leaf only
+362	https://medsafe.govt.nz/profs/PUArticles/Sep2015/OliveLeaf.htm	fulltext	2026-12-30	publisher	flagged as over five years old
+363	https://orbi.uliege.be/handle/2268/292991	summary	2026-12-30	repository	abstract only
