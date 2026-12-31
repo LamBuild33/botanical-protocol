@@ -4304,3 +4304,13 @@ the "NOT PUBLISHED" wording in the propolis section above.
 - Food is advised because berberine can upset the stomach, and because black seed oil, olive leaf and propolis
   in the same drink also lower blood sugar.
 - Source 380 gives "twice a day"; no meal timing was seen in the part read (first 100,000 characters). [checked: 2026-12-31]
+
+## 2026-12-31 — one berberine capsule, cranberry through the day, NOT PUBLISHED
+
+- User's decisions: drop the second berberine capsule; suggest 2 cups of cranberry through the day, no set times,
+  no evening meal. This replaces the timing section above.
+- Source 100 read in full (PMC8246812): 35% juice (4.563% concentrate, 11.81% beet sugar, 83.62% water),
+  one bottle morning and one evening. "Medium" was the same juice once a day, not a weaker juice; page corrected.
+- 35% of 480 mL = 168 mL, about 2/3 cup pure juice and 1 1/3 cups water. Own arithmetic. It treats shop juice as
+  single strength.
+- Funded by the Cranberry Marketing Committee.
