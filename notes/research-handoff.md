@@ -4178,3 +4178,8 @@ Approved by the user. **1/2 tsp once a day** (was 1 tsp once a day).
 - Not on the page: a study of four people in which 2.5 g of black seed twice a day slowed CYP2D6 and [checked: 2026-12-30]
   CYP3A4 (PubMed 20201775). It would not open; Source 365 covers interactions.
 - The mouse Cryptosporidium line now says the study amount is about three times the drink's.
+
+**Same day, black seed oil, NOT PUBLISHED:** the user supplied the full kidney case report (Source 367).
+The man was healthy, so the caution no longer reads as if only people with kidney problems are at risk.
+Added confusion and drowsiness to the warning signs, and an outside-lab testing tip. Amount kept at
+1/2 tsp (about 2.3 g against his 2 g): one case, product never analysed.
