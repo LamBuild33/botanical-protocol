@@ -4427,3 +4427,10 @@ Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the propolis
 - 8 weeks kept as a cautious choice resting on the animal sperm findings (source 137), not on trial length.
 - Allergy entry added (source 399). Fresh weight kept at the page's own 2 to 3 times ratio.
 - No trial of papaya seed in adults found. [checked: 2026-12-31]
+
+## 2026-12-31 — papaya seeds and sperm, wording corrected
+
+- Lohiya 2002 (source 137), abstract read: chloroform extract, 50 mg/kg/day by mouth, 360 days, langur monkeys. Sperm
+  concentration fell from days 30-60; azoospermia after day 90; near normal about 150 days after stopping.
+- The page had said "after about 2 to 3 months". The fall can start before the 8-week limit, and the page now says so.
+- User asked to weigh 1 1/2 tsp of ground dried seeds; the page's 4 g is an estimate.
