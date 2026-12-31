@@ -4359,3 +4359,12 @@ verified. All checks pass. This supersedes the "NOT PUBLISHED" wording in the tw
 - LiverTox: no published liver injury; supplement amounts are an abortifacient. Pregnancy caution strengthened.
 - User could not open the full phase I paper (source 390) with the .edu account; summary only.
 - Dismissed: a "10-15% of users" figure on pepguide.io, with no study seen behind it.
+
+## 2026-12-31 — carvacrol trial in veterans, read in full, not added to the page
+
+- Khazdair and Boskabady 2019, Respiratory Medicine 150:21-29 (doi 10.1016/j.rmed.2019.01.020). PDF from the user.
+- Veterans with lung damage from sulfur mustard; 1.2 mg/kg/day carvacrol or dummy, three doses a day, 2 months, on top
+  of inhalers, oral steroids and theophylline. 26 randomized; 21 analysed (10 carvacrol, 11 dummy).
+- Stopped early: 1 of 12 on carvacrol, 3 of 14 on dummy. No reasons given.
+- Side effects in these patients not mentioned; it only cites the earlier healthy-adult work as well tolerated. [checked: 2026-12-31]
+- No change to the page suggested: patients with a condition, on medicines, split doses, carvacrol alone.
