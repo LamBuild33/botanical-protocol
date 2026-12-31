@@ -3973,3 +3973,12 @@ Six changes, approved by the user. **1/2 tsp (about 1.3 g) stays.**
 - Cautions added: pregnancy, breastfeeding, ulcer, allergy (338, 339, 343); blood sugar (341, not
   significant without the adjustment for starting levels).
 - Sources 176, 177 and 178 opened; all three match the page.
+
+### Same day — cinnamon stomach row is now powder only, NOT PUBLISHED
+
+The user's point: extract trials do not show what the powder feels like. The "What you might feel"
+row now rests on the ground bark trial alone (Source 337). Supersedes the stomach row line above.
+- The two extract trials (340, 341) moved to the cinnamon research card, labelled as extracts. Human
+  chip count goes 80 to 82, changed on purpose in verify.sh.
+- The blood sugar caution keeps 341; it is a safety warning and says it was an extract.
+- **To raise later:** the ginger row also includes a trial of a stronger extract.
