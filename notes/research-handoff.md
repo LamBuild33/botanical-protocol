@@ -3982,3 +3982,31 @@ row now rests on the ground bark trial alone (Source 337). Supersedes the stomac
   chip count goes 80 to 82, changed on purpose in verify.sh.
 - The blood sugar caution keeps 341; it is a safety warning and says it was an extract.
 - **To raise later:** the ginger row also includes a trial of a stronger extract.
+
+## Published 2026-12-30 — merge `b8c7356`
+
+`main`: `d707f02` → **`b8c7356`** (merge of `new-additions` at `b744ba2`). **Ceylon cinnamon.**
+Version 1 untouched, verified three ways. All 13 checks pass. This supersedes the "not published"
+wording in the cinnamon sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798676272-dc37` | **`1798677210-cc64`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798676273-0bc9` | **`1798677211-4391`** |
+
+**No page change is unpublished.** Drink review: 7 of 14 done (peppermint oil, ginger, garlic,
+turmeric, black pepper, clove, Ceylon cinnamon). **Left:** sage (suggested next), thyme, fennel,
+lecithin, olive/coconut oil, black seed oil, olive leaf. Also open: the ginger stomach row includes
+a trial of a stronger extract; ask the user whether to make it powder only.
+
+### Same day — ginger stomach row now powder and official guidance only, NOT PUBLISHED
+
+Same rule as cinnamon. The 1/2 tsp amount is unchanged.
+- **Both trial claims in the old row were extracts.** Crichton 2023 (Source 319), and the arthritis
+  quit rate (Source 320, from Bartels 2015). Both moved to the ginger card, labelled as extracts.
+- Bartels 2015 itself was not read: the journal site kept repeating its human check. Trials traced
+  separately: Bliddal, Altman, Wigler (Source 346), Haghighi and Zakeri. All used extracts. The list
+  of five is from the trials' own papers, not from Bartels' table.
+- Row now rests on the EMA figure (318; one list covering powder and two tinctures), a 1 g a day
+  powder trial (345, summary only) and Black 2010 (344, 2 g a day, spice company funding).
+- Human chip count goes 82 to 84, changed on purpose in verify.sh.
