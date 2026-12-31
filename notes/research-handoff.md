@@ -4402,3 +4402,35 @@ This supersedes the "NOT PUBLISHED" wording in the oregano sections above.
 - "Clinical adverse events" covers lab tests only: ALT, AST, GGT, uric acid, creatinine normal. Stomach and allergy not
   mentioned. [checked: 2026-12-31]
 - Excluded heart, lung, liver, kidney and blood disease. Brazilian green propolis from Yamada Bee Company; Yamada grant.
+
+## Published 2026-12-31 — merge `18e5987`
+
+`main`: `517cbd4` → **`18e5987`** (merge of `new-additions` at `c41fede`). **Propolis: wrong stomach figure replaced,
+12-week limit removed, blood thinner caution, two-year trial.** Version 1 untouched, verified. All checks pass.
+Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the propolis section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798759582-f6f0` | **`1798760766-46f7`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798759583-c29a` | **`1798760767-458f`** |
+
+**No page change is unpublished.** Next suggested: papaya seeds.
+
+## 2026-12-31 — papaya seeds, NOT PUBLISHED
+
+- **Okeniyi 2007 read in full (source 134):** 60 children, 4 g air-dried ground seed in honey, once. 2 of 30 had brief
+  complaints that day (1 nausea, 1 loose stools), 0 of 30 on honey, P = .472. The page had said "Nothing reported".
+  Drugs.com gives "2 nausea, 1 loose stools"; the paper is followed.
+- Kugo 2018 (source 135) reports no side effect data; the old row credited it with "no significant side effects".
+- Amount: start 4 g, up to 10 g (was 10 g). 10 g was cooked in porridge; the page's smoothie is raw. That cooking
+  lowers benzyl isothiocyanate is our inference, worded "probably" on the page.
+- 8 weeks kept as a cautious choice resting on the animal sperm findings (source 137), not on trial length.
+- Allergy entry added (source 399). Fresh weight kept at the page's own 2 to 3 times ratio.
+- No trial of papaya seed in adults found. [checked: 2026-12-31]
+
+## 2026-12-31 — papaya seeds and sperm, wording corrected
+
+- Lohiya 2002 (source 137), abstract read: chloroform extract, 50 mg/kg/day by mouth, 360 days, langur monkeys. Sperm
+  concentration fell from days 30-60; azoospermia after day 90; near normal about 150 days after stopping.
+- The page had said "after about 2 to 3 months". The fall can start before the 8-week limit, and the page now says so.
+- User asked to weigh 1 1/2 tsp of ground dried seeds; the page's 4 g is an estimate.
