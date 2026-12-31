@@ -4112,3 +4112,18 @@ Approved by the user. **1/4 tsp to start, up to 1/2 tsp, 2 weeks at most.**
   Source 352 also mentions spotting and two cases of vaginal bleeding in postmenopausal women on
   capsules of 30% fennel standardised to anethole, so an extract-type product and not plain powder.
 - Canada's sweet fennel monograph would not load; whether its amount covers swallowed powder is open.
+
+## Published 2026-12-30 — merge `caddda1`
+
+`main`: `395df68` → **`caddda1`** (merge of `new-additions` at `120f48b`). **Fennel.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording in
+the fennel section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798679257-f42e` | **`1798679993-3a74`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798679258-57cb` | **`1798679995-8704`** |
+
+**No page change is unpublished.** Drink review: 10 of 14 done. **Next: lecithin.** Left after it:
+olive/coconut oil, black seed oil, olive leaf. Then: the lead round, and combined stomach effects.
+Parked: the Ghaffari 2020 fennel trial.
