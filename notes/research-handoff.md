@@ -4010,3 +4010,32 @@ Same rule as cinnamon. The 1/2 tsp amount is unchanged.
 - Row now rests on the EMA figure (318; one list covering powder and two tinctures), a 1 g a day
   powder trial (345, summary only) and Black 2010 (344, 2 g a day, spice company funding).
 - Human chip count goes 82 to 84, changed on purpose in verify.sh.
+
+## Published 2026-12-30 — merge `9783cfd`
+
+`main`: `b8c7356` → **`9783cfd`** (merge of `new-additions` at `7eeb107`). **Ginger stomach row.**
+Version 1 untouched, verified three ways. All 13 checks pass. This supersedes the "not published"
+wording in the ginger section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798677210-cc64` | **`1798677674-9928`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798677211-4391` | **`1798677675-4fd7`** |
+
+**No page change is unpublished.** Drink review: 7 of 14 done. **Next: sage.**
+
+### Same day — sage changes made, NOT PUBLISHED
+
+Four changes, approved by the user. **1/8 tsp stays, 1/4 tsp maximum.**
+- **Whole-leaf amount found:** Salvian, UK approved, 300 mg of sage leaf a day for 2 weeks (Source
+  347, 348). 300 mg is about 0.43 tsp. In the strongest leaf assumed it could hold 8.6 mg of thujone,
+  over the 6 mg limit, so the page stops at 1/4 tsp (about 5 mg).
+- **Official documents differ on time.** Public statement, Feb 2016: 2 weeks. Monograph, Sep 2016
+  (349): doctor at 2 weeks for stomach complaints, long-term use possible for sweating. UK whole-leaf
+  record: 2 weeks. The page keeps 2 weeks.
+- Dried leaf and leaf powder count as the same thing by weight: both are swallowed whole. The
+  difference that matters is tea, which draws out about 18% of the oil.
+- Not used: Kennedy 2006 (single 300 and 600 mg doses; full paper not opened), Canada's monograph
+  (page would not load; a search preview says dried leaf is for tea), extract trials.
+- No trial of daily sage powder found [checked: 2026-12-30].
+- The seizure advice is the page's own caution and says so.
