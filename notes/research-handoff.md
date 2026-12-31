@@ -4010,3 +4010,16 @@ Same rule as cinnamon. The 1/2 tsp amount is unchanged.
 - Row now rests on the EMA figure (318; one list covering powder and two tinctures), a 1 g a day
   powder trial (345, summary only) and Black 2010 (344, 2 g a day, spice company funding).
 - Human chip count goes 82 to 84, changed on purpose in verify.sh.
+
+## Published 2026-12-30 — merge `9783cfd`
+
+`main`: `b8c7356` → **`9783cfd`** (merge of `new-additions` at `7eeb107`). **Ginger stomach row.**
+Version 1 untouched, verified three ways. All 13 checks pass. This supersedes the "not published"
+wording in the ginger section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798677210-cc64` | **`1798677674-9928`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798677211-4391` | **`1798677675-4fd7`** |
+
+**No page change is unpublished.** Drink review: 7 of 14 done. **Next: sage.**
