@@ -4295,3 +4295,12 @@ the "NOT PUBLISHED" wording in the propolis section above.
 | Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798703408-8dbd` | **`1798704172-5bd8`** |
 
 **No page change is unpublished.** Next suggested: oregano oil.
+
+## 2026-12-31 — berberine and cranberry timing, NOT PUBLISHED
+
+- User's decision: berberine is taken with the slurry drink; cranberry one glass mid-afternoon, one with the evening meal.
+- The first berberine capsule moves from the evening meal to the drink, swallowed whole with some food.
+  The optional second capsule is with the evening meal.
+- Food is advised because berberine can upset the stomach, and because black seed oil, olive leaf and propolis
+  in the same drink also lower blood sugar.
+- Source 380 gives "twice a day"; no meal timing was seen in the part read (first 100,000 characters). [checked: 2026-12-31]
