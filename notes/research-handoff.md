@@ -4345,3 +4345,17 @@ verified. All checks pass. This supersedes the "NOT PUBLISHED" wording in the tw
   (PubMed 39793412, abstract) - tea, not oil. Carvacrol asthma trial (PMC5745537), 1.2 mg/kg/day for 2 months;
   side effects not mentioned.
 - No placebo-controlled trial of oregano oil in healthy adults reporting stomach effects found. [checked: 2026-12-31]
+
+## 2026-12-31 — oregano oil stomach effects, NOT PUBLISHED
+
+- User asked for deeper research on doses that upset the stomach, then approved four changes ("Go").
+- No study giving a frequency or a starting dose for stomach upset from oregano oil was found. [checked: 2026-12-31]
+- **Corrects the section above:** heartburn, nausea and loose stools ARE supported, by LiverTox (source 391), at
+  undefined "higher doses". Restored, with vomiting and constipation.
+- Source 392 (PMC6448546): 30 healthy adults, 1 or 2 mg/kg/day carvacrol, symptoms asked for, stomach not mentioned.
+- Source 39 (Force 2000) read in full at ResearchGate: 200 mg three times a day with meals, emulsified; 13 of 14
+  finished, no reason for the other; side effects not mentioned; paid for by the maker, Biotics Research. Several
+  websites say it reported no side effects; the paper does not.
+- LiverTox: no published liver injury; supplement amounts are an abortifacient. Pregnancy caution strengthened.
+- User could not open the full phase I paper (source 390) with the .edu account; summary only.
+- Dismissed: a "10-15% of users" figure on pepguide.io, with no study seen behind it.
