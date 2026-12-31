@@ -4147,3 +4147,18 @@ extract on the page, so extract trials are the right ones to set its amount.
 - A blog's "15% against 9% had stomach symptoms" for the knee trial looks like shares of EVENTS (7 of 47,
   6 of 67), not of people. Not used.
 - A 24-week pilot in 31 adults with type 2 diabetes exists; dose not checked.
+
+## Published 2026-12-30 — merge `0215df9`
+
+`main`: `caddda1` → **`0215df9`** (merge of `new-additions` at `1aadd62`). **Olive leaf.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording in
+the olive leaf section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798679993-3a74` | **`1798680746-c319`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798679995-8704` | **`1798680747-7b1c`** |
+
+**No page change is unpublished.** Drink review: 11 of 14 done. **Left:** lecithin, olive/coconut oil,
+black seed oil. Then: the lead round, and combined stomach effects. Parked papers: Ghaffari 2020
+(fennel) and the 621-person olive leaf trial; the user could not get access to either.
