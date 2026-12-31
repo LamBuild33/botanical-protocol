@@ -4053,3 +4053,23 @@ the sage section above.
 
 **No page change is unpublished.** Drink review: 8 of 14 done. **Next: thyme.** Left after it:
 fennel, lecithin, olive/coconut oil, black seed oil, olive leaf.
+
+### Same day — thyme changes made, NOT PUBLISHED
+
+Approved by the user. **1/4 tsp to start, up to 3/4 tsp**, going up only if the stomach is fine and
+the brand publishes low heavy metal results.
+- **Whole-powder support for 3/4 tsp (about 1 g):** Alqudah 2023 (Source 350), 53 students, 1 g a day
+  for a month, no side effects attributed to thyme, no adverse-event method described; Arkopharma
+  capsules (351), 975 mg a day, a supplement and not an approved medicine.
+- **1/4 tsp is the page's own cautious choice**, and the row says no study tested it. Reason: Consumer
+  Reports (303) found all five ground thymes concerning, with its warning starting at 3/4 tsp a day.
+- Added: stomach row, pregnancy and breastfeeding caution, 3/4 tsp figure in the metals caution.
+- Thymol line corrected using Source 108: 1.2% oil x 40% thymol plus carvacrol x 1.05 g = about 5 mg.
+- Source 109 (JECFA thymol) stays cited on the amount row only, as before. It has not been opened.
+- **Found, not changed:** the thyme metals caution and the Source 303 entry both say Consumer Reports
+  found a no-concern product "in every type". The article says every type EXCEPT oregano and thyme.
+- **Lead round, parked by the user until all 14 items are done.** Work out lead for every item the same
+  way. Thyme averages found so far, mg per kg: 0.40 (Poland, n=15), 0.79 (Latvia, n=50), 1.11 (EFSA
+  2012, n=21); the first two are as reported in the ASTA letter, originals not opened. Yardsticks: FDA
+  8.8 micrograms a day for women who could become pregnant; California 0.5.
+- Lancaster, Pennsylvania study (PMC12037643) dismissed for thyme by the user: it gives no thyme result.
