@@ -4402,3 +4402,16 @@ This supersedes the "NOT PUBLISHED" wording in the oregano sections above.
 - "Clinical adverse events" covers lab tests only: ALT, AST, GGT, uric acid, creatinine normal. Stomach and allergy not
   mentioned. [checked: 2026-12-31]
 - Excluded heart, lung, liver, kidney and blood disease. Brazilian green propolis from Yamada Bee Company; Yamada grant.
+
+## Published 2026-12-31 — merge `18e5987`
+
+`main`: `517cbd4` → **`18e5987`** (merge of `new-additions` at `c41fede`). **Propolis: wrong stomach figure replaced,
+12-week limit removed, blood thinner caution, two-year trial.** Version 1 untouched, verified. All checks pass.
+Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the propolis section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798759582-f6f0` | **`1798760766-46f7`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798759583-c29a` | **`1798760767-458f`** |
+
+**No page change is unpublished.** Next suggested: papaya seeds.
