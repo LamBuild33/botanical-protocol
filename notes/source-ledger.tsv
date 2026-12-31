@@ -139,8 +139,8 @@ source	url	opened	date	how	note
 131	https://pubmed.ncbi.nlm.nih.gov/17760728/	unknown			
 132	https://webprod.hc-sc.gc.ca/nhpid-bdipsn/dbImages/mono_propolis--orale_francais.pdf	unknown			
 133	https://pubmed.ncbi.nlm.nih.gov/24201459/	unknown			
-134	https://journals.sagepub.com/doi/10.1089/jmf.2005.065	unknown			
-135	https://bmccomplementmedtherapies.biomedcentral.com/articles/10.1186/s12906-018-2379-2	unknown			
+134	https://journals.sagepub.com/doi/10.1089/jmf.2005.065	fulltext	2026-12-31	repository	read at Academia.edu
+135	https://bmccomplementmedtherapies.biomedcentral.com/articles/10.1186/s12906-018-2379-2	fulltext	2026-12-31	repository	read at PMC6286506
 136	https://skhb.ipb.ac.id/?p=818	unknown			
 137	https://scholars.uthscsa.edu/en/publications/chloroform-extract-of-carica-papaya-seeds-induces-long-term-rever/	unknown			
 138	https://ir.unilag.edu.ng/items/c281b171-909a-41e9-92a6-206acbee2c99/full	unknown			
@@ -404,3 +404,5 @@ source	url	opened	date	how	note
 396	https://pubmed.ncbi.nlm.nih.gov/29630549/	fulltext	2026-12-31	user	PDF from the user, author proof
 397	https://pmc.ncbi.nlm.nih.gov/articles/PMC5404127/	summary	2026-12-31	search-result	abstract and extracts read in search results
 398	https://www.medipreis.de/produktdownloads/packungsbeilagen/propolis-pure-fluessig-vimergy-115-ml-supplementa-corporation-b-v-18003401.pdf	summary	2026-12-31	search-result	extract read in search results
+399	https://www.drugs.com/npp/papaya.html	fulltext	2026-12-31	publisher	
+400	https://pubs.acs.org/doi/10.1021/jf070159w	summary	2026-12-31	search-result	abstract read in search results
