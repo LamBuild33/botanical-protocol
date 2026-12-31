@@ -4073,3 +4073,6 @@ the brand publishes low heavy metal results.
   2012, n=21); the first two are as reported in the ASTA letter, originals not opened. Yardsticks: FDA
   8.8 micrograms a day for women who could become pregnant; California 0.5.
 - Lancaster, Pennsylvania study (PMC12037643) dismissed for thyme by the user: it gives no thyme result.
+
+**Fixed the same day, NOT PUBLISHED:** the "in every type" error above, in the thyme metals caution and
+the Source 303 entry. Both now say oregano and thyme were the exceptions. Supersedes "Found, not changed".
