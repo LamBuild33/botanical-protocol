@@ -4076,3 +4076,18 @@ the brand publishes low heavy metal results.
 
 **Fixed the same day, NOT PUBLISHED:** the "in every type" error above, in the thyme metals caution and
 the Source 303 entry. Both now say oregano and thyme were the exceptions. Supersedes "Found, not changed".
+
+## Published 2026-12-30 — merge `395df68`
+
+`main`: `57cd04d` → **`395df68`** (merge of `new-additions` at `2a45bbb`). **Thyme.** Version 1
+untouched, verified three ways. All 13 checks pass. This supersedes the "not published" wording in
+the thyme section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798678274-7f7d` | **`1798679257-f42e`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798678275-48a5` | **`1798679258-57cb`** |
+
+**No page change is unpublished.** Drink review: 9 of 14 done. **Next: fennel.** Left after it:
+lecithin, olive/coconut oil, black seed oil, olive leaf. Then: the lead round, and combined stomach
+effects.
