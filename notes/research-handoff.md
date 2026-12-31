@@ -4381,3 +4381,17 @@ This supersedes the "NOT PUBLISHED" wording in the oregano sections above.
 | Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798706582-c176` | **`1798759583-c29a`** |
 
 **No page change is unpublished.** Next suggested: propolis.
+
+## 2026-12-31 — propolis, NOT PUBLISHED
+
+- **Page error found and fixed:** the propolis stomach row gave "no side effects in 96% of 2,245 patients at up to 20 g".
+  That is the EMA pumpkin seed figure (source 140). It is not in source 132. Added in commit `ad55162`; live until published.
+- Amount unchanged: 1 serving. Label says 1 to 2. The product's extract is Promunel (leaflet, source 398), as in the
+  source 146 trial (400 mg/day, 200 mg twice). Liquid strength is not on the label, so amounts cannot be matched.
+  One seller of Promunel liquid gives 12 mg polyphenols in 20 drops; capsules 400 mg = 48 mg. Not used on the page.
+- "Up to 12 weeks" removed (study length, not a limit). Health Canada: check with a practitioner beyond one month.
+- New sources 393-398. Zhu 2018 (24 months, 830 mg/day): abstract only; the user is reading the full paper.
+- Asama 2021 (PMC7929669), 24 weeks: 53 events, none judged related; total extract not stated; bee company authors. Not on page.
+- Warfarin: mouse study (397) shows weaker effect. The rat study (Kolayli 2022, Progress in Nutrition) contradicts itself:
+  INR 4.6 with propolis against 4.86 without at day 8, abstract says synergy, conclusion says no interaction. Not used.
+  This corrects what the user was told ("one raised warfarin's effect").
