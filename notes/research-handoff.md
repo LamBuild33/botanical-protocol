@@ -4282,3 +4282,36 @@ the heart medicines section above.
 - Also fixed: the amounts table listed pumpkin seeds under "With lunch"; now with the other smoothie items.
 - Seen, not changed: the same table lists cranberry juice under "Right after the drink"; elsewhere it is mid-afternoon.
 - 2026-12-31: cranberry juice moved to its own "Mid-afternoon" group in the amounts table (user approved).
+
+## Published 2026-12-31 — merge `75a0c69`
+
+`main`: `a7c5141` → **`75a0c69`** (merge of `new-additions` at `94dc2d0`). **Propolis in the slurry, pumpkin
+seed grinding, amounts table groups fixed.** Version 1 untouched, verified. All checks pass. This supersedes
+the "NOT PUBLISHED" wording in the propolis section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798703407-28de` | **`1798704171-1b41`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798703408-8dbd` | **`1798704172-5bd8`** |
+
+**No page change is unpublished.** Next suggested: oregano oil.
+
+## 2026-12-31 — berberine and cranberry timing, NOT PUBLISHED
+
+- User's decision: berberine is taken with the slurry drink; cranberry one glass mid-afternoon, one with the evening meal.
+- The first berberine capsule moves from the evening meal to the drink, swallowed whole with some food.
+  The optional second capsule is with the evening meal.
+- Food is advised because berberine can upset the stomach, and because black seed oil, olive leaf and propolis
+  in the same drink also lower blood sugar.
+- Source 380 gives "twice a day"; no meal timing was seen in the part read (first 100,000 characters). [checked: 2026-12-31]
+
+## 2026-12-31 — one berberine capsule, cranberry through the day, NOT PUBLISHED
+
+- User's decisions: drop the second berberine capsule; suggest 2 cups of cranberry through the day, no set times,
+  no evening meal. This replaces the timing section above.
+- Source 100 read in full (PMC8246812): 35% juice (4.563% concentrate, 11.81% beet sugar, 83.62% water),
+  one bottle morning and one evening. "Medium" was the same juice once a day, not a weaker juice; page corrected.
+- 35% of 480 mL = 168 mL, about 2/3 cup pure juice and 1 1/3 cups water. Own arithmetic. It treats shop juice as
+  single strength.
+- Funded by the Cranberry Marketing Committee.
+- Oregano oil softgels are now taken with the slurry too, swallowed whole (user's decision, 2026-12-31).
