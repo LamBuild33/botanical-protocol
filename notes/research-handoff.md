@@ -3907,3 +3907,17 @@ been reported. Caution and source entry corrected; the caution itself stays, on 
   website gives 0.5 to 2 g for the Ayurvedic Pharmacopoeia.
 
 **Suggested, not approved:** add clove to the blood sugar caution; warn never to swap in clove oil.
+
+## Published 2026-12-30 — merge `806ef34`
+
+`main`: `ed030fd` → **`806ef34`** (merge of `new-additions` at `5ee4277`). **The clove and warfarin
+correction, and the long pepper sentence.** Version 1 untouched, verified three ways. All 13 checks
+pass. This supersedes the "not published" wording in those two sections.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798674489-5af0` | **`1798675607-881a`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798674490-810e` | **`1798675608-9b4d`** |
+
+**No page change is unpublished.** Clove review still open: the two suggested additions (blood sugar
+caution, clove oil warning) and the amounts and stomach rows await the user.
