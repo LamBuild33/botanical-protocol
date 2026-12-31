@@ -4282,3 +4282,16 @@ the heart medicines section above.
 - Also fixed: the amounts table listed pumpkin seeds under "With lunch"; now with the other smoothie items.
 - Seen, not changed: the same table lists cranberry juice under "Right after the drink"; elsewhere it is mid-afternoon.
 - 2026-12-31: cranberry juice moved to its own "Mid-afternoon" group in the amounts table (user approved).
+
+## Published 2026-12-31 — merge `75a0c69`
+
+`main`: `a7c5141` → **`75a0c69`** (merge of `new-additions` at `94dc2d0`). **Propolis in the slurry, pumpkin
+seed grinding, amounts table groups fixed.** Version 1 untouched, verified. All checks pass. This supersedes
+the "NOT PUBLISHED" wording in the propolis section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798703407-28de` | **`1798704171-1b41`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798703408-8dbd` | **`1798704172-5bd8`** |
+
+**No page change is unpublished.** Next suggested: oregano oil.
