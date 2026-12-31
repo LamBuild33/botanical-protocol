@@ -4315,3 +4315,16 @@ the "NOT PUBLISHED" wording in the propolis section above.
   single strength.
 - Funded by the Cranberry Marketing Committee.
 - Oregano oil softgels are now taken with the slurry too, swallowed whole (user's decision, 2026-12-31).
+
+## Published 2026-12-31 — merge `36ec1b6`
+
+`main`: `75a0c69` → **`36ec1b6`** (merge of `new-additions` at `fdf27a3`). **Berberine (one a day) and oregano
+oil taken with the drink; cranberry 2 cups mixed, through the day; no evening steps.** Version 1 untouched,
+verified. All checks pass. This supersedes the "NOT PUBLISHED" wording in the two sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798704171-1b41` | **`1798706581-1686`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798704172-5bd8` | **`1798706582-c176`** |
+
+**No page change is unpublished.** Next suggested: oregano oil (amount, stomach effects, medicines).
