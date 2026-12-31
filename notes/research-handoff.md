@@ -4281,3 +4281,4 @@ the heart medicines section above.
 - Heat: a preprint compared propolis at 60°C and 120°C; read as a search preview only, so not on the page.
 - Also fixed: the amounts table listed pumpkin seeds under "With lunch"; now with the other smoothie items.
 - Seen, not changed: the same table lists cranberry juice under "Right after the drink"; elsewhere it is mid-afternoon.
+- 2026-12-31: cranberry juice moved to its own "Mid-afternoon" group in the amounts table (user approved).
