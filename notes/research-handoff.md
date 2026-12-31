@@ -3982,3 +3982,19 @@ row now rests on the ground bark trial alone (Source 337). Supersedes the stomac
   chip count goes 80 to 82, changed on purpose in verify.sh.
 - The blood sugar caution keeps 341; it is a safety warning and says it was an extract.
 - **To raise later:** the ginger row also includes a trial of a stronger extract.
+
+## Published 2026-12-30 — merge `b8c7356`
+
+`main`: `d707f02` → **`b8c7356`** (merge of `new-additions` at `b744ba2`). **Ceylon cinnamon.**
+Version 1 untouched, verified three ways. All 13 checks pass. This supersedes the "not published"
+wording in the cinnamon sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798676272-dc37` | **`1798677210-cc64`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798676273-0bc9` | **`1798677211-4391`** |
+
+**No page change is unpublished.** Drink review: 7 of 14 done (peppermint oil, ginger, garlic,
+turmeric, black pepper, clove, Ceylon cinnamon). **Left:** sage (suggested next), thyme, fennel,
+lecithin, olive/coconut oil, black seed oil, olive leaf. Also open: the ginger stomach row includes
+a trial of a stronger extract; ask the user whether to make it powder only.
