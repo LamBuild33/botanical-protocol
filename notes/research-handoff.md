@@ -4209,3 +4209,28 @@ Then: the lead round, and combined stomach effects.
 - Results of the 15 g/day soy lecithin gut trial (NCT03842514) were not found. [checked: 2026-12-30]
 - PMC11576272: 18 g sunflower lecithin at one breakfast, 18 adults, side effects not mentioned. Not on the page. [checked: 2026-12-30]
 - Removed "It helps turmeric absorb just as well" from the oil note: Sources 245 and 246 disagree.
+
+## Published 2026-12-30 — merge `6edaab6`
+
+`main`: `ce41698` → **`6edaab6`** (merge of `new-additions` at `d71d58b`). **Olive/coconut oil and lecithin.**
+Version 1 untouched, verified. All checks pass. This supersedes the "NOT PUBLISHED" wording in the
+lecithin and oil section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798681410-cbe8` | **`1798686784-0708`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798681411-6375` | **`1798686785-5fd5`** |
+
+**No page change is unpublished.** Drink review: 14 of 14 done. **Next:** the lead round (every item worked
+out the same way), then combined stomach effects.
+
+## 2026-12-30 — berberine, NOT PUBLISHED (before the lead round, at the user's request)
+
+- Amount: 500 mg once a day with the evening meal, up to 500 mg twice a day if the stomach is fine
+  (was 1,000 mg from the start). The morning capsule is now optional.
+- 600 mg a day for 2 years (Source 379), 1,000 mg for 16 weeks (380), 1,500 mg for 13 weeks (381).
+- No trial of 500 mg once a day, and no stomach trial in healthy people, was found. [checked: 2026-12-30]
+- Serious events in Source 380: 4 of 49 against 3 of 99, not significant (P = 0.213). Listed in its source entry.
+- PREMOTE (PMC7538905): 600 mg twice a day before meals; more stomach side effects than placebo, counts only in
+  its supplement. Not on the page. [checked: 2026-12-30]
+- "Up to 3 months" now reads as trial length, not a proven limit.

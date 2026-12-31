@@ -12,7 +12,7 @@ source	url	opened	date	how	note
 4	https://www.ema.europa.eu/en/documents/public-statement/public-statement-salvia-officinalis-l-aetheroleum_en.pdf	fulltext	2026-12-30	publisher	2 Feb 2016; 6 mg a day, 2 weeks
 5	https://pmc.ncbi.nlm.nih.gov/articles/PMC3155476	fulltext	2026-12-30	pubmed	EMA model: 3% oil, alpha 10-60%, beta 4-36%, 17.6% extracted in tea
 6	https://mobil.bfr.bund.de/cm/349/risk-assessment-approaches-and-methodology-an-overview.pdf	unknown			
-7	https://www.anses.fr/en/system/files/NUT2018SA0095EN.pdf	unknown			
+7	https://www.anses.fr/en/system/files/NUT2018SA0095EN.pdf	summary	2026-12-30	publisher	partial read: first 100,000 characters
 8	https://pubmed.ncbi.nlm.nih.gov/11924767/	unknown			
 9	https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=6696	unknown			
 10	https://www.BFR.bund.de/cm/349/too-hot-isnt-healthy-foods-with-very-high-capsaicin-concentrations-can-damage-health.pdf	unknown			
@@ -148,7 +148,7 @@ source	url	opened	date	how	note
 140	https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-cucurbita-pepo-l-semen_en.pdf	unknown			
 141	https://katalog.snk.sk/vufind/Record/2919776/Description	unknown			
 142	https://mdpi.com/1422-0067/17/9/1456	unknown			
-143	https://connect.efsa.europa.eu/RM/sfc/servlet.shepherd/document/download/069Tk00000K6q6rIAB	unknown			
+143	https://connect.efsa.europa.eu/RM/sfc/servlet.shepherd/document/download/069Tk00000K6q6rIAB	summary	2026-12-30	publisher	partial read: first 100,000 characters
 144	https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.1015045/pdf	unknown			
 145	https://vimergy.helpscoutdocs.com/article/204-organic-propolispure	unknown			
 146	https://www.plthealth.com/hubfs/PLT%20Health/Product%20Catalog/Promunel/Promunel%20Sell%20Sheet%202025.pdf?hsLang=en	unknown			
@@ -384,3 +384,7 @@ source	url	opened	date	how	note
 376	https://www.aaaai.org/allergist-resources/ask-the-expert/answers/2023/sunflower-seed	fulltext	2026-12-30	publisher	
 377	https://lekithos.com/products/sunflower-lecithin-granules	summary	2026-12-30	search-result	serving size read from search preview
 378	https://www.nowfoods.com/products/supplements/sunflower-lecithin-pure-powder	summary	2026-12-30	search-result	serving size read from search preview
+379	https://pubmed.ncbi.nlm.nih.gov/31926918/	summary	2026-12-30	pubmed	abstract read
+380	https://pmc.ncbi.nlm.nih.gov/articles/PMC8351344/	fulltext	2026-12-30	repository	
+381	https://pmc.ncbi.nlm.nih.gov/articles/PMC2410097/	fulltext	2026-12-30	repository	
+382	https://pubmed.ncbi.nlm.nih.gov/21870106/	summary	2026-12-30	pubmed	abstract read; full text is free at PMC4898966
