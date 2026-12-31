@@ -3921,3 +3921,17 @@ pass. This supersedes the "not published" wording in those two sections.
 
 **No page change is unpublished.** Clove review still open: the two suggested additions (blood sugar
 caution, clove oil warning) and the amounts and stomach rows await the user.
+
+### Same day — clove changes made, NOT PUBLISHED
+
+**User's direction: use the most suitable trial amount and raise the dose.** Now: start 1/4 tsp, up
+to 1/2 tsp after a week if the stomach is fine and weight allows. 1/2 tsp is about 1 g, the lowest
+amount in Khan 2006 (Source 334). 2 g and 3 g pass the eugenol limit (2.5 mg per kg) for most
+people. Rompelberg 1996 (Source 335), 150 mg of eugenol a day, sits close to 1/2 tsp (99 to 154 mg).
+- **The one-week step is a cautious choice, not a finding.** The page says so.
+- **The 1/2 tsp cap is the page's own.** The table shows the lower of it and the weight limit;
+  under about 139 lb the weight limit is lower.
+- **The trial used fixed amounts, not amounts by weight;** the weight limit is separate. The user
+  asked for that to be clear.
+- Cautions added: blood sugar (334), never clove oil (336). Calculator step is now 1/8 tsp.
+- No stomach row: no human figures for clove powder found [checked: 2026-12-30].
