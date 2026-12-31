@@ -4368,3 +4368,16 @@ verified. All checks pass. This supersedes the "NOT PUBLISHED" wording in the tw
 - Stopped early: 1 of 12 on carvacrol, 3 of 14 on dummy. No reasons given.
 - Side effects in these patients not mentioned; it only cites the earlier healthy-adult work as well tolerated. [checked: 2026-12-31]
 - No change to the page suggested: patients with a condition, on medicines, split doses, carvacrol alone.
+
+## Published 2026-12-31 — merge `517cbd4`
+
+`main`: `36ec1b6` → **`517cbd4`** (merge of `new-additions` at `910d0dc`). **Oregano oil: one softgel, 2 weeks at most,
+new cautions, stomach effects from LiverTox.** Version 1 untouched, verified. All checks pass. Live page confirmed.
+This supersedes the "NOT PUBLISHED" wording in the oregano sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798706581-1686` | **`1798759582-f6f0`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798706582-c176` | **`1798759583-c29a`** |
+
+**No page change is unpublished.** Next suggested: propolis.
