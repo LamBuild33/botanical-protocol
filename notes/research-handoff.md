@@ -4091,3 +4091,24 @@ the thyme section above.
 **No page change is unpublished.** Drink review: 9 of 14 done. **Next: fennel.** Left after it:
 lecithin, olive/coconut oil, black seed oil, olive leaf. Then: the lead round, and combined stomach
 effects.
+
+### Same day — fennel changes made, NOT PUBLISHED
+
+Approved by the user. **1/4 tsp to start, up to 1/2 tsp, 2 weeks at most.**
+- The page had compared swallowed powder with Europe's TEA amount ("less than one dose"). Removed.
+  The 2024 guidance leaves powder out on purpose, because of estragole (Source 352).
+- **Outdated line fixed:** "no significant cancer risk" was the 2005 view. The 2021 revision (173)
+  only repeats it as history.
+- Estragole, at about 2 g per tsp (an estimate) and 1.11 to 2.16 mg per g (353): 1/4 tsp 0.56 to 1.08
+  mg, 1/2 tsp 1.11 to 2.16 mg. Tea, 4.5 g a day: 0.25 to 0.49 mg, assuming 5% passes into the water.
+- Powder support: French capsules 1,170 mg (355); Spanish capsules 1,800 mg for up to 2 weeks (352);
+  2007 monograph, 2 g at most, replaced (354).
+- Not used on the page: a German expert's 2 to 3 mg a day "low concern" figure, submitted by a herbal
+  industry group (in 353); a 2026 Pakistani study, 60 healthy adults, 3 to 5 g a day for 6 weeks as
+  powder or tea, no comparison group, side effects not mentioned.
+- **Parked by the user, look at later:** Ghaffari 2020 (Menopause), 2 g of fennel seed powder a day for
+  8 weeks in 80 postmenopausal women. Only the abstract has been read; need side effects and dropouts.
+  https://journals.lww.com/menopausejournal/Abstract/2020/11000/The_effect_of_Fennel_seed_powder_on_estradiol.13.aspx
+  Source 352 also mentions spotting and two cases of vaginal bleeding in postmenopausal women on
+  capsules of 30% fennel standardised to anethole, so an extract-type product and not plain powder.
+- Canada's sweet fennel monograph would not load; whether its amount covers swallowed powder is open.

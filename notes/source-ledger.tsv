@@ -174,11 +174,11 @@ source	url	opened	date	how	note
 166	https://digibug.ugr.es/bibtex/handle/10481/101476	unknown			
 167	https://pubmed.ncbi.nlm.nih.gov/24767421/	summary	2026-12-30	repository	publisher abstract via UNESP; 100 mg/kg daily, praziquantel 500 mg/kg, route not stated
 168	https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2023.1232570/full	unknown			
-169	https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-dulce-mill-batt-trab-fructus-revision-1_en.pdf	unknown			
+169	https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-dulce-mill-batt-trab-fructus-revision-1_en.pdf	fulltext	2026-12-30	publisher	tea only; 1.5 g x3, 2 weeks at most; GI effects not listed, allergy only
 170	https://link.springer.com/article/10.1186/s43088-026-00753-y	unknown			
 171	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9460038/	unknown			
 172	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7028236/	unknown			
-173	https://www.ema.europa.eu/en/documents/scientific-guideline/public-statement-use-herbal-medicinal-products-containing-estragole_en.pdf-0	unknown			
+173	https://www.ema.europa.eu/en/documents/scientific-guideline/public-statement-use-herbal-medicinal-products-containing-estragole_en.pdf-0	fulltext	2026-12-30	publisher	Rev 1, 2021; the no-significant-risk wording is only in its history of the 2005 version
 174	https://www.mdpi.com/2304-8158/11/18/2828	unknown			
 175	https://oehha.ca.gov/media/downloads/crnr/estragf.pdf	unknown			
 176	https://www.bfr.bund.de/cm/349/faq-on-coumarin-in-cinnamon-and-other-foods.pdf	fulltext	2026-12-30	publisher	limit, cassia average and 2 g per 60 kg confirmed
@@ -357,3 +357,7 @@ source	url	opened	date	how	note
 349	https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-salvia-officinalis-l-folium-revision-1_en.pdf	fulltext	2026-12-30	publisher	rev 1, 20 Sep 2016; long-term use possible for sweating, doctor at 2 weeks for stomach complaints
 350	https://www.europeanreview.org/wp/wp-content/uploads/10806-10814.pdf	fulltext	2026-12-30	publisher	ground leaf 500 mg twice daily, 1 month; no adverse-event method described
 351	https://fr.arkopharma.com/products/arkogelules-bio-thym	fulltext	2026-12-30	publisher	maker product page in French; supplement, not an approved medicine
+352	https://ema.europa.eu/en/documents/herbal-report/final-assessment-report-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-foeniculum-vulgare-miller-subsp-vulgare-var-dulce-mill-batt-trab-fructus-revision-1_en.pdf	fulltext	2026-12-30	publisher	read to character 200000 of 212515; powder excluded; 91 reports, nine fennel alone
+353	https://www.ema.europa.eu/en/documents/herbal-comments/overview-comments-received-european-union-herbal-monographs-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-fructus-foeniculum-vulgare-miller-subsp-vulgare-var-dulce-mill-batt-trab-fructus_en.pdf	fulltext	2026-12-30	user	PDF attached by the user; all 32 pages of text read; annex pictures not read
+354	https://ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-dulce-miller-thellung_en.pdf	fulltext	2026-12-30	publisher	marked superseded; powder 400 mg x3, max 2 g
+355	https://fr.arkopharma.com/products/arkogelules-fenouil	fulltext	2026-12-30	publisher	maker product page in French; supplement
