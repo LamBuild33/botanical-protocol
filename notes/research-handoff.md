@@ -3935,3 +3935,9 @@ people. Rompelberg 1996 (Source 335), 150 mg of eugenol a day, sits close to 1/2
   asked for that to be clear.
 - Cautions added: blood sugar (334), never clove oil (336). Calculator step is now 1/8 tsp.
 - No stomach row: no human figures for clove powder found [checked: 2026-12-30].
+
+### Same day — clove one-week step removed
+
+The user's call: no study supports waiting a week, so the page should not suggest it. The row now
+gives 1/4 tsp as the suggested amount and 1/2 tsp as the most, with no timing. Supersedes the
+"after a week" wording above.
