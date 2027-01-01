@@ -4483,3 +4483,10 @@ pass. Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the po
 - Bourreille 2013 (409): abstract only, "safe and well tolerated". Source 149 (news report) kept beside it.
 - Karbownik 2020 (410): also reported a larger pulse rise under exam stress; authors say it may be chance. Not put on the page.
 - No study of whether 4 hours between the herbs and the yeast is enough was found. [checked: 2026-12-31]
+
+### S. boulardii follow-up, 2026-12-31 (still NOT PUBLISHED): full Bourreille paper read
+
+- User supplied the full paper (409). This supersedes "abstract only" above. Safety: any side effect 49 of 84 (58.3%) against
+  45 of 81 (55.6%); possibly related, 2 people against 4; serious 9 against 8 people, none judged related.
+- Treatment stopped at relapse (80 of 159 relapsed), so the page now says "up to a year". Two authors were Biocodex employees.
+- Left out of the stomach row on purpose: Crohn's disease causes the same symptoms.
