@@ -104,3 +104,4 @@ turmeric's time limit also lean on trial length.
   **Lesson: check whether an official body gives the time as advice before removing it.**
 - **Also check the Cautions tab for each item.** Cranberry had no entry there, and its warfarin wording was weaker than
   Europe's guidance.
+- **2026-12-31:** start the lead round from `notes/lead-round-brief.md`. It replaces the brief in section 5.

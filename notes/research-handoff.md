@@ -4583,3 +4583,8 @@ pass. Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the se
 | Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798764610-0677` | **`1798765167-90a1`** |
 
 **No page change is unpublished.** Next: the lead round, in a new chat (brief in `dosage-research-process.md`, section 5).
+
+## 2026-12-31 — lead round has its own brief
+
+The lead round now starts from **`notes/lead-round-brief.md`**, not from this file. A new chat on Opus 5.6 was paused by the app's
+biology safeguards after reading this file and the process file. The cause is not known. No page change.
