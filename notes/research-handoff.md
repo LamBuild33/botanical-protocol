@@ -4473,3 +4473,13 @@ pass. Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the po
 | Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798761604-c945` | **`1798762695-9fbb`** |
 
 **No page change is unpublished.** Next suggested: S. boulardii, then pumpkin seeds, then the lead round.
+
+## S. boulardii — changed on `new-additions` 2026-12-31, NOT PUBLISHED
+
+- User approved four changes: amount kept at 500 mg and backed by a European label (404); stomach row rebuilt from trials
+  (405, 406, 410); "Up to 3 months" replaced by "No set limit found"; cautions added (404, 407, 408).
+- "Uncommon" wind and bloating had no frequency behind it: it cited Health Canada (119), which was used only for the 3-day rule.
+- Kabbani 2017 (405): no dummy capsule, 13 and 12 people, maker part-funded; 1 person on the probiotic stopped for side effects.
+- Bourreille 2013 (409): abstract only, "safe and well tolerated". Source 149 (news report) kept beside it.
+- Karbownik 2020 (410): also reported a larger pulse rise under exam stress; authors say it may be chance. Not put on the page.
+- No study of whether 4 hours between the herbs and the yeast is enough was found. [checked: 2026-12-31]
