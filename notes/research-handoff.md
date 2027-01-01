@@ -4503,3 +4503,15 @@ This supersedes both "NOT PUBLISHED" headings in the S. boulardii sections above
 | Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798762695-9fbb` | **`1798763519-54a4`** |
 
 **No page change is unpublished.** Next suggested: pumpkin seeds (last in this round), then the lead round.
+
+## Pumpkin seeds — changed on `new-additions` 2026-12-31, NOT PUBLISHED
+
+- User approved five changes. Amount now starts at 10 g (GRANU trial, 411) and goes up to 20 g (EMA assessment report, 140).
+  EMA's final monograph (256) gives 2.5 to 7.5 g twice a day, so 5 to 15 g.
+- The 4% stomach figure (256) and "96% of 2,245 patients" (140) are from Prosta Fink Forte, a 500 mg seed EXTRACT. Replaced in
+  the stomach row by GRANU (3 of 475 against 3 of 475) and Nitsch-Fitz 1979 (3 of 43 left after stomach complaints; seed granules).
+- "Bloating or loose stools" cited 140, which does not mention bloating. [checked: 2026-12-31] Now nausea, vomiting, diarrhoea.
+- Added allergy caution (140) and shelled seeds only (412, 400 g with shells in one sitting).
+- OPEN: the "bitter batch of seeds" line cites 140 for cramps, vomiting and diarrhoea. The report says only that bitter, toxic
+  fruit can occur and that the compounds cannot be excluded in seeds. Needs a better source; not changed.
+- Iron trial: 8 healthy women, 30 g a day for 4 weeks (PubMed 18198398), abstract gives no side effects. Not on the page. [checked: 2026-12-31]
