@@ -4559,3 +4559,14 @@ wording in the bitter seeds section above.
 **`notes/dosage-research-process.md`** now holds the user's rules for choosing amounts, the steps for one item, the edit and
 publish steps, the mistakes to look for first, and the brief for the lead round. Read it after this file. The user will do the
 lead round in a new chat. No page change.
+
+## Cranberry and turmeric time limits — changed on `new-additions` 2026-12-31, NOT PUBLISHED
+
+- Closes the "rule 6 question still open" in `dosage-research-process.md`.
+- Cranberry: "Up to 8 weeks" was the length of the H. pylori trial. Now "No set limit found" (415, 416, 417).
+- Cranberry cautions entry added; the Cautions tab had none. EMA says avoid with warfarin and tacrolimus; the page had said
+  only to check with a doctor for warfarin.
+- Turmeric: "Up to 3 months" KEPT, because NCCIH (14) gives it as safety advice. Trial length dropped as a reason. Liver
+  injury timing added from LiverTox (418).
+- Two intro notes said times show how long studies lasted. Reworded.
+- Berberine's row still opens with trial length, but its reason to stop is that no safe amount is set. Left as is.

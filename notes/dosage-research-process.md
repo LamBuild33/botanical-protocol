@@ -96,3 +96,11 @@ Look at it again only for items it names separately.
 **After that:** combined stomach effects. Parked by the user: a column for the highest daily amount that official guidance
 covers; the fennel menopause trial (Ghaffari 2020). Same rule 6 question still open: cranberry "Up to 8 weeks" and part of
 turmeric's time limit also lean on trial length.
+
+## Updates
+
+- **2026-12-31:** the open rule 6 question at the end of section 5 is closed. Cranberry's 8 weeks is gone (no set limit found).
+  Turmeric keeps 3 months, because the US health institute gives it as safety advice, not because of a trial's length.
+  **Lesson: check whether an official body gives the time as advice before removing it.**
+- **Also check the Cautions tab for each item.** Cranberry had no entry there, and its warfarin wording was weaker than
+  Europe's guidance.
