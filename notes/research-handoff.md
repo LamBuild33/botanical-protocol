@@ -4490,3 +4490,16 @@ pass. Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the po
   45 of 81 (55.6%); possibly related, 2 people against 4; serious 9 against 8 people, none judged related.
 - Treatment stopped at relapse (80 of 159 relapsed), so the page now says "up to a year". Two authors were Biocodex employees.
 - Left out of the stomach row on purpose: Crohn's disease causes the same symptoms.
+
+## Published 2026-12-31 — merge `49b3c9c`
+
+`main`: `362e2cc` → **`49b3c9c`** (merge of `new-additions` at `71a27f6`). **S. boulardii: trial-based stomach effects, no set
+limit found, new cautions, full paper figures.** Version 1 untouched, verified. All checks pass. Live page confirmed.
+This supersedes both "NOT PUBLISHED" headings in the S. boulardii sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798762694-28f2` | **`1798763518-7b21`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798762695-9fbb` | **`1798763519-54a4`** |
+
+**No page change is unpublished.** Next suggested: pumpkin seeds (last in this round), then the lead round.
