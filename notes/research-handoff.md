@@ -4570,3 +4570,35 @@ lead round in a new chat. No page change.
   injury timing added from LiverTox (418).
 - Two intro notes said times show how long studies lasted. Reworded.
 - Berberine's row still opens with trial length, but its reason to stop is that no safe amount is set. Left as is.
+
+## Published 2026-12-31 — merge `7484853`
+
+`main`: `e0334c6` → **`7484853`** (merge of `new-additions` at `8cdd7f1`). **Cranberry: no set limit found, new cautions
+entry. Turmeric: 3 months kept as official advice, liver injury timing added.** Version 1 untouched, verified. All checks
+pass. Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798764609-7818` | **`1798765166-9caa`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798764610-0677` | **`1798765167-90a1`** |
+
+**No page change is unpublished.** Next: the lead round, in a new chat (brief in `dosage-research-process.md`, section 5).
+
+## 2026-12-31 — lead round has its own brief
+
+The lead round now starts from **`notes/lead-round-brief.md`**, not from this file. A new chat on Opus 5.6 was paused by the app's
+biology safeguards after reading this file and the process file. The cause is not known. No page change.
+
+## 2026-12-31 — user's kitchen results, page NOT CHANGED yet
+
+- Lecithin: the user made the drink and 1 tbsp (about 7 to 7.5 g) works better than 1 tsp. Proposed for the page.
+- Ceylon cinnamon: the user wants 1 tsp (about 2.6 g) for flavour. Findings reported; waiting for approval.
+- The lead round is running in another chat from `lead-round-brief.md`. If cinnamon goes to 1 tsp, its grams double to 2.6.
+
+## 2026-12-31 — cinnamon and lecithin changed on `new-additions`, NOT PUBLISHED
+
+- User approved. Ceylon cinnamon: 1/2 tsp, up to 1 tsp (about 2.6 g) for flavour. Basis: Germany 2 to 4 g a day, mostly as tea
+  (338). Cassia check: 2.6 g x 3 mg = 7.8 mg, over 0.1 mg per kg for anyone under 78 kg.
+- Sunflower lecithin: 1 tsp to 1 tbsp (about 7 to 7.5 g; the calculator uses 7.25). Basis: the user's own kitchen test. Supersedes
+  the 1 tsp worked out from Source 375. Still far under 25 g a day (374).
+- `lead-round-brief.md` updated: cinnamon's most is now 2.6 g.

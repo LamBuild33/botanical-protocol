@@ -104,3 +104,16 @@ turmeric's time limit also lean on trial length.
   **Lesson: check whether an official body gives the time as advice before removing it.**
 - **Also check the Cautions tab for each item.** Cranberry had no entry there, and its warfarin wording was weaker than
   Europe's guidance.
+- **2026-12-31:** start the lead round from `notes/lead-round-brief.md`. It replaces the brief in section 5.
+
+## 6. Starting a new chat
+
+- **Point the new chat at one short brief for its one task**, such as `lead-round-brief.md`. Don't have it read all of
+  `research-handoff.md`. This worked on 2026-12-31: a chat given the full history was paused by the app's biology safeguards, and
+  one given the short brief ran. The cause was never confirmed.
+- **Say plainly what the task is** ("a food-safety question: how much lead...").
+- **The brief holds:** the user's rules, the current amounts in grams, the steps, what was already found, and where to look after
+  approval.
+- If a chat is paused anyway, use the option the app offers on that message.
+- **Two chats can be open at once.** Run `git fetch` and read the tips with `git ls-remote` before every edit and push. If the
+  branch has moved, pull the other chat's work in first. Never force-push.
