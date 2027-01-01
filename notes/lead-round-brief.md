@@ -18,7 +18,7 @@ over 4,500 lines and mostly covers other research that this task doesn't use.
 | Item | Page amount | Grams a day | Most the page allows | Grams |
 |---|---|---|---|---|
 | Turmeric | 1 tsp | 3.0 | depends on weight (1 1/4 tsp in the page's example) | 3.75 |
-| Ceylon cinnamon | 1/2 tsp | 1.3 | same | 1.3 |
+| Ceylon cinnamon | 1/2 tsp | 1.3 | 1 tsp (added later on 2026-12-31) | 2.6 |
 | Ginger | 1/2 tsp | 0.9 | same | 0.9 |
 | Clove | 1/4 tsp | 0.53 | 1/2 tsp | 1.05 |
 | Fennel, 2 weeks at most | 1/4 tsp | 0.5 | 1/2 tsp | 1.0 |

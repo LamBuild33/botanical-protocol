@@ -4594,3 +4594,11 @@ biology safeguards after reading this file and the process file. The cause is no
 - Lecithin: the user made the drink and 1 tbsp (about 7 to 7.5 g) works better than 1 tsp. Proposed for the page.
 - Ceylon cinnamon: the user wants 1 tsp (about 2.6 g) for flavour. Findings reported; waiting for approval.
 - The lead round is running in another chat from `lead-round-brief.md`. If cinnamon goes to 1 tsp, its grams double to 2.6.
+
+## 2026-12-31 — cinnamon and lecithin changed on `new-additions`, NOT PUBLISHED
+
+- User approved. Ceylon cinnamon: 1/2 tsp, up to 1 tsp (about 2.6 g) for flavour. Basis: Germany 2 to 4 g a day, mostly as tea
+  (338). Cassia check: 2.6 g x 3 mg = 7.8 mg, over 0.1 mg per kg for anyone under 78 kg.
+- Sunflower lecithin: 1 tsp to 1 tbsp (about 7 to 7.5 g; the calculator uses 7.25). Basis: the user's own kitchen test. Supersedes
+  the 1 tsp worked out from Source 375. Still far under 25 g a day (374).
+- `lead-round-brief.md` updated: cinnamon's most is now 2.6 g.
