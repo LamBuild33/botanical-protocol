@@ -4434,3 +4434,29 @@ Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the propolis
   concentration fell from days 30-60; azoospermia after day 90; near normal about 150 days after stopping.
 - The page had said "after about 2 to 3 months". The fall can start before the 8-week limit, and the page now says so.
 - User asked to weigh 1 1/2 tsp of ground dried seeds; the page's 4 g is an estimate.
+
+## Published 2026-12-31 — merge `06fddc8`
+
+`main`: `18e5987` → **`06fddc8`** (merge of `new-additions` at `df9056d`). **Papaya seeds: start at 4 g, up to 10 g;
+stomach effects corrected; allergy caution; sperm timing corrected.** Version 1 untouched, verified. All checks pass.
+Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the papaya section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798760766-46f7` | **`1798761603-1033`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798760767-458f` | **`1798761604-c945`** |
+
+**No page change is unpublished.** Next suggested: pomegranate peel (amount rests on an extract trial, source 154).
+
+## 2026-12-31 — pomegranate peel, NOT PUBLISHED
+
+- **First plain ground peel trial in adults (source 401, PMC12344722):** 90 with type 2 diabetes, 3.5% peel powder, 100 g bread
+  a day, 12 weeks. Constipation or stomach discomfort 3 of 45 against 1 of 45. Flour or bread basis unclear, so "about 3.5 g".
+  A preprint of the same trial (rs-4976250) says all four dropped out for it. Not cited on the page.
+- This supersedes the audit's "the entire pomegranate literature is extract-based".
+- WHO volume 4, Pericarpium Granati: 2.5 to 4.5 g a day; adverse reactions "no information was found"; not in pregnancy.
+  Egypt's drug agency repeats it, in divided doses. Hong Kong lists peel as poisonous and gives 3 to 9 g medicinally.
+- User's decision: 3.5 g (the trial amount), building up from 1/2 tsp. Was 1.5 g, which came from an extract trial (154).
+- 8-week limit removed (length of the extract trial). Extract figures (154, 261) moved to the research card note.
+- Gram to teaspoon figures are the page's own estimate (2.5 g per tsp); user asked to weigh 1 1/2 tsp when convenient.
+- No trial of raw ground peel found. [checked: 2026-12-31]
