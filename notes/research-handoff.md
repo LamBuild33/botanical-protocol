@@ -4460,3 +4460,16 @@ Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the papaya s
 - 8-week limit removed (length of the extract trial). Extract figures (154, 261) moved to the research card note.
 - Gram to teaspoon figures are the page's own estimate (2.5 g per tsp); user asked to weigh 1 1/2 tsp when convenient.
 - No trial of raw ground peel found. [checked: 2026-12-31]
+
+## Published 2026-12-31 — merge `362e2cc`
+
+`main`: `06fddc8` → **`362e2cc`** (merge of `new-additions` at `e18fcb3`). **Pomegranate peel: 3.5 g, building up from 1/2 tsp;
+stomach effects from the plain peel trial; 8-week limit removed; new cautions.** Version 1 untouched, verified. All checks
+pass. Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the pomegranate section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798761603-1033` | **`1798762694-28f2`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798761604-c945` | **`1798762695-9fbb`** |
+
+**No page change is unpublished.** Next suggested: S. boulardii, then pumpkin seeds, then the lead round.
