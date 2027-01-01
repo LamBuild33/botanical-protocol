@@ -409,3 +409,10 @@ source	url	opened	date	how	note
 401	https://pmc.ncbi.nlm.nih.gov/articles/PMC12344722/	fulltext	2026-12-31	repository	
 402	https://iris.who.int/server/api/core/bitstreams/64ddcde7-127f-455d-827e-3ba757a4fabd/content	summary	2026-12-31	search-result	extracts of the Pericarpium Granati entry
 403	https://www3.ha.org.hk/toxicplant/en/punica_granatum.html	fulltext	2026-12-31	publisher	
+404	https://medicinesauthority.gov.mt/file.ashx?f=36DFD18B991F276E3963B21E3D2CCBA3E4C8B142ABDBD15C	fulltext	2026-12-31	publisher	read through an extract of the full file; side-effect table layout unclear, so no frequency used
+405	https://pmc.ncbi.nlm.nih.gov/articles/PMC5341914/	fulltext	2026-12-31	repository	abstract and results; paper says 5 of 13 in results and 5 of 12 in discussion
+406	https://academic.oup.com/ofid/article/3/1/ofw011/2460791	fulltext	2026-12-31	publisher	
+407	https://www.ema.europa.eu/documents/psusa/saccharomyces-boulardii-cmdh-scientific-conclusions-grounds-variation-amendments-product-information/00009284/201702_lt.pdf	fulltext	2026-12-31	publisher	English text in a file named lt
+408	https://www.drugguide.com/ddo/view/Davis-Drug-Guide/109984/all/saccharomyces_boulardii	fulltext	2026-12-31	publisher	
+409	https://pubmed.ncbi.nlm.nih.gov/23466709/	fulltext	2026-12-31	user	full paper supplied by the user
+410	https://pmc.ncbi.nlm.nih.gov/articles/PMC7284642/	fulltext	2026-12-31	repository	per-group counts not in text; p = 0.94 across three groups

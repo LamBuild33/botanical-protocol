@@ -4460,3 +4460,33 @@ Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the papaya s
 - 8-week limit removed (length of the extract trial). Extract figures (154, 261) moved to the research card note.
 - Gram to teaspoon figures are the page's own estimate (2.5 g per tsp); user asked to weigh 1 1/2 tsp when convenient.
 - No trial of raw ground peel found. [checked: 2026-12-31]
+
+## Published 2026-12-31 — merge `362e2cc`
+
+`main`: `06fddc8` → **`362e2cc`** (merge of `new-additions` at `e18fcb3`). **Pomegranate peel: 3.5 g, building up from 1/2 tsp;
+stomach effects from the plain peel trial; 8-week limit removed; new cautions.** Version 1 untouched, verified. All checks
+pass. Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the pomegranate section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798761603-1033` | **`1798762694-28f2`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798761604-c945` | **`1798762695-9fbb`** |
+
+**No page change is unpublished.** Next suggested: S. boulardii, then pumpkin seeds, then the lead round.
+
+## S. boulardii — changed on `new-additions` 2026-12-31, NOT PUBLISHED
+
+- User approved four changes: amount kept at 500 mg and backed by a European label (404); stomach row rebuilt from trials
+  (405, 406, 410); "Up to 3 months" replaced by "No set limit found"; cautions added (404, 407, 408).
+- "Uncommon" wind and bloating had no frequency behind it: it cited Health Canada (119), which was used only for the 3-day rule.
+- Kabbani 2017 (405): no dummy capsule, 13 and 12 people, maker part-funded; 1 person on the probiotic stopped for side effects.
+- Bourreille 2013 (409): abstract only, "safe and well tolerated". Source 149 (news report) kept beside it.
+- Karbownik 2020 (410): also reported a larger pulse rise under exam stress; authors say it may be chance. Not put on the page.
+- No study of whether 4 hours between the herbs and the yeast is enough was found. [checked: 2026-12-31]
+
+### S. boulardii follow-up, 2026-12-31 (still NOT PUBLISHED): full Bourreille paper read
+
+- User supplied the full paper (409). This supersedes "abstract only" above. Safety: any side effect 49 of 84 (58.3%) against
+  45 of 81 (55.6%); possibly related, 2 people against 4; serious 9 against 8 people, none judged related.
+- Treatment stopped at relapse (80 of 159 relapsed), so the page now says "up to a year". Two authors were Biocodex employees.
+- Left out of the stomach row on purpose: Crohn's disease causes the same symptoms.
