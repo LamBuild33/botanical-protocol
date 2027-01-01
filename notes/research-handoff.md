@@ -4490,3 +4490,28 @@ pass. Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the po
   45 of 81 (55.6%); possibly related, 2 people against 4; serious 9 against 8 people, none judged related.
 - Treatment stopped at relapse (80 of 159 relapsed), so the page now says "up to a year". Two authors were Biocodex employees.
 - Left out of the stomach row on purpose: Crohn's disease causes the same symptoms.
+
+## Published 2026-12-31 — merge `49b3c9c`
+
+`main`: `362e2cc` → **`49b3c9c`** (merge of `new-additions` at `71a27f6`). **S. boulardii: trial-based stomach effects, no set
+limit found, new cautions, full paper figures.** Version 1 untouched, verified. All checks pass. Live page confirmed.
+This supersedes both "NOT PUBLISHED" headings in the S. boulardii sections above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798762694-28f2` | **`1798763518-7b21`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798762695-9fbb` | **`1798763519-54a4`** |
+
+**No page change is unpublished.** Next suggested: pumpkin seeds (last in this round), then the lead round.
+
+## Pumpkin seeds — changed on `new-additions` 2026-12-31, NOT PUBLISHED
+
+- User approved five changes. Amount now starts at 10 g (GRANU trial, 411) and goes up to 20 g (EMA assessment report, 140).
+  EMA's final monograph (256) gives 2.5 to 7.5 g twice a day, so 5 to 15 g.
+- The 4% stomach figure (256) and "96% of 2,245 patients" (140) are from Prosta Fink Forte, a 500 mg seed EXTRACT. Replaced in
+  the stomach row by GRANU (3 of 475 against 3 of 475) and Nitsch-Fitz 1979 (3 of 43 left after stomach complaints; seed granules).
+- "Bloating or loose stools" cited 140, which does not mention bloating. [checked: 2026-12-31] Now nausea, vomiting, diarrhoea.
+- Added allergy caution (140) and shelled seeds only (412, 400 g with shells in one sitting).
+- OPEN: the "bitter batch of seeds" line cites 140 for cramps, vomiting and diarrhoea. The report says only that bitter, toxic
+  fruit can occur and that the compounds cannot be excluded in seeds. Needs a better source; not changed.
+- Iron trial: 8 healthy women, 30 g a day for 4 weeks (PubMed 18198398), abstract gives no side effects. Not on the page. [checked: 2026-12-31]
