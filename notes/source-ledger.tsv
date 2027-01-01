@@ -157,7 +157,7 @@ source	url	opened	date	how	note
 149	https://www.nutraingredients.com/Article/2013/08/23/Probiotics-may-not-prevent-Crohn-s-disease-relapse-RCT-data	unknown			
 150	https://indianmedicine.eldoc.ub.rug.nl/37953/	unknown			
 151	https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/nonprescription-drugs-labelling-standards/antiflatulents.html	unknown			
-152	https://www.nccih.nih.gov/health/pomegranate?nav=tw	unknown			
+152	https://www.nccih.nih.gov/health/pomegranate?nav=tw	fulltext	2026-12-31	publisher	safety statements read
 153	https://pmc.ncbi.nlm.nih.gov/articles/PMC4359844	unknown			
 154	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10464300/	unknown			
 155	https://search.emarefa.net/en/detail/BIM-393634-pomegranate-peel-extract-in-treatment-of-giardiasis-a-random	unknown			
@@ -406,3 +406,6 @@ source	url	opened	date	how	note
 398	https://www.medipreis.de/produktdownloads/packungsbeilagen/propolis-pure-fluessig-vimergy-115-ml-supplementa-corporation-b-v-18003401.pdf	summary	2026-12-31	search-result	extract read in search results
 399	https://www.drugs.com/npp/papaya.html	fulltext	2026-12-31	publisher	
 400	https://pubs.acs.org/doi/10.1021/jf070159w	summary	2026-12-31	search-result	abstract read in search results
+401	https://pmc.ncbi.nlm.nih.gov/articles/PMC12344722/	fulltext	2026-12-31	repository	
+402	https://iris.who.int/server/api/core/bitstreams/64ddcde7-127f-455d-827e-3ba757a4fabd/content	summary	2026-12-31	search-result	extracts of the Pericarpium Granati entry
+403	https://www3.ha.org.hk/toxicplant/en/punica_granatum.html	fulltext	2026-12-31	publisher	
