@@ -4588,3 +4588,9 @@ pass. Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the se
 
 The lead round now starts from **`notes/lead-round-brief.md`**, not from this file. A new chat on Opus 5.6 was paused by the app's
 biology safeguards after reading this file and the process file. The cause is not known. No page change.
+
+## 2026-12-31 — user's kitchen results, page NOT CHANGED yet
+
+- Lecithin: the user made the drink and 1 tbsp (about 7 to 7.5 g) works better than 1 tsp. Proposed for the page.
+- Ceylon cinnamon: the user wants 1 tsp (about 2.6 g) for flavour. Findings reported; waiting for approval.
+- The lead round is running in another chat from `lead-round-brief.md`. If cinnamon goes to 1 tsp, its grams double to 2.6.
