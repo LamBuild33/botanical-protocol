@@ -4602,3 +4602,16 @@ biology safeguards after reading this file and the process file. The cause is no
 - Sunflower lecithin: 1 tsp to 1 tbsp (about 7 to 7.5 g; the calculator uses 7.25). Basis: the user's own kitchen test. Supersedes
   the 1 tsp worked out from Source 375. Still far under 25 g a day (374).
 - `lead-round-brief.md` updated: cinnamon's most is now 2.6 g.
+
+## Published 2026-12-31 — merge `6ab6676`
+
+`main`: `7484853` → **`6ab6676`** (merge of `new-additions` at `f096081`). **Ceylon cinnamon 1/2 tsp, up to 1 tsp; sunflower
+lecithin 1 tbsp.** Version 1 untouched, verified. All checks pass. Live page confirmed. This supersedes the "NOT PUBLISHED"
+wording in the cinnamon and lecithin section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798765166-9caa` | **`1798766361-1135`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798765167-90a1` | **`1798766363-9884`** |
+
+**No page change is unpublished.** The lead round is running in another chat.
