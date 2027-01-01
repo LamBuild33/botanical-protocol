@@ -4537,3 +4537,16 @@ line; the side-effects line reads "Pumpkin seeds: pumpkin seeds can cause". Next
 - A review (ScienceDirect S0753332217311976, search extract only) says pumpkin seed has none until it sprouts, but also lists
   them in seeds of the family. Not put on the page.
 - Added a poison control line under "Stop and get help if"; fixed "Pumpkin seeds: pumpkin seeds can cause".
+
+## Published 2026-12-31 — merge `e0334c6`
+
+`main`: `d0e5363` → **`e0334c6`** (merge of `new-additions` at `bab1c14`). **Bitter seeds line re-sourced; poison control
+line added.** Version 1 untouched, verified. All checks pass. Live page confirmed. This supersedes the "NOT PUBLISHED"
+wording in the bitter seeds section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798764227-b38d` | **`1798764609-7818`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798764229-6890` | **`1798764610-0677`** |
+
+**No page change is unpublished.** Next: the lead round, then combined stomach effects.
