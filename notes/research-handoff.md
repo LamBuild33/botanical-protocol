@@ -4570,3 +4570,16 @@ lead round in a new chat. No page change.
   injury timing added from LiverTox (418).
 - Two intro notes said times show how long studies lasted. Reworded.
 - Berberine's row still opens with trial length, but its reason to stop is that no safe amount is set. Left as is.
+
+## Published 2026-12-31 — merge `7484853`
+
+`main`: `e0334c6` → **`7484853`** (merge of `new-additions` at `8cdd7f1`). **Cranberry: no set limit found, new cautions
+entry. Turmeric: 3 months kept as official advice, liver injury timing added.** Version 1 untouched, verified. All checks
+pass. Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798764609-7818` | **`1798765166-9caa`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798764610-0677` | **`1798765167-90a1`** |
+
+**No page change is unpublished.** Next: the lead round, in a new chat (brief in `dosage-research-process.md`, section 5).
