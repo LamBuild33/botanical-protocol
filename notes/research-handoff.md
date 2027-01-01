@@ -6,6 +6,9 @@ this it was append-only, so corrections sat hundreds of lines after the claims
 they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 `notes/research-handoff-2026-12-18.md`, kept for the wormwood audit detail.
 
+**Added 2026-12-31: for any dosage work, also read `notes/dosage-research-process.md`.** The newest state is at the
+bottom of this file, not in the 2026-12-23 table below.
+
 ## State as of 2026-12-23 — read this before touching anything
 
 | | |
@@ -4550,3 +4553,9 @@ wording in the bitter seeds section above.
 | Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798764229-6890` | **`1798764610-0677`** |
 
 **No page change is unpublished.** Next: the lead round, then combined stomach effects.
+
+## 2026-12-31 — dosage process written down
+
+**`notes/dosage-research-process.md`** now holds the user's rules for choosing amounts, the steps for one item, the edit and
+publish steps, the mistakes to look for first, and the brief for the lead round. Read it after this file. The user will do the
+lead round in a new chat. No page change.
