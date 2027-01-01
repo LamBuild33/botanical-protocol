@@ -4434,3 +4434,16 @@ Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the propolis
   concentration fell from days 30-60; azoospermia after day 90; near normal about 150 days after stopping.
 - The page had said "after about 2 to 3 months". The fall can start before the 8-week limit, and the page now says so.
 - User asked to weigh 1 1/2 tsp of ground dried seeds; the page's 4 g is an estimate.
+
+## Published 2026-12-31 — merge `06fddc8`
+
+`main`: `18e5987` → **`06fddc8`** (merge of `new-additions` at `df9056d`). **Papaya seeds: start at 4 g, up to 10 g;
+stomach effects corrected; allergy caution; sperm timing corrected.** Version 1 untouched, verified. All checks pass.
+Live page confirmed. This supersedes the "NOT PUBLISHED" wording in the papaya section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798760766-46f7` | **`1798761603-1033`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798760767-458f` | **`1798761604-c945`** |
+
+**No page change is unpublished.** Next suggested: pomegranate peel (amount rests on an extract trial, source 154).
