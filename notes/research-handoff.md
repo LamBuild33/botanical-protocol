@@ -4515,3 +4515,25 @@ This supersedes both "NOT PUBLISHED" headings in the S. boulardii sections above
 - OPEN: the "bitter batch of seeds" line cites 140 for cramps, vomiting and diarrhoea. The report says only that bitter, toxic
   fruit can occur and that the compounds cannot be excluded in seeds. Needs a better source; not changed.
 - Iron trial: 8 healthy women, 30 g a day for 4 weeks (PubMed 18198398), abstract gives no side effects. Not on the page. [checked: 2026-12-31]
+
+## Published 2026-12-31 — merge `d0e5363`
+
+`main`: `49b3c9c` → **`d0e5363`** (merge of `new-additions` at `2414312`). **Pumpkin seeds: 10 g start, up to 20 g;
+plain-seed stomach figures; allergy and shell cautions.** Version 1 untouched, verified. All checks pass. Live page
+confirmed. This supersedes the "NOT PUBLISHED" wording in the pumpkin seeds section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798763518-7b21` | **`1798764227-b38d`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798763519-54a4` | **`1798764229-6890`** |
+
+**No page change is unpublished.** The item-by-item round is finished. Small open fixes: a better source for the bitter seeds
+line; the side-effects line reads "Pumpkin seeds: pumpkin seeds can cause". Next: lead round, then combined stomach effects.
+
+## Bitter seeds line re-sourced on `new-additions` 2026-12-31, NOT PUBLISHED
+
+- Closes the OPEN item in the pumpkin seeds section. Symptoms now cite ANSES (413) and US poison control (414); 140 is kept
+  for "cannot be excluded in seeds". Neither 413 nor 414 mentions eating the seeds. [checked: 2026-12-31]
+- A review (ScienceDirect S0753332217311976, search extract only) says pumpkin seed has none until it sprouts, but also lists
+  them in seeds of the family. Not put on the page.
+- Added a poison control line under "Stop and get help if"; fixed "Pumpkin seeds: pumpkin seeds can cause".
