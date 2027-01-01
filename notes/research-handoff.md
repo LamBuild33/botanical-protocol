@@ -6,6 +6,9 @@ this it was append-only, so corrections sat hundreds of lines after the claims
 they corrected — which is how two mistakes on 2026-12-23 happened. Supersedes
 `notes/research-handoff-2026-12-18.md`, kept for the wormwood audit detail.
 
+**Added 2026-12-31: for any dosage work, also read `notes/dosage-research-process.md`.** The newest state is at the
+bottom of this file, not in the 2026-12-23 table below.
+
 ## State as of 2026-12-23 — read this before touching anything
 
 | | |
@@ -4537,3 +4540,33 @@ line; the side-effects line reads "Pumpkin seeds: pumpkin seeds can cause". Next
 - A review (ScienceDirect S0753332217311976, search extract only) says pumpkin seed has none until it sprouts, but also lists
   them in seeds of the family. Not put on the page.
 - Added a poison control line under "Stop and get help if"; fixed "Pumpkin seeds: pumpkin seeds can cause".
+
+## Published 2026-12-31 — merge `e0334c6`
+
+`main`: `d0e5363` → **`e0334c6`** (merge of `new-additions` at `bab1c14`). **Bitter seeds line re-sourced; poison control
+line added.** Version 1 untouched, verified. All checks pass. Live page confirmed. This supersedes the "NOT PUBLISHED"
+wording in the bitter seeds section above.
+
+| Artifact | Previous | Now |
+|---|---|---|
+| Tabs `FxoxDM2hi34RgQvnJuQZwf` | `1798764227-b38d` | **`1798764609-7818`** |
+| Large text `W2EPUe9pQ1b8DfUCyWCyLS` | `1798764229-6890` | **`1798764610-0677`** |
+
+**No page change is unpublished.** Next: the lead round, then combined stomach effects.
+
+## 2026-12-31 — dosage process written down
+
+**`notes/dosage-research-process.md`** now holds the user's rules for choosing amounts, the steps for one item, the edit and
+publish steps, the mistakes to look for first, and the brief for the lead round. Read it after this file. The user will do the
+lead round in a new chat. No page change.
+
+## Cranberry and turmeric time limits — changed on `new-additions` 2026-12-31, NOT PUBLISHED
+
+- Closes the "rule 6 question still open" in `dosage-research-process.md`.
+- Cranberry: "Up to 8 weeks" was the length of the H. pylori trial. Now "No set limit found" (415, 416, 417).
+- Cranberry cautions entry added; the Cautions tab had none. EMA says avoid with warfarin and tacrolimus; the page had said
+  only to check with a doctor for warfarin.
+- Turmeric: "Up to 3 months" KEPT, because NCCIH (14) gives it as safety advice. Trial length dropped as a reason. Liver
+  injury timing added from LiverTox (418).
+- Two intro notes said times show how long studies lasted. Reworded.
+- Berberine's row still opens with trial length, but its reason to stop is that no safe amount is set. Left as is.
